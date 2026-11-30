@@ -31,7 +31,7 @@ def bars(ax, order, ref=None):
 
 
 # ---- Figure: main results
-main = [("M1", "M1\nsymbolic"), ("M3", "M2\nLLM only"), ("M4", "M3\nhybrid\n(ours)"), ("M2", "M4\nsolver +\ntrue rules")]
+main = [("M1", "M1\nsymbolic"), ("M3", "M2\nLLM only"), ("M4", "M3\nhybrid\n(ours)"), ("M2", "M4\nsolver +\nGT rules")]
 fig, (a, b) = plt.subplots(1, 2, figsize=(7.0, 2.3), gridspec_kw={"width_ratios": [1.25, 1]})
 bars(a, main, ref=3)
 a.legend(ncol=3, frameon=False, loc="upper left", bbox_to_anchor=(0, 1.16), fontsize=6.5)
@@ -49,7 +49,7 @@ b.axvline(0, color="black", linewidth=0.6)
 b.set_xlim(-20, 265); b.set_xlabel("number of bugs", fontsize=6.3)
 b.spines[["top", "right"]].set_visible(False)
 b.legend(frameon=False, fontsize=5.8, loc="upper center", bbox_to_anchor=(0.45, -0.22), ncol=3)
-b.set_title("(b) Reports and missed bugs (33 true bugs)", fontsize=7.5, loc="left", pad=14)
+b.set_title("(b) Reports and missed bugs (33 ground-truth bugs)", fontsize=7.5, loc="left", pad=14)
 plt.tight_layout(pad=0.4, w_pad=1.5)
 fig.savefig(os.path.join(OUT, "results.pdf")); fig.savefig(os.path.join(OUT, "results.png"), dpi=200)
 

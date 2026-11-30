@@ -40,6 +40,15 @@ Rule & Meaning & Widths (px) \\
 
 The bottom row of Figure~\ref{fig:pipelines} follows these four steps for one rule on the page of Figure~\ref{fig:motivation}.
 
+% Results figure of Section 4, placed here so that it appears at the top of the next page.
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/results.pdf}
+\caption{Main results on the 6 test pages. (a) Precision, recall and F1. (b) Correct reports (green), false alarms (red) and missed bugs (gray, left of 0). \Mtwo uses the ground-truth (GT) rules and is only a reference.}
+\Description{Left: grouped bars of precision, recall and F1 for M1, M2, M3 and M4. Right: horizontal stacked bars with correct reports, false alarms and missed bugs per method. M1 has 160 false alarms.}
+\label{fig:results}
+\end{figure*}
+
 \subsection{What Counts as a Bug}
 
 All LLM prompts in this study (for \Mthree and \Mfour) contain the same written policy: content that leaves the window at any width from 320\,px is a bug, overlapping elements and elements that leave their container are bugs at any width, and side-by-side arrangements only count from 1024\,px. This matches WCAG~2.1 ``Reflow''~\cite{wcag21}, which asks that a page works at 320\,px without horizontal scrolling.
