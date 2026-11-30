@@ -40,7 +40,7 @@ Figure~\ref{fig:results} shows the main results. The hybrid \Mfour has the best 
 \subsection{Extensions and Ablation}
 \label{sec:ext}
 
-The first results raised three follow-up questions, so I ran three small experiments. Each was run once, and \Mfour was not changed. Figure~\ref{fig:ext} shows the results.
+The first results raised three follow-up questions, so I ran three small experiments. Each was run once on the test pages, and the prompts of \Mfour stayed frozen. Figure~\ref{fig:ext} shows the results.
 
 \begin{figure}[t]
 \centering
@@ -50,7 +50,7 @@ The first results raised three follow-up questions, so I ran three small experim
 \label{fig:ext}
 \end{figure}
 
-\para{Is the LLM baseline at a disadvantage?} \Mfour's prompt contains a checklist of what to look for (for example, ``every top-level section stays in the window''), while \Mthree's prompt does not. \Mthreec{} gives \Mthree the same checklist. It reaches F1 \numTestMthreecF{}, still far below \Mfour, so the checklist does not explain the gap.
+\para{Is the LLM baseline at a disadvantage?} The two methods give the LLM different jobs, so their prompts differ. \Mfour asks the LLM to write rules, and its prompt lists what the rules should cover (for example, ``every top-level section stays in the window''). \Mthree asks the LLM to list bugs, and its prompt had no such list. So \Mfour might win only because its prompt says more about where to look. \Mthreec{} adds the same list to \Mthree's prompt and changes nothing else. It reaches F1 \numTestMthreecF{}, far below \Mfour's \numTestMfourF{}, so the list is not the cause.
 
 \para{Does the all-width proof add recall?} \Mfoursfour{} takes \Mfour's own rules and checks them in Firefox only at the four widths that \Mthree sees, with no solver. It reaches F1 \numTestMfoursfourF{}, as good as \Mfour. Of the \numAllRelViolated{} checked rules that Firefox shows broken (all 8 pages), \numAllRelOffSample{} are invisible at those four widths. The reason is that the generated pages use fixed widths: once something breaks, it stays broken for all smaller widths, so the 320\,px screenshot already shows it (the one equal-width bug, checked only from 1024\,px, is broken over that whole range). On these pages, the value of \Mfour comes from the explicit rules. The solver adds a proof that the other rules hold at every width, but no extra recall.
 
