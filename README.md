@@ -1,6 +1,11 @@
 # CS6215 Project: Testing Coding-Agent-Generated Web Pages
 
 An LLM rebuilds web pages from design screenshots. Such pages often break when the window gets narrower.
+
+![The task](docs/task.png)
+
+*The task. An LLM rebuilt the design (a). The page looks right at 1280 px (b). At 712 px (c), the button is cut off and the links are covered by the image (red boxes leave their blue containers). A correct page adapts (d). A test therefore has to check many window widths, not one screenshot.*
+
 This repo compares three ways to find these layout bugs:
 
 | Name in the report | What it is | Code |
@@ -9,6 +14,14 @@ This repo compares three ways to find these layout bugs:
 | **M2** LLM only | a vision LLM looks at screenshots at 4 widths | `method/m3/run_m3.py` |
 | **M3** hybrid (ours) | the LLM writes page-specific rules, VizAssert checks them for all widths, Firefox and the LLM double-check each counterexample | `method/m4/run_m4.py` |
 | **M4** reference | VizAssert with the ground-truth rules | `baseline/run_m2.py` |
+
+![The three methods](docs/pipeline.png)
+
+*The three methods. Boxes in the same column do the same kind of work. The bottom row follows one rule through the hybrid on the page above.*
+
+Results on the 6 test pages (33 ground-truth bugs):
+
+![Results](docs/results.png)
 
 The report is `report/main.pdf`. Result folders use the code names (`results/M1`, `results/M3` = report M2, `results/M4` = report M3, `results/M2` = report M4).
 
@@ -64,6 +77,7 @@ export LLM_OFFLINE=0
 | `cache/` | every LLM answer and solver result (makes reproduction offline) |
 | `results/` | per-method outputs and the tables |
 | `report/` | LaTeX sources and `main.pdf` |
+| `docs/` | the figures shown in this README (cut from the report) |
 | `review/` | the human review of the ground truth (`scripts/review_server.py` is the review web page) |
 
 ## TL;DR for coding agents
