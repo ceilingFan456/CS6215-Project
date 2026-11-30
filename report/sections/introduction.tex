@@ -28,6 +28,6 @@ This project compares the two approaches on the same pages, together with a simp
 \begin{itemize}[leftmargin=*]
   \item \textbf{The hybrid works best.} It reaches F1 \numTestMfourF{}, against \numTestMoneF{} for the symbolic baseline and \numTestMthreeF{} for the LLM judge, and every bug it reports comes with a counterexample width that is confirmed in a real browser.
   \item \textbf{Page-specific rules mainly remove false alarms.} Rules written by the LLM find about as many bugs as generic rules, but generic rules also flag every element inside an overflowing container, which gives \numTestMoneFP{} false alarms against \numTestMfourFP{}.
-  \item \textbf{The LLM is most useful for writing rules, not for filtering them.} Checking counterexamples in the browser removes the solver's false alarms. The LLM judge did not change any result on the test pages.
+  \item \textbf{The LLM is most useful for writing rules, not for judging counterexamples.} The solver's false alarms are removed by the browser check, which uses no LLM. The LLM judge did not change any result on the test pages.
   \item \textbf{On these pages, the all-width proof did not add recall.} Every bug is also visible at one of four sampled widths, because fixed-width pages break and stay broken as the window gets narrower. The proof still shows that the other rules hold everywhere.
 \end{itemize}
