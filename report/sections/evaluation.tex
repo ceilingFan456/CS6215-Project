@@ -25,7 +25,7 @@ Figure~\ref{fig:results} shows the main results. The hybrid \Mfour has the best 
 
 \subsection{Results}
 
-\para{The hybrid is the best of the three, and each method fails in a different way.} The symbolic baseline finds most bugs but buries them in false alarms. The LLM judge knows the design but often names the wrong rule and gives no proof. The hybrid has the best precision and recall, and each of its reports comes with a counterexample width confirmed in Firefox. Its main weakness is that it misses bugs for which it wrote no rule. Table~\ref{tab:compare} in the appendix summarizes these trade-offs.
+\para{The hybrid is the best of the three, and each method fails in a different way.} In Figure~\ref{fig:results}a, the symbolic baseline finds most bugs but buries them in false alarms. The LLM judge knows the design but often names the wrong rule and gives no proof. The hybrid has the best precision and recall, and each of its reports comes with a counterexample width confirmed in Firefox. Its main weakness is that it misses bugs for which it wrote no rule. Table~\ref{tab:compare} in the appendix summarizes these trade-offs.
 
 \para{Page-specific rules give the same recall as generic rules, with far fewer false alarms.} \Mfour finds \numTestMfourTP{} of the \numTestGT{} bugs and \Mone finds \numTestMoneTP{}, but \Mone also raises \numTestMoneFP{} false alarms against \Mfour's \numTestMfourFP{} (Figure~\ref{fig:results}b). \Mone's alarms are mostly real overflows (\numTestMonePorcPct{} of them happen in Firefox). The problem is that one fixed-width wrapper makes all of its children overflow too: on one page, two wrappers made 43 elements overflow, \Mone reported all 43, and only 3 of them were ground-truth bugs. With perfect rules (\Mtwo), the solver reaches F1 \numTestMtwoF{}, so the choice of rules matters most.
 
@@ -39,7 +39,7 @@ Figure~\ref{fig:results} shows the main results. The hybrid \Mfour has the best 
 \label{fig:rules}
 \end{figure}
 
-\para{The hybrid beats the LLM judge, but not because it checks all widths.} \Mfour reaches F1 \numTestMfourF{} against \numTestMthreeF{} for \Mthree. \Mthree usually sees the problem but reports the wrong rule. For example, on the page of Figure~\ref{fig:motivation} it reported ``the \emph{Visit} button leaves the window'' instead of ``the button leaves its banner''. Its recall on \rel{contained} bugs is \numTestMthreeRContained{}, against \numTestMfourRContained{} for \Mfour. The extensions in Section~\ref{sec:ext} show that checking all widths is not what makes the difference here.
+\para{The hybrid beats the LLM judge, but not because it checks all widths.} \Mfour reaches F1 \numTestMfourF{} against \numTestMthreeF{} for \Mthree (Figure~\ref{fig:results}a). \Mthree usually sees the problem but reports the wrong rule. For example, on the page of Figure~\ref{fig:motivation} it reported ``the \emph{Visit} button leaves the window'' instead of ``the button leaves its banner''. Its recall on \rel{contained} bugs is \numTestMthreeRContained{}, against \numTestMfourRContained{} for \Mfour. The extensions in Section~\ref{sec:ext} show that checking all widths is not what makes the difference here.
 
 \para{The solver is precise.} Over all \numFidRel{} rules that any solver-based method checked, VizAssert and Firefox agree on \numFidAgreeN{} (\numFidAgreePct). All \numFidFalseAlarm{} disagreements are solver false alarms, where the formal model puts inline-block elements of one text line at different heights. VizAssert never missed a break that Firefox shows.
 
