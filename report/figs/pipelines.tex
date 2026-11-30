@@ -48,8 +48,8 @@
 % ---------------- Example row: one rule of M3 ----------------
 \node[rowlab] at (-0.3,-7.2) {Example\\[-1pt]\textmd{\Mfour, one rule}};
 \node[draw=black!40, inner sep=0pt] (ei) at (\xin,-7.2) {\includegraphics[width=2.6cm]{figs/walk_1.png}};
-\node[font=\scriptsize, below=1pt of ei] {design};
-\node[draw, dashed, fill=orange!10, rounded corners=2pt, align=center, text width=2.5cm, inner sep=3pt] (er) at (\xrule,-7.2) {\scriptsize\texttt{contained(}\\\texttt{visit-btn, cta)}\\[1pt]``button stays in the banner''};
+\node[font=\scriptsize, below=1pt of ei] {design screenshot};
+\node[draw, dashed, fill=orange!10, rounded corners=2pt, align=center, text width=3.3cm, inner sep=3pt] (er) at (\xrule,-7.2) {\scriptsize\texttt{contained(visit-btn, cta)}\\[1pt]``button stays in the banner''};
 \node[draw=black!40, inner sep=0pt] (es) at (\xsolver,-7.2) {\includegraphics[width=1.95cm]{figs/walk_2.png}};
 \node[font=\scriptsize, below=1pt of es] {breaks at $w=732$\,px};
 \node[draw=black!40, inner sep=0pt] (ef) at (\xbrw,-7.2) {\includegraphics[width=1.95cm]{figs/walk_3.png}};
@@ -57,7 +57,7 @@
 \node[draw, dashed, fill=orange!10, rounded corners=2pt, align=center, text width=1.9cm, inner sep=3pt] (ej) at (\xjudge+0.15,-7.2) {\scriptsize real bug,\\ no need to check again};
 \node[draw, dashed, draw=green!40!black, rounded corners=2pt, align=center, text width=2.5cm, inner sep=3pt] (eo) at (\xout,-7.2) {\scriptsize\texttt{visit-btn} leaves \texttt{cta} at 732\,px};
 \draw[->, black!60] (ei) -- (er); \draw[->, black!60] (er) -- (es); \draw[->, black!60] (es) -- (ef); \draw[->, black!60] (ef) -- (ej); \draw[->, black!60] (ej) -- (eo);
-\draw[black!75, dashed, thick] (-1.9,-6.3) -- (18.3,-6.3);
+\draw[black!85, dashed, line width=1.4pt, dash pattern=on 5pt off 3pt] (-1.9,-6.3) -- (18.3,-6.3);
 
 \end{tikzpicture}}
 \caption{The three methods as pipelines, with one worked example of the hybrid in the bottom row. Boxes in the same column do the same kind of work. \Mone uses the solver with generic rules, and \Mthree uses an LLM that looks at screenshots. Our hybrid \Mfour lets the LLM write the rules, uses the same solver to check them for all widths, and lets the LLM judge each counterexample after Firefox has confirmed it.}

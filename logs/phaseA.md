@@ -32,3 +32,8 @@ Host: Ubuntu 24.04 VM, 24 cores, 216 GB RAM (no Windows/WSL layer needed).
 - Breakpoint: sidebar non-overlap is Verified for W ∈ [770, 1920], Counterexample for [320, 755] and for [758, 766] (cex at 758.09) — consistent with 0.4·(W − 12 px modelled scrollbar) < 300 ⇔ W < 762.
 - Bundled assertion `no-horizontal-scroll` (bench/assertions/assertions.vizassert) on sidebar: Verified.
 - Timing: ~2.5–2.8 s per assertion on tiny pages; 10–100 s on generated pages under load.
+
+## Root cause of the `overlaps` false negative (investigated 2026-11-30)
+- `overlaps` (Cassius `src/spec/fonts.rkt`) compares `top-outer`/`bottom-outer`/`left-outer`/`right-outer`, i.e. margin edges, and does not add the relative-position offsets `xo`/`yo`. The assertion-language edges `top`/`left`/... (`src/assertions.rkt`) are border edges plus `xo`/`yo`.
+- overlap50 (`position: relative; top: -50px`): solver proves `top-outer(B) = 100` (= bottom of A) while `top(B) = 50`; the y-axis half of `overlaps` is proved false, so `not overlaps` is Verified.
+- Control page with `margin-top: -50px` instead (accepted by Cassius): built-in again Verified, `top-outer(B) = 100` proved, separating-axis test gives a counterexample. A negative margin moves the border box but not the margin edge.
