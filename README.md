@@ -63,6 +63,7 @@ export LLM_OFFLINE=0
 | LLM only (report M2) | `env/venv/bin/python method/m3/run_m3.py --split test` |
 | Hybrid (report M3) | `env/venv/bin/python method/m4/run_m4.py --split test` |
 | Scores | `env/venv/bin/python scripts/eval.py --split test` |
+| Review panel used to check the ground truth (Chinese UI; design, element ids and a screenshot at the broken width for each bug) | `env/venv/bin/python scripts/review_server.py`, then open http://localhost:8777 |
 
 `configs/split.json` lists the dev and test pages. Prompts are in `prompts/`.
 
@@ -78,7 +79,8 @@ export LLM_OFFLINE=0
 | `results/` | per-method outputs and the tables |
 | `report/` | LaTeX sources and `main.pdf` |
 | `docs/` | the figures shown in this README (cut from the report) |
-| `review/` | the human review of the ground truth (`scripts/review_server.py` is the review web page) |
+| `review/` | the manual review of the ground truth: decisions (`*.state.json`, `*.md`) and the screenshots the review panel shows |
+| `archive/gold_before_review/` | the drafted ground-truth rules before the review (the review decisions refer to these rows) |
 
 ## TL;DR for coding agents
 

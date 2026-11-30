@@ -1,5 +1,5 @@
-<!-- Cost summed over pages (from results/<M>/<page>/cost.json) -->
-| Method | Pages | Wall (min) | Wall/page (s) | Solver calls | Solver (min) | LLM calls | In tok (k) | Out tok (k) |
+<!-- Cost summed over pages (from results/<M>/<page>/cost.json); Seq. time = sum of per-call solver + LLM seconds (sequential-equivalent; elapsed time is lower with parallelism) -->
+| Method | Pages | Seq. time (min) | Seq./page (s) | Solver calls | Solver (min) | LLM calls | In tok (k) | Out tok (k) |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | M1 | 2 | 4.0 | 120 | 12 | 3.0 | 0 | 0.0 | 0.0 |
 | M2 | 2 | 6.7 | 200 | 24 | 5.7 | 0 | 0.0 | 0.0 |

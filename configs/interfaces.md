@@ -1,6 +1,6 @@
-# Shared interfaces (FROZEN at 2026-11-30 02:46 SGT)
+# Shared data formats
 
-All workstreams read/write these formats. Paths are relative to the repo root. JSON files are UTF-8, 1 object per file unless noted.
+All scripts read/write these formats. Paths are relative to the repo root. JSON files are UTF-8, 1 object per file unless noted.
 
 ## 1. Pages and IDs
 
@@ -16,11 +16,11 @@ Every layout element in a generated page has a unique `id` (enforced by `prompts
 
 ## 3. Relation (assertion) vocabulary
 
-7 relation kinds over element ids (the plan's "left-of / above ordering" type is split into two kinds). Tolerance `TOL = 1` px everywhere (oracle and VizAssert compile identically). Boxes are **border boxes**; `L,T,R,B` = left, top, right, bottom in page coordinates; `VW` = layout viewport width (root block width).
+7 relation kinds over element ids. Tolerance `TOL = 1` px everywhere (oracle and VizAssert compile identically). Boxes are **border boxes**; `L,T,R,B` = left, top, right, bottom in page coordinates; `VW` = layout viewport width (root block width).
 
 | type | elements | holds iff | width range |
 |---|---|---|---|
-| `non_overlap` | [A, B] (unordered) | `R_A ≤ L_B+TOL ∨ R_B ≤ L_A+TOL ∨ B_A ≤ T_B+TOL ∨ B_B ≤ T_A+TOL` (separating axis, P5) | 320–1920 |
+| `non_overlap` | [A, B] (unordered) | `R_A ≤ L_B+TOL ∨ R_B ≤ L_A+TOL ∨ B_A ≤ T_B+TOL ∨ B_B ≤ T_A+TOL` (separating axis) | 320–1920 |
 | `contained` | [A, P] (A inside P) | `L_A ≥ L_P−TOL ∧ T_A ≥ T_P−TOL ∧ R_A ≤ R_P+TOL ∧ B_A ≤ B_P+TOL` | 320–1920 |
 | `in_viewport` | [A] | `L_A ≥ −TOL ∧ R_A ≤ VW+TOL` (no horizontal overflow) | 320–1920 |
 | `above` | [A, B] (ordered) | `B_A ≤ T_B+TOL` | 320–1920 |
@@ -46,7 +46,7 @@ The VizAssert rendering of an assertion is produced only by `method/vizassert_co
 
 ## 5. Oracle
 
-- Rendering: Firefox (same ESR as capture) via Selenium; page loaded **inside an `<iframe>` whose width is the target width** (P9: headless window cannot go below 500 px); iframe height 3000 px, no scrollbars.
+- Rendering: Firefox (same ESR as capture) via Selenium; page loaded **inside an `<iframe>` whose width is the target width** (a headless Firefox window cannot be narrower than about 450 px); iframe height 3000 px, no scrollbars.
 - Widths: 320, 328, …, 1920 (step 8; 201 widths). Width = iframe content width = layout viewport width `VW`.
 - Output `data/oracle/<page_id>.json`:
 ```json
@@ -69,7 +69,7 @@ For VizAssert-based methods `widths = [w, w]` with w the counterexample width.
 
 ## 8. Matching rule (evaluation)
 
-A reported bug matches a ground-truth bug iff same `page_id`, same `type`, same canonical element tuple, and the reported width interval intersects one of the GT intervals after widening both by ±16 px (two oracle steps; the scrollbar is already subtracted from the counterexample width, D5). Each GT bug is matched at most once; duplicates of an already-matched report count neither as TP nor FP (they are reported separately). Precision = TP / (#reports), Recall = TP / (#GT bugs), F1. A second, assertion-free precision ("oracle-confirmed") counts a report as correct if the oracle shows the reported relation violated anywhere in its range.
+A reported bug matches a ground-truth bug iff same `page_id`, same `type`, same canonical element tuple, and the reported width interval intersects one of the GT intervals after widening both by ±16 px (two oracle steps; the scrollbar is already subtracted from the counterexample width). Each GT bug is matched at most once; duplicates of an already-matched report count neither as TP nor FP (they are reported separately). Precision = TP / (#reports), Recall = TP / (#GT bugs), F1. A second, assertion-free precision ("oracle-confirmed") counts a report as correct if the oracle shows the reported relation violated anywhere in its range.
 
 ## 9. Cost accounting, `results/<method>/<page_id>/cost.json`
 ```json

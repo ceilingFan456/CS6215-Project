@@ -1,0 +1,700 @@
+[
+ {
+  "id": "p11791_v1:gold:000",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "header",
+   "page"
+  ],
+  "rationale": "Reference: white header bar (logo + nav, bottom rule at ~108px) sits on top of the two-column content area.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:001",
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Reference: header is a full-width bar with a full-width bottom border.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:002",
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Reference: outermost centered content container (86-1194px) holding article column and sidebar must not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:003",
+  "page_id": "p11791_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Reference: blue logo block is drawn inside the header bar, above its bottom rule.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:004",
+  "page_id": "p11791_v1",
+  "type": "contained",
+  "elements": [
+   "nav",
+   "header"
+  ],
+  "rationale": "Reference: nav links Home/Fitness/Nutrition/Weight Loss sit inside the header bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:005",
+  "page_id": "p11791_v1",
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "nav"
+  ],
+  "rationale": "Reference: logo block and nav links are distinct adjacent items in the header.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:006",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "logo",
+   "nav"
+  ],
+  "rationale": "Reference: logo at left, nav links to its right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:007",
+  "page_id": "p11791_v1",
+  "type": "same_row",
+  "elements": [
+   "logo",
+   "nav"
+  ],
+  "rationale": "Reference: logo and nav share the header row (nav vertically centered on logo).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:008",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: 'Home' precedes 'Fitness' horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:009",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: 'Fitness' precedes 'Nutrition' horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:010",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: 'Nutrition' precedes 'Weight Loss' horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:011",
+  "page_id": "p11791_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: separate, spaced nav links.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:012",
+  "page_id": "p11791_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: separate, spaced nav links.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:013",
+  "page_id": "p11791_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: separate, spaced nav links.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:014",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Reference: article column on the left, Popular Posts/Categories sidebar on the right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:015",
+  "page_id": "p11791_v1",
+  "type": "same_row",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Reference: article and sidebar start at the same height side by side at desktop.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:016",
+  "page_id": "p11791_v1",
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Reference: article column and sidebar are distinct adjacent columns separated by a vertical rule.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:017",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "main",
+   "divider"
+  ],
+  "rationale": "Reference: thin vertical rule at ~830px lies right of the article column.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:018",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "divider",
+   "sidebar"
+  ],
+  "rationale": "Reference: vertical rule lies left of the sidebar content.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:019",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "crumb-1",
+   "crumb-2"
+  ],
+  "rationale": "Reference: breadcrumb 'Home' > 'facts' in one horizontal row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:020",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "crumb-2",
+   "crumb-3"
+  ],
+  "rationale": "Reference: breadcrumb 'facts' > 'lose weight'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:021",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "crumb-3",
+   "crumb-4"
+  ],
+  "rationale": "Reference: breadcrumb 'lose weight' > 'weight loss'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:022",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "breadcrumb",
+   "title"
+  ],
+  "rationale": "Reference: breadcrumb line sits directly above the large article headline.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:023",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "title",
+   "meta"
+  ],
+  "rationale": "Reference: headline above the 'Joy  9 Apr, 2019' meta line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:024",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "meta-author",
+   "meta-date"
+  ],
+  "rationale": "Reference: author 'Joy' left of the date on the same line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:025",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "meta",
+   "share"
+  ],
+  "rationale": "Reference: meta line above the row of round colored share icons.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:026",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "share-1",
+   "share-2"
+  ],
+  "rationale": "Reference: share icons in a single horizontal row, left to right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:027",
+  "page_id": "p11791_v1",
+  "type": "equal_width",
+  "elements": [
+   "share-1",
+   "share-2"
+  ],
+  "rationale": "Reference: share icons are identical-size circles.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:028",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "share",
+   "intro"
+  ],
+  "rationale": "Reference: share icon row above the bold intro paragraph.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:029",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "intro",
+   "hero-image"
+  ],
+  "rationale": "Reference: intro paragraph above the large blue image.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:030",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "hero-image",
+   "content"
+  ],
+  "rationale": "Reference: large image above the article body paragraphs.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:031",
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "rationale": "Reference: wide (~728px) image filling the article column must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:032",
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "rationale": "Reference: fixed-width right sidebar ends at ~1194px inside the viewport; must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:033",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "popular-title",
+   "post-1"
+  ],
+  "rationale": "Reference: 'POPULAR POSTS' heading above the first post.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:034",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "post-1",
+   "post-2"
+  ],
+  "rationale": "Reference: popular posts stacked vertically (Apple and Cinnamon above 15-Minute Ab).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:035",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "post-2",
+   "post-3"
+  ],
+  "rationale": "Reference: 15-Minute Ab post above 1000 Step Challenge post.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:036",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "post-3",
+   "post-4"
+  ],
+  "rationale": "Reference: 1000 Step Challenge post above How to Lose 10 Pounds post.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:037",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "post-thumb-1",
+   "post-title-1"
+  ],
+  "rationale": "Reference: blue thumbnail at left, title text to its right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:038",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "post-thumb-2",
+   "post-title-2"
+  ],
+  "rationale": "Reference: thumbnail left of title in post 2 row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:039",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "post-thumb-3",
+   "post-title-3"
+  ],
+  "rationale": "Reference: thumbnail left of title in post 3 row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:040",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "post-thumb-4",
+   "post-title-4"
+  ],
+  "rationale": "Reference: thumbnail left of title in post 4 row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:041",
+  "page_id": "p11791_v1",
+  "type": "non_overlap",
+  "elements": [
+   "post-thumb-1",
+   "post-title-1"
+  ],
+  "rationale": "Reference: thumbnail and multi-line title are side by side; title never runs under the image.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:042",
+  "page_id": "p11791_v1",
+  "type": "non_overlap",
+  "elements": [
+   "post-thumb-2",
+   "post-title-2"
+  ],
+  "rationale": "Reference: thumbnail and long 5-line title are separate.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:043",
+  "page_id": "p11791_v1",
+  "type": "non_overlap",
+  "elements": [
+   "post-thumb-3",
+   "post-title-3"
+  ],
+  "rationale": "Reference: thumbnail and title are separate.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:044",
+  "page_id": "p11791_v1",
+  "type": "non_overlap",
+  "elements": [
+   "post-thumb-4",
+   "post-title-4"
+  ],
+  "rationale": "Reference: thumbnail and long title are separate.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:045",
+  "page_id": "p11791_v1",
+  "type": "equal_width",
+  "elements": [
+   "post-thumb-1",
+   "post-thumb-2"
+  ],
+  "rationale": "Reference: popular-post thumbnails are same-size squares.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:046",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "popular-posts",
+   "categories"
+  ],
+  "rationale": "Reference: Popular Posts block above the Categories block in the sidebar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:047",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "categories-title",
+   "cat-list"
+  ],
+  "rationale": "Reference: 'CATEGORIES' heading above the category links grid.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:048",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "cat-1",
+   "cat-2"
+  ],
+  "rationale": "Reference: '1200 calorie diet' left of 'detox' in a two-column grid.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:049",
+  "page_id": "p11791_v1",
+  "type": "same_row",
+  "elements": [
+   "cat-1",
+   "cat-2"
+  ],
+  "rationale": "Reference: '1200 calorie diet' and 'detox' share the first grid row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:050",
+  "page_id": "p11791_v1",
+  "type": "equal_width",
+  "elements": [
+   "cat-1",
+   "cat-2"
+  ],
+  "rationale": "Reference: two equal category columns (second column starts at the sidebar midpoint).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:051",
+  "page_id": "p11791_v1",
+  "type": "non_overlap",
+  "elements": [
+   "cat-1",
+   "cat-2"
+  ],
+  "rationale": "Reference: adjacent category links are distinct.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:052",
+  "page_id": "p11791_v1",
+  "type": "above",
+  "elements": [
+   "cat-1",
+   "cat-3"
+  ],
+  "rationale": "Reference: '1200 calorie diet' row above 'keto' row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p11791_v1:gold:053",
+  "page_id": "p11791_v1",
+  "type": "left_of",
+  "elements": [
+   "cat-3",
+   "cat-4"
+  ],
+  "rationale": "Reference: 'keto' left of 'low calorie' in the second grid row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ }
+]

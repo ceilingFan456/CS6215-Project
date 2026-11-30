@@ -1,4 +1,4 @@
-"""Preflight statistics of generated pages (P8): pass rate per attempt, failure stages. -> results/tables/preflight.{md,json,tex}"""
+"""Preflight statistics of generated pages: pass rate per attempt, failure stages. -> results/tables/preflight.{md,json,tex}"""
 import glob, json, os, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 recs = {os.path.basename(os.path.dirname(f)): json.load(open(f)) for f in sorted(glob.glob(os.path.join(ROOT, "data/pages/*/preflight.json")))}

@@ -1,0 +1,635 @@
+[
+ {
+  "id": "p7_v1:gold:000",
+  "page_id": "p7_v1",
+  "type": "above",
+  "elements": [
+   "header",
+   "title"
+  ],
+  "rationale": "Reference: header band (nav columns, buttons, blurb, logo; y<=110) sits above the large 'Bisagra' title (y~170).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:001",
+  "page_id": "p7_v1",
+  "type": "above",
+  "elements": [
+   "title",
+   "main"
+  ],
+  "rationale": "Reference: 'Bisagra' title is above the left body-text column starting at 'Based in Peru' (y~325).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:002",
+  "page_id": "p7_v1",
+  "type": "above",
+  "elements": [
+   "title",
+   "related"
+  ],
+  "rationale": "Reference: 'Bisagra' title is above the RELATED heading in the right column (y~325).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:003",
+  "page_id": "p7_v1",
+  "type": "above",
+  "elements": [
+   "related",
+   "related-card"
+  ],
+  "rationale": "Reference: RELATED heading sits above the Exhibition item (label, title, thumbnail, divider) at y~400.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:004",
+  "page_id": "p7_v1",
+  "type": "above",
+  "elements": [
+   "related-card",
+   "explore"
+  ],
+  "rationale": "Reference: related item with its divider line (y~560) ends well above the EXPLORE heading (y~865).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:005",
+  "page_id": "p7_v1",
+  "type": "above",
+  "elements": [
+   "explore",
+   "cards"
+  ],
+  "rationale": "Reference: EXPLORE heading precedes the three-card row (images start y~965).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:006",
+  "page_id": "p7_v1",
+  "type": "above",
+  "elements": [
+   "main",
+   "cards"
+  ],
+  "rationale": "Reference: body text column ends (~y 800) before the explore card row (~y 965), which spans beneath it horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:007",
+  "page_id": "p7_v1",
+  "type": "above",
+  "elements": [
+   "btn-donate",
+   "search-line"
+  ],
+  "rationale": "Reference: thin search underline (~y 90) sits below the DONATE/NEWSLETTER buttons.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:008",
+  "page_id": "p7_v1",
+  "type": "above",
+  "elements": [
+   "card-3-image",
+   "card-3-tag"
+  ],
+  "rationale": "Reference: in the RECORD card the 'ADDIS ABABA, ETHIOPIA' time pill sits below the image and title.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:009",
+  "page_id": "p7_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-primary",
+   "nav-secondary"
+  ],
+  "rationale": "Reference: INITIATIVES/EXHIBITIONS/LEARNING and About/Shop/Support are adjacent, distinct header columns.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:010",
+  "page_id": "p7_v1",
+  "type": "non_overlap",
+  "elements": [
+   "actions",
+   "nav-secondary"
+  ],
+  "rationale": "Reference: About/Shop/Support column is separate from the DONATE/NEWSLETTER button group.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:011",
+  "page_id": "p7_v1",
+  "type": "non_overlap",
+  "elements": [
+   "about-text",
+   "actions"
+  ],
+  "rationale": "Reference: button group + search line is separate from the ICI description paragraph.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:012",
+  "page_id": "p7_v1",
+  "type": "non_overlap",
+  "elements": [
+   "about-text",
+   "logo"
+  ],
+  "rationale": "Reference: description paragraph ends before the blue logo block at the top right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:013",
+  "page_id": "p7_v1",
+  "type": "non_overlap",
+  "elements": [
+   "btn-donate",
+   "btn-newsletter"
+  ],
+  "rationale": "Reference: DONATE and NEWSLETTER pills are side by side with a visible gap.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:014",
+  "page_id": "p7_v1",
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "related"
+  ],
+  "rationale": "Reference: body text column and RELATED heading are adjacent distinct columns at the same height.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:015",
+  "page_id": "p7_v1",
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "related-card"
+  ],
+  "rationale": "Reference: left body-text column and the right RELATED item are distinct side-by-side regions (y~400-560).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:016",
+  "page_id": "p7_v1",
+  "type": "non_overlap",
+  "elements": [
+   "related-image",
+   "related-text"
+  ],
+  "rationale": "Reference: 'EXHIBITION / Publishing Against the Grain' text sits left of the blue thumbnail without touching it.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:017",
+  "page_id": "p7_v1",
+  "type": "non_overlap",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Reference: Journal and Initiative cards are consecutive cards separated by a gutter.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:018",
+  "page_id": "p7_v1",
+  "type": "non_overlap",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Reference: Initiative and Record cards are consecutive cards separated by a gutter.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:019",
+  "page_id": "p7_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-primary",
+   "nav-secondary"
+  ],
+  "rationale": "Reference: primary nav column (x 30) is left of secondary nav column (x 242).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:020",
+  "page_id": "p7_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-secondary",
+   "actions"
+  ],
+  "rationale": "Reference: secondary nav column is left of the button group (x 404).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:021",
+  "page_id": "p7_v1",
+  "type": "left_of",
+  "elements": [
+   "actions",
+   "about-text"
+  ],
+  "rationale": "Reference: button group is left of the description paragraph (x 740).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:022",
+  "page_id": "p7_v1",
+  "type": "left_of",
+  "elements": [
+   "about-text",
+   "logo"
+  ],
+  "rationale": "Reference: description paragraph is left of the logo block at the far right (x 1158).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:023",
+  "page_id": "p7_v1",
+  "type": "left_of",
+  "elements": [
+   "btn-donate",
+   "btn-newsletter"
+  ],
+  "rationale": "Reference: DONATE pill is left of NEWSLETTER pill.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:024",
+  "page_id": "p7_v1",
+  "type": "left_of",
+  "elements": [
+   "main",
+   "related"
+  ],
+  "rationale": "Reference: two-column content: body text (x 100-610) left of the RELATED column (x 666-1180).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:025",
+  "page_id": "p7_v1",
+  "type": "left_of",
+  "elements": [
+   "related-text",
+   "related-image"
+  ],
+  "rationale": "Reference: related item text is left of its blue thumbnail.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:026",
+  "page_id": "p7_v1",
+  "type": "left_of",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Reference: Journal card (x 100) is left of Initiative card (x 477).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:027",
+  "page_id": "p7_v1",
+  "type": "left_of",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Reference: Initiative card is left of Record card (x 855).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:028",
+  "page_id": "p7_v1",
+  "type": "same_row",
+  "elements": [
+   "nav-primary",
+   "nav-secondary"
+  ],
+  "rationale": "Reference: both nav columns share the top header row (y 21-96).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:029",
+  "page_id": "p7_v1",
+  "type": "same_row",
+  "elements": [
+   "actions",
+   "nav-secondary"
+  ],
+  "rationale": "Reference: button group shares the header row with the secondary nav column.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:030",
+  "page_id": "p7_v1",
+  "type": "same_row",
+  "elements": [
+   "about-text",
+   "actions"
+  ],
+  "rationale": "Reference: description paragraph is top-aligned with the buttons in the header row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:031",
+  "page_id": "p7_v1",
+  "type": "same_row",
+  "elements": [
+   "about-text",
+   "logo"
+  ],
+  "rationale": "Reference: description paragraph and logo are top-aligned in the header row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:032",
+  "page_id": "p7_v1",
+  "type": "same_row",
+  "elements": [
+   "btn-donate",
+   "btn-newsletter"
+  ],
+  "rationale": "Reference: both pill buttons sit on the same line at y~21-51.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:033",
+  "page_id": "p7_v1",
+  "type": "same_row",
+  "elements": [
+   "main",
+   "related"
+  ],
+  "rationale": "Reference: 'Based in Peru' and the RELATED heading start at the same height (y~325).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:034",
+  "page_id": "p7_v1",
+  "type": "same_row",
+  "elements": [
+   "related-image",
+   "related-text"
+  ],
+  "rationale": "Reference: related text and thumbnail are top-aligned at y~402.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:035",
+  "page_id": "p7_v1",
+  "type": "same_row",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Reference: explore cards form a single horizontal row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:036",
+  "page_id": "p7_v1",
+  "type": "same_row",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Reference: explore cards form a single horizontal row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:037",
+  "page_id": "p7_v1",
+  "type": "equal_width",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Reference: card columns start at x 100/477/855 (equal ~377 px pitch) with the last ending at 1180, i.e. an equal three-column grid (images differ, columns do not).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:038",
+  "page_id": "p7_v1",
+  "type": "equal_width",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Reference: same equal three-column explore grid.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:039",
+  "page_id": "p7_v1",
+  "type": "contained",
+  "elements": [
+   "card-1-image",
+   "card-1"
+  ],
+  "rationale": "Reference: Journal image belongs to the first card column above its label/title.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:040",
+  "page_id": "p7_v1",
+  "type": "contained",
+  "elements": [
+   "card-2-image",
+   "card-2"
+  ],
+  "rationale": "Reference: Initiative image belongs to the second card column.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:041",
+  "page_id": "p7_v1",
+  "type": "contained",
+  "elements": [
+   "card-3-image",
+   "card-3"
+  ],
+  "rationale": "Reference: Record image belongs to the third card column.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:042",
+  "page_id": "p7_v1",
+  "type": "contained",
+  "elements": [
+   "card-3-tag",
+   "card-3"
+  ],
+  "rationale": "Reference: 'ADDIS ABABA, ETHIOPIA' pill sits within the Record card column (x 855-1170).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:043",
+  "page_id": "p7_v1",
+  "type": "contained",
+  "elements": [
+   "related-image",
+   "related-card"
+  ],
+  "rationale": "Reference: thumbnail lies inside the related item, above its bottom divider line and within x 666-1180.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:044",
+  "page_id": "p7_v1",
+  "type": "contained",
+  "elements": [
+   "related-text",
+   "related-card"
+  ],
+  "rationale": "[added by reviewer] Reference: 'EXHIBITION / Publishing Against the Grain' text lies inside the related item, above its divider line (symmetric with the thumbnail).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:045",
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Reference: outermost page container spans the 1280 px width with no horizontal overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:046",
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Reference: full-width header band from nav columns to the logo at the right edge.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:047",
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "rationale": "Reference: fixed-width logo block pinned near the right edge (x 1158-1250) must stay on screen.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p7_v1:gold:048",
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cards"
+  ],
+  "rationale": "Reference: wide three-card row spans x 100-1180 and must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ }
+]

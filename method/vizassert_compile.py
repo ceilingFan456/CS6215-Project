@@ -4,9 +4,10 @@ This is the ONLY place where relation semantics are encoded for the solver; scri
 implements the same semantics over browser boxes. All VizAssert-based methods (M1, M2, M4, M4nr)
 use this compiler, so they differ only in which relations they check.
 
-Conventions (frozen in configs/assertion_conventions.md):
+Conventions:
 * boxes are border boxes: `(left b)` = Cassius `left-border` + x offset, etc.
-* non-overlap is the separating-axis test (pitfall P5) — VizAssert's built-in `overlaps` is NOT used.
+* non-overlap is the separating-axis test. VizAssert's built-in `overlaps` is not used: it compares margin
+  edges without relative-position offsets and misses overlaps (see logs/phaseA.md).
 * TOL = 1 px slack in every comparison.
 """
 import re

@@ -5,7 +5,7 @@
 #   LLM_OFFLINE=0 bash scripts/reproduce.sh   # allow live LLM calls for cache misses (needs credentials, see README)
 #   DRY_RUN=1 bash scripts/reproduce.sh       # only print which steps would run / be skipped
 #
-# Steps whose script does not exist (yet) are skipped with a message; any other failure stops the script.
+# A step whose script is missing is skipped with a message; any other failure stops the script.
 # Prerequisite: the toolchain from env/setup.sh (Z3 4.8.8, Racket 8.10, Firefox ESR 128.5, geckodriver 0.35).
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -60,7 +60,6 @@ step "case candidates" scripts/case_candidates.py
 step "extra analyses"  scripts/eval_extra.py
 step "report macros"   scripts/make_macros.py
 step "report figures"  scripts/make_report_figs.py
-step "report tables"   scripts/make_report_tables.py
 # 4. Report
 if [ -f report/main.tex ] && command -v latexmk >/dev/null 2>&1; then
   echo "-- RUN : report: latexmk -pdf main.tex"

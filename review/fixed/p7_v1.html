@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Bisagra</title>
+<style>
+body { margin: 0; padding: 0; background-color: #f1f1f1; font-family: Arial, sans-serif; color: #000; }
+#page { position: relative; width: auto; max-width: 1280px; min-height: 1600px; }
+
+#header { position: relative; padding-top: 21px; min-height: 109px; }
+#header:after { content: ""; display: block; clear: both; }
+#nav-primary { float: left; margin: 0 0 15px 2.34375%; width: 180px; max-width: 95%; }
+#nav-secondary { float: left; margin: 0 0 15px 2.5%; width: 120px; max-width: 95%; }
+.nav-item { display: block; font-size: 20px; line-height: 25px; letter-spacing: 1px; }
+#actions { float: left; position: relative; margin: 0 0 15px 3.28125%; width: 240px; height: 70px; }
+.btn { position: absolute; top: 0; height: 28px; border: 1px solid #000; border-radius: 6px; font-size: 13px; font-weight: bold; letter-spacing: 1px; line-height: 28px; text-align: center; }
+#btn-donate { left: 0; width: 87px; }
+#btn-newsletter { left: 106px; width: 128px; }
+#search-line { position: absolute; left: 0; top: 69px; width: 212px; height: 0; border-top: 1px solid #000; }
+#about-text { float: left; margin: 0 0 15px 7.5%; width: 340px; max-width: 90%; font-size: 15px; line-height: 18px; letter-spacing: 0.5px; }
+#logo { float: left; margin: -1px 0 15px 6.09375%; width: 92px; height: 52px; background-color: #0000ff; }
+
+#title { position: relative; margin: 35px 0 0 2.34375%; font-size: 52px; line-height: 64px; font-weight: normal; }
+
+#main { float: left; position: relative; margin: 93px 0 0 7.8125%; width: 39.84375%; min-width: 280px; font-size: 20px; line-height: 25px; }
+#main h2 { margin: 0 0 25px 0; font-size: 20px; line-height: 28px; }
+#main p { margin: 0 0 25px 0; }
+
+#related { float: right; position: relative; margin: 91px 7.8125% 0 0; width: 40.15625%; min-width: 280px; }
+.section-title { margin: 0; font-size: 30px; line-height: 36px; font-weight: normal; letter-spacing: 2px; }
+#related-card { position: relative; margin-top: 46px; min-height: 158px; border-bottom: 1px solid #000; }
+#related-card:after { content: ""; display: block; clear: both; }
+.label { font-size: 13px; font-weight: bold; letter-spacing: 1px; line-height: 16px; }
+#related-text { float: left; width: 300px; max-width: 58.37%; }
+#related-text p { margin: 14px 0 0 0; font-size: 20px; line-height: 26px; }
+#related-image { float: right; width: 195px; max-width: 37.94%; height: 110px; background-color: #0000ff; border-radius: 10px; }
+
+#explore { float: right; clear: right; position: relative; margin: 300px 7.8125% 68px 0; width: 40.15625%; min-width: 280px; }
+
+#cards { clear: both; position: relative; margin: 0 7.8125%; min-height: 420px; }
+#cards:after { content: ""; display: block; clear: both; }
+.card { float: left; position: relative; margin-bottom: 30px; }
+.card-img { background-color: #0000ff; border-radius: 10px; max-width: 100%; }
+.card h3 { margin: 8px 0 0 0; font-size: 28px; line-height: 30px; font-weight: normal; }
+#card-1 { width: 30.5555%; min-width: 260px; margin-right: 4.3518%; }
+#card-1-image { margin-top: 61px; width: 325px; height: 183px; }
+#card-2 { width: 30.5555%; min-width: 260px; margin-right: 4.4444%; }
+#card-2-image { width: 273px; height: 244px; }
+#card-2 h3 { font-size: 38px; line-height: 40px; }
+#card-3 { width: 30.0925%; min-width: 260px; }
+#card-3-image { width: 183px; height: 244px; }
+.card .label { margin-top: 23px; }
+#card-3-tag { display: inline-block; margin-top: 14px; min-height: 28px; max-width: 100%; padding: 0 9px; border: 1px solid #000; border-radius: 15px; font-size: 13px; font-weight: bold; letter-spacing: 1px; line-height: 28px; }
+</style>
+</head>
+<body>
+<div id="page">
+  <div id="header">
+    <div id="nav-primary">
+      <span class="nav-item" id="nav-item-1">INITIATIVES</span>
+      <span class="nav-item" id="nav-item-2">EXHIBITIONS</span>
+      <span class="nav-item" id="nav-item-3">LEARNING</span>
+    </div>
+    <div id="nav-secondary">
+      <span class="nav-item" id="nav-item-4">About</span>
+      <span class="nav-item" id="nav-item-5">Shop</span>
+      <span class="nav-item" id="nav-item-6">Support</span>
+    </div>
+    <div id="actions">
+      <div class="btn" id="btn-donate">DONATE</div>
+      <div class="btn" id="btn-newsletter">NEWSLETTER</div>
+      <div id="search-line"></div>
+    </div>
+    <div id="about-text">Independent Curators International supports the work of curators to help create stronger art communities through experimentation, collaboration, and international engagement.</div>
+    <div id="logo"></div>
+  </div>
+
+  <h1 id="title">Bisagra</h1>
+
+  <div id="main">
+    <h2>Based in Peru. Active since 2014</h2>
+    <p><i>Bisagra</i> is a project by Andrés Pereira Paz, Christian Luza, Eliana Otta, Florencia Portocarrero, Iosu Aramburu, Kenji Quispe, Maria José Murillo and Miguel A. López.</p>
+    <p><i>Bisagra</i> functions as a meeting point in the fragmented world of the visual arts in Lima and the region, creating connections among its different manifestations, as well as other areas of research and creation. Heir to previous experiences of some of its members’ collective work (such as <i>La Culpable, La Casa Rosa,</i> and <i>Charla Parásita</i> ), Bisagra seeks to function as a space capable of embracing and circulating ideas, projects and experiments that share an interest in flexible exchanges with a critical and humorous spirit.</p>
+  </div>
+
+  <div id="related">
+    <h2 class="section-title">RELATED</h2>
+    <div id="related-card">
+      <div id="related-text">
+        <div class="label">EXHIBITION</div>
+        <p>Publishing Against the Grain</p>
+      </div>
+      <div id="related-image"></div>
+    </div>
+  </div>
+
+  <div id="explore">
+    <h2 class="section-title">EXPLORE</h2>
+  </div>
+
+  <div id="cards">
+    <div class="card" id="card-1">
+      <div class="card-img" id="card-1-image"></div>
+      <div class="label">JOURNAL</div>
+      <h3>Leah Gordon &amp; Andre Eugene Report on Trinidad</h3>
+    </div>
+    <div class="card" id="card-2">
+      <div class="card-img" id="card-2-image"></div>
+      <div class="label">INITIATIVE</div>
+      <h3>New Orleans</h3>
+    </div>
+    <div class="card" id="card-3">
+      <div class="card-img" id="card-3-image"></div>
+      <div class="label">RECORD</div>
+      <h3>Notes from Addis Ababa</h3>
+      <div id="card-3-tag">ADDIS ABABA, ETHIOPIA 12:40:53 PM</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

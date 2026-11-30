@@ -45,7 +45,7 @@ def accept(rkt, name, timeout=900):
 
 def _page_hash(rkt):
     """Hash of the capture file with the local checkout path normalized (captures embed file:// URLs), so cache
-    keys do not depend on where the repository is cloned (scripts/maintenance/migrate_solver_cache.py)."""
+    keys do not depend on where the repository is cloned."""
     return hashlib.sha256(open(rkt, "rb").read().decode().replace(ROOT, "<REPO>").encode()).hexdigest()[:16]
 
 
@@ -72,7 +72,7 @@ def verify(assertion_text, test_name, rkt, problem, wrange=(320, 1920), timeout=
     cpath = os.path.join(SOLVER_CACHE, key + ".json")
     if os.path.exists(cpath):
         r = json.load(open(cpath))
-        if not (r["status"] == "counterexample" and "cex_boxes" not in r):  # old entries lack cex geometry
+        if not (r["status"] == "counterexample" and "cex_boxes" not in r):  # re-run entries cached without counterexample boxes
             r["cached"] = True
             return r
     afile = os.path.join(SOLVER_CACHE, key + ".vizassert")
@@ -107,9 +107,9 @@ def verify(assertion_text, test_name, rkt, problem, wrange=(320, 1920), timeout=
     return r
 
 
-# ---------------------------------------------------------------- CSS whitelist scan (pitfalls P6, P7)
+# ---------------------------------------------------------------- CSS whitelist scan
 FORBIDDEN = [
-    (r"display\s*:\s*(inline-)?(flex|grid)", "display flex/grid is not modelled by Cassius (P6: silently wrong)"),
+    (r"display\s*:\s*(inline-)?(flex|grid)", "display flex/grid is not modelled by Cassius (results would be silently wrong)"),
     (r"display\s*:\s*(inline-)?table", "display table is not supported"),
     (r"\d(\.\d+)?\s*(rem|vh|vw|vmin|vmax|ch|ex|em)\b", "only px and % units are allowed (rem/em/vh/vw/... are not)"),
     (r"position\s*:\s*(sticky|fixed)", "position sticky/fixed is not allowed (use static/relative/absolute)"),

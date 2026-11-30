@@ -24,13 +24,13 @@ for page in res:
     json.dump(out, open(os.path.join(ROOT, "data/gold_assertions", f"{pid}.json"), "w"), indent=1)
     if pid in split["test"]:
         ref = pid[1:].split("_v")[0]
-        L = [f"# Gold relations for {pid} (TEST page, category: {split['categories'][pid]}) — DRAFT, agent-written, please review",
+        L = [f"# Gold relations for {pid} (TEST page, category: {split['categories'][pid]}) — DRAFT, LLM-written, to be reviewed",
              "", f"- Reference screenshot (the design intent): `data/reference/{ref}.png`",
              f"- Generated page at 1280 px (to identify ids): `data/renders/{pid}/w1280.png`; element list: `data/pages/{pid}/dom.json`",
-             f"- Machine-readable file: `data/gold_assertions/{pid}.json` (edit there, or mark lines below and the agent will apply)",
+             f"- Machine-readable file: `data/gold_assertions/{pid}.json` (edit there, or mark lines below and run scripts/apply_review.py)",
              "- Semantics: `configs/interfaces.md` §3; drafting rules: `configs/gold_guidelines.md`.",
              "- Review: put `[x]` = delete, or write a correction after `->`. Add missing relations at the end.", "",
-             f"Drafters proposed {page['drafts']} relations; the reviewer agent kept/added {len(out)}.", "",
+             f"Drafters proposed {page['drafts']} relations; the reviewing step kept/added {len(out)}.", "",
              "| # | keep? | relation | rationale (what the reference shows) |", "|---|---|---|---|"]
         for i, r in enumerate(out):
             L.append(f"| {i} | [ ] | `{r['type']}({', '.join(r['elements'])})` | {r['rationale'].replace('|', '/')} |")

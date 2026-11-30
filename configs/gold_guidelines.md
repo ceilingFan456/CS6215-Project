@@ -1,11 +1,11 @@
-# Gold relation guidelines (design intent), v1 — 2026-11-30 02:59 SGT
+# Gold relation guidelines (design intent)
 
-Gold relations describe what the **reference screenshot** (Design2Code, rendered at 1280 px) intends about the layout, expressed over the element ids of the **generated page**. They are the specification against which ground-truth bugs are defined (a gold relation that the browser oracle shows violated somewhere in its width range = a ground-truth bug). They are drafted by AI agents (labelled `drafted_by: agent`) and reviewed by the human.
+Gold relations describe what the **reference screenshot** (Design2Code, rendered at 1280 px) intends about the layout, expressed over the element ids of the **generated page**. They are the specification against which ground-truth bugs are defined (a gold relation that the browser oracle shows violated somewhere in its width range = a ground-truth bug). They are drafted by AI agents (labelled `drafted_by: agent`) and reviewed manually.
 
 Vocabulary and semantics: `configs/interfaces.md` §3 (7 kinds; safety kinds checked on 320–1920 px, arrangement kinds on 1024–1920 px).
 
 ## Rules
-1. **Intent only.** Write a relation iff the reference design clearly shows it. Never consult any verifier, oracle, method output (`results/`, `cache/`, `logs/jobs/`) or M4 prompts while drafting. Whether a relation is currently violated is irrelevant while drafting.
+1. **Intent only.** Write a relation iff the reference design clearly shows it. Never consult any verifier, oracle, method output (`results/`, `cache/`) or M4 prompts while drafting. Whether a relation is currently violated is irrelevant while drafting.
 2. **Ids** must exist in `data/pages/<page_id>/dom.json`. Map a reference region to the generated element that implements it (use the generated page's 1280 px rendering `data/renders/<page_id>/w1280.png` and `box_1280` in dom.json only for this mapping). If the generated page has no counterpart, skip it.
 3. **Coverage checklist** (go through every item):
    - a. Vertical page structure: `above` between consecutive top-level regions (header → nav → content → footer).

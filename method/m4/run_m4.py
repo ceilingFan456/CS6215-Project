@@ -2,7 +2,7 @@
 
     python method/m4/run_m4.py --split dev|test|all [--pages ...] [--no-refine]   (--no-refine = M4nr ablation)
 
-Pipeline per page (see report §Approach):
+Pipeline per page (report Section 3):
  1. SYNTHESIZE  vision LLM(reference screenshot, generated page @1280, DOM summary from the Cassius capture)
                 -> typed relations (configs/interfaces.md §3). Invalid output is fed back (<= 2 retries).
  2. VERIFY      each relation with VizAssert over its width range (baseline/verify.py; compiler method/vizassert_compile.py).
@@ -58,7 +58,7 @@ def dom_summary(pid):
 
 
 class Browser:
-    """One Firefox per page thread for witness validation and renderings (iframe trick, P9)."""
+    """One Firefox per page thread for witness validation and renderings (iframe rendering, see scripts/oracle.py)."""
 
     def __init__(self, pid):
         import oracle
@@ -158,8 +158,8 @@ def judge(pid, rel, rec, browser, ids, b1280, trace_round):
     """Witness validation + LLM verdict for one counterexample. Returns (verdict, revised|None, usage|None)."""
     w = rec["cex_width"]
     # Witness validation at the solver's (real-valued) width: the browser lays out integer widths, so check
-    # floor(w) and ceil(w); the witness is confirmed if the relation is violated at either (v3 fix, see
-    # logs/m4_iterations.md: rounding 444.7 -> 445 had hidden a real violation behind the 1-px tolerance).
+    # floor(w) and ceil(w); the witness is confirmed if the relation is violated at either (rounding alone can
+    # hide a real violation behind the 1-px tolerance, e.g. 444.7 -> 445).
     import math
     wit = []
     for wi in sorted({math.floor(w), math.ceil(w)}):

@@ -1,4 +1,4 @@
-"""Apply the human's gold review (review/<page_id>.md) to data/gold_assertions/<page_id>.json.
+"""Apply the manual gold review (review/<page_id>.md) to data/gold_assertions/<page_id>.json.
 
 Markup understood in review/<page_id>.md:
   * table row with `[x]` (or `[X]`) in the keep? column      -> relation deleted
@@ -20,7 +20,7 @@ def rel_of(m, pid, why):
 def apply(pid):
     md = open(os.path.join(ROOT, "review", f"{pid}.md")).read()
     gpath = os.path.join(ROOT, "data", "gold_assertions", f"{pid}.json")
-    # Idempotent: row numbers in review/<pid>.md always refer to the ORIGINAL agent drafts, which are archived on the
+    # Idempotent: row numbers in review/<pid>.md always refer to the original LLM drafts, which are archived on the
     # first run; later runs start again from that archive (re-running after further review edits is safe).
     apath = os.path.join(ROOT, "archive", "gold_before_review", f"{pid}.json")
     if not os.path.exists(apath):
@@ -29,7 +29,7 @@ def apply(pid):
     gold = json.load(open(apath))
     ids = {e["id"] for e in json.load(open(os.path.join(ROOT, "data", "pages", pid, "dom.json")))}
     by_idx = {int(g["id"].rsplit(":", 1)[1]): g for g in gold}
-    # relations the human explicitly decided on in the web UI (None = hand-edited .md: treat all as reviewed)
+    # relations explicitly decided on in the review web UI (None = hand-edited .md: treat all as reviewed)
     sp = os.path.join(ROOT, "review", f"{pid}.state.json")
     explicit = {int(k) for k in json.load(open(sp)).get("decisions", {})} if os.path.exists(sp) else None
     out, log = [], []
@@ -72,7 +72,7 @@ def apply(pid):
     return log
 
 if __name__ == "__main__":
-    def reviewed(pid):  # only pages the human actually reviewed (web UI state, or markup in the .md)
+    def reviewed(pid):  # only pages that were actually reviewed (web UI state, or markup in the .md)
         if os.path.exists(os.path.join(ROOT, "review", f"{pid}.state.json")):
             return True
         md = open(os.path.join(ROOT, "review", f"{pid}.md")).read()

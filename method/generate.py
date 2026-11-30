@@ -1,8 +1,8 @@
-"""Phase B: generate one CSS-2.1-whitelisted page per reference screenshot and preflight it (P8).
+"""Generate one CSS-2.1-whitelisted page per reference screenshot and preflight it.
 
 Preflight = (a) CSS whitelist scan, (b) Firefox capture at 1280px, (c) Cassius `accept`
 (the formal model must reproduce Firefox's rendering). On failure the error is fed back to the
-LLM; at most 3 attempts. Per-attempt outcomes are logged to results/preflight.json.
+LLM; at most 3 attempts. Per-attempt outcomes are logged to data/pages/<page_id>/preflight.json.
 
 usage: python method/generate.py PAGE_ID [PAGE_ID ...]     (PAGE_ID = p<d2c_id>_v<k>)
 """

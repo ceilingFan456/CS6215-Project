@@ -34,9 +34,9 @@ RANGE = {t: (DESKTOP if t in ("left_of", "same_row", "equal_width") else FULL) f
 TOL = 1.0
 WIDEN = 16             # §8: ± 16 px on both intervals
 STEP = 8               # oracle sampling step (§5)
-SAMPLED = (320, 768, 1280, 1920)   # the widths M3 looks at (RQ3)
+SAMPLED = (320, 768, 1280, 1920)   # the widths M3 looks at
 SAMPLE_TOL = 8         # a GT interval "shows at" a sampled width w if it intersects [w-8, w+8]
-NARROW_SPAN = 64       # RQ3: narrow-range bug = total violating span <= 64 px or invisible at all sampled widths
+NARROW_SPAN = 64       # narrow-range bug = total violating span <= 64 px or invisible at all sampled widths
 
 
 def log(*a):
@@ -251,7 +251,7 @@ def evaluate(root, split="test", results="results", gt="data/ground_truth", orac
          "pages": {}, "methods": {}, "per_type": {}, "per_category": {}, "cost": {}, "m4": {}, "gt_bugs": [],
          "width": {}}
 
-    # per-GT-bug records (RQ3)
+    # per-GT-bug records
     gt_rec = {}
     for pid in pages:
         for j, g in enumerate(gts[pid]):
@@ -372,7 +372,7 @@ def evaluate(root, split="test", results="results", gt="data/ground_truth", orac
         if missing_pages:
             log("[eval] WARNING: %s has no bugs.json for %d page(s): %s" % (m, len(missing_pages), " ".join(missing_pages)))
 
-    # RQ3 width analysis
+    # width analysis
     allg = M["gt_bugs"]
     groups = {"all": allg, "narrow": [g for g in allg if g["narrow"]],
               "off_sample": [g for g in allg if g["off_sample"]],
@@ -476,14 +476,14 @@ def write_tables(M, out_dir):
     write_table(out_dir, "m4", ["Method", "Initial", "Spurious", "Wrong-assert.", "Revised", "Reported", "TP",
                                 "Real bugs dropped"], rows, "lrrrrrrr",
                 "Refinement statistics (cost.json extra, summed); real bugs dropped needs trace.json['dropped']")
-    # 5. RQ3 width table
+    # 5. width table
     W = M["width"]
     rows = [[m, f2(W["recall"][m]["all"]), f2(W["recall"][m]["wide"]), f2(W["recall"][m]["narrow"]),
              f2(W["recall"][m]["off_sample"])] for m in ms]
     write_table(out_dir, "width", ["Method", "R all (n=%d)" % W["n_gt"], "R wide (n=%d)" % W["n_wide"],
                                    "R narrow (n=%d)" % W["n_narrow"], "R off-sample (n=%d)" % W["n_off_sample"]],
                 rows, "lrrrr",
-                "RQ3 recall by violating width span; narrow = span <= %d px or not visible at %s +- %d px; "
+                "Recall by violating width span; narrow = span <= %d px or not visible at %s +- %d px; "
                 "off-sample = not visible at any of those widths; median span %s px"
                 % (NARROW_SPAN, "/".join(map(str, SAMPLED)), SAMPLE_TOL, fint(W["span_median"])))
     # 1b. main table in the exact column layout of report/sections/evaluation.tex (tab:main), with its macros

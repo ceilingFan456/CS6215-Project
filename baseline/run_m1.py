@@ -1,7 +1,7 @@
 """M1 — symbolic baseline: VizAssert + GENERIC assertions (no page-specific knowledge).
 
 The generic properties (same spirit as VizAssert's bundled `no-horizontal-scroll` / `overlapping-text`,
-but with our separating-axis non-overlap, P5) are instantiated mechanically over every element with an id:
+but with our separating-axis non-overlap) are instantiated mechanically over every element with an id:
   * in_viewport(E)               for every element E
   * contained(E, P)              for every element E whose nearest id'd ancestor is P
   * non_overlap(A, B)            for every pair of siblings A, B (same nearest id'd ancestor)

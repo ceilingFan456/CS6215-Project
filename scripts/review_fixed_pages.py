@@ -7,7 +7,7 @@ ground-truth bug of the test pages.
    width w (iframe trick), draw the two elements' border boxes, check the relation on the fixed page in Firefox,
    and save review/bugshots/<page_id>_<i>_w<w>_compare.png (left: generated page = wrong; right: fixed = correct).
 """
-import io, json, os, re, sys
+import io, json, os, sys
 from PIL import Image, ImageDraw
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT); sys.path.insert(0, os.path.join(ROOT, "scripts"))

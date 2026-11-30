@@ -5,12 +5,12 @@
 
 1. baseline/testpages/sidebar.html: #side (float, 300px) / #main (margin-left: 40%):
    non_overlap(side, main) must be violated exactly for VW < 750 -> [[320, 744]].
-2. vw == iframe width at every sampled width (incl. < 500 px, pitfall P9).
+2. vw == iframe width at every sampled width (incl. < 500 px).
 3. Media queries are re-evaluated when the iframe is resized in place: boxes from the
    single-load/resize sweep equal boxes from a fresh load at that width.
 4. check() raises a clear error for a missing element id; interval merging.
 
-P9 sanity check (iframe vs real window), appends nothing, prints a markdown table:
+Sanity check (iframe vs real window), appends nothing, prints a markdown table:
     env/venv/bin/python scripts/oracle_selftest.py --sanity <page_id|path.html> ... [--widths 640,1024,1280]
 For each page/width the real Firefox window is resized until the top-level
 documentElement.clientWidth == target (and innerHeight ~= 3000, to match vh), the

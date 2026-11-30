@@ -18,12 +18,6 @@ report/*.fdb_latexmk
 report/*.bbl
 report/*.blg
 configs/llm.local.yaml
-logs/jobs/*.tmp
 configs/*.local.txt
-review/bugshots/
-review/fixed/
-review/*_ids.png
 data/candidates/
 .claude/
-logs/ai_usage.md
-logs/decisions.md

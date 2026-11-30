@@ -17,7 +17,7 @@ from method.m4.run_m4 import dom_summary, ref_png
 from baseline.runner import split_pages
 
 PROMPT = open(os.path.join(ROOT, "prompts", "m3_judge.md")).read()
-# Post-hoc fairness control (D21): M3 + the coverage checklist that M4's synthesis prompt contains.
+# M3c: M3 plus the coverage checklist that M4's synthesis prompt contains (fairness control).
 PROMPT_C = open(os.path.join(ROOT, "prompts", "m3c_judge_checklist.md")).read()
 METHOD = "M3"
 WIDTHS = [320, 768, 1280, 1920]

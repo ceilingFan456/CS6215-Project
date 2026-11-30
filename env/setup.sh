@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Rebuild the full toolchain into env/ (Ubuntu 22.04/24.04, x86_64). Idempotent.
-# Pins: Z3 4.8.8 (pitfall P1: apt's 4.8.12 hangs), Racket 8.10 CS (full distribution, includes rackunit),
-#       Firefox ESR 128.5.0, geckodriver 0.35.0, Selenium 4 (capture.py patched, P2), TypeScript 5.4.5,
+# Pins: Z3 4.8.8 (apt's 4.8.12 hangs), Racket 8.10 CS (full distribution, includes rackunit),
+#       Firefox ESR 128.5.0, geckodriver 0.35.0, Selenium 4 (capture.py patched), TypeScript 5.4.5,
 #       Cassius @ 60dad9e9b2b4de3b13451ce54cdc1bd55ca64824 + baseline/patches/*.patch.
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -29,7 +29,6 @@ fi
 if [ ! -x "$ENV/venv/bin/python" ]; then
   python3 -m venv "$ENV/venv"
   "$ENV/venv/bin/pip" install -q -r "$ENV/requirements.txt" -r "$ENV/requirements-eval.txt"
-  "$ENV/venv/bin/python" -m playwright install firefox chromium || true
 fi
 source "$ENV/activate.sh"
 if [ ! -d "$ROOT/third_party/Cassius/.git" ]; then

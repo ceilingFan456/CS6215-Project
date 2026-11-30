@@ -1,5 +1,5 @@
 """Draw every id'd element's border box (from the oracle at 1280 px) with its id onto the 1280-px rendering of each
-TEST page -> review/<page_id>_ids.png, to help the human map relation ids to page regions. No method outputs used."""
+TEST page -> review/<page_id>_ids.png, to help the reviewer map relation ids to page regions. No method outputs used."""
 import json, os
 from PIL import Image, ImageDraw
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

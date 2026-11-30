@@ -1,4 +1,4 @@
-<!-- RQ3 recall by violating width span; narrow = span <= 64 px or not visible at 320/768/1280/1920 +- 8 px; off-sample = not visible at any of those widths; median span 800 px -->
+<!-- Recall by violating width span; narrow = span <= 64 px or not visible at 320/768/1280/1920 +- 8 px; off-sample = not visible at any of those widths; median span 800 px -->
 | Method | R all (n=33) | R wide (n=33) | R narrow (n=0) | R off-sample (n=0) |
 |:---|---:|---:|---:|---:|
 | M1 | 0.70 | 0.70 | n/a | n/a |

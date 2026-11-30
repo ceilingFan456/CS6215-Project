@@ -1,0 +1,398 @@
+[
+ {
+  "id": "p8699_v1:gold:000",
+  "page_id": "p8699_v1",
+  "type": "above",
+  "elements": [
+   "header",
+   "nav"
+  ],
+  "rationale": "Reference: the logo/title header band (y 0-120) sits fully above the black nav bar (y 140).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:001",
+  "page_id": "p8699_v1",
+  "type": "above",
+  "elements": [
+   "title-large",
+   "nav"
+  ],
+  "rationale": "Reference: the large 'Richard Kissen & Associates' title ends (~y 110) above the nav bar, not running into it.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:002",
+  "page_id": "p8699_v1",
+  "type": "above",
+  "elements": [
+   "logo",
+   "nav"
+  ],
+  "rationale": "Reference: the blue logo box (y 4-120) ends above the nav bar (y 140), with a clear gap.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:003",
+  "page_id": "p8699_v1",
+  "type": "above",
+  "elements": [
+   "nav",
+   "main"
+  ],
+  "rationale": "Reference: the BOOKKEEPING text column starts (~y 270) below the nav bar (ends y 205).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:004",
+  "page_id": "p8699_v1",
+  "type": "above",
+  "elements": [
+   "nav",
+   "hero-image"
+  ],
+  "rationale": "Reference: the blue image (starts y 305) sits below the nav bar (ends y 205).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:005",
+  "page_id": "p8699_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: HOME and ABOUT are separate, spaced nav labels.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:006",
+  "page_id": "p8699_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: ABOUT and SERVICES are separate, spaced nav labels.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:007",
+  "page_id": "p8699_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: SERVICES and RESOURCES are separate, spaced nav labels.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:008",
+  "page_id": "p8699_v1",
+  "type": "non_overlap",
+  "elements": [
+   "hero-image",
+   "main"
+  ],
+  "rationale": "Reference: the text column (x 90-600) and the blue image (x 720-1170) are distinct side-by-side regions with a ~120 px gutter.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:009",
+  "page_id": "p8699_v1",
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "title-small"
+  ],
+  "rationale": "Reference: the small title starts (x ~266) to the right of the blue logo box (ends x 241); they do not touch.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:010",
+  "page_id": "p8699_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: HOME is left of ABOUT in the horizontal nav.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:011",
+  "page_id": "p8699_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: ABOUT is left of SERVICES in the horizontal nav.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:012",
+  "page_id": "p8699_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: SERVICES is left of RESOURCES in the horizontal nav.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:013",
+  "page_id": "p8699_v1",
+  "type": "same_row",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: HOME and ABOUT are on one line in the nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:014",
+  "page_id": "p8699_v1",
+  "type": "same_row",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: ABOUT and SERVICES are on one line in the nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:015",
+  "page_id": "p8699_v1",
+  "type": "same_row",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: SERVICES and RESOURCES are on one line in the nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:016",
+  "page_id": "p8699_v1",
+  "type": "left_of",
+  "elements": [
+   "main",
+   "hero-image"
+  ],
+  "rationale": "Reference: two-column content, text column (x 90-600) on the left, blue image (x 720-1170) on the right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:017",
+  "page_id": "p8699_v1",
+  "type": "same_row",
+  "elements": [
+   "hero-image",
+   "main"
+  ],
+  "rationale": "Reference: text column (y 270-612) and image (y 305-605) share the same vertical band.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:018",
+  "page_id": "p8699_v1",
+  "type": "left_of",
+  "elements": [
+   "logo",
+   "title-small"
+  ],
+  "rationale": "Reference: the blue logo box (x 41-241) is left of the small header title (starts x ~266).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:019",
+  "page_id": "p8699_v1",
+  "type": "same_row",
+  "elements": [
+   "logo",
+   "title-small"
+  ],
+  "rationale": "Reference: logo box and small title occupy the same top header row (y ~4-60).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:020",
+  "page_id": "p8699_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-1",
+   "nav"
+  ],
+  "rationale": "Reference: HOME is drawn inside the black nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:021",
+  "page_id": "p8699_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-2",
+   "nav"
+  ],
+  "rationale": "Reference: ABOUT is drawn inside the black nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:022",
+  "page_id": "p8699_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-3",
+   "nav"
+  ],
+  "rationale": "Reference: SERVICES is drawn inside the black nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:023",
+  "page_id": "p8699_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "nav"
+  ],
+  "rationale": "Reference: RESOURCES is drawn inside the black nav bar (right end x ~583 < bar end 621).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:024",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Outermost page container; the reference has no horizontal overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:025",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Full-width header band should not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:026",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-large"
+  ],
+  "rationale": "Very wide (~1040 px) large title spans most of the reference width; must stay within the viewport.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:027",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-small"
+  ],
+  "rationale": "[added by reviewer] Reference: the small serif title is a wide (~810 px, x 266-1078) single-line element; it must not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:028",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "rationale": "Fixed-width (580 px) black nav bar is a wide element that should not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:029",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "rationale": "Fixed-size (450x300 px) blue image block is wide and should stay within the viewport.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p8699_v1:gold:030",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "rationale": "Wide (~510 px) text column should not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ }
+]

@@ -1,4 +1,4 @@
-# Oracle P9 sanity check (iframe vs real window)
+# Oracle sanity check (iframe vs real window)
 
 Date: 2026-11-29. Firefox ESR 128.5 headless, geckodriver 0.35, Selenium 4 (env/venv).
 
@@ -6,7 +6,7 @@ Question: does the iframe trick (page loaded in a `scrolling="no"` iframe of wid
 VW = iframe `documentElement.clientWidth`) give the same border boxes as rendering the page in a real
 top-level window whose `documentElement.clientWidth` equals W? Only widths >= 600 are comparable, because
 headless Firefox floors the *window* width (observed: requested 400 px window -> innerWidth 450,
-clientWidth 438), which is exactly why the oracle uses the iframe (P9).
+clientWidth 438), which is exactly why the oracle uses the iframe.
 
 Method (`scripts/oracle_selftest.py --sanity`): for each page compute the full 201-width oracle via the
 iframe; then for W in 640, 800, 1024, 1280, 1920 load the page top-level, resize the window iteratively

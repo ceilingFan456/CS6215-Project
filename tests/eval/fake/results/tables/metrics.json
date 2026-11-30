@@ -1,6 +1,6 @@
 {
  "config": {
-  "root": "<REPO>/tests/eval/fake",
+  "root": "tests/eval/fake",
   "split": "test",
   "page_source": "configs/split.json",
   "pages": [
@@ -15,7 +15,10 @@
    "M4",
    "M4nr"
   ],
-  "methods_missing": [],
+  "methods_missing": [
+   "M3c",
+   "M4s4"
+  ],
   "widen_px": 16,
   "oracle_step_px": 8,
   "sampled_widths": [

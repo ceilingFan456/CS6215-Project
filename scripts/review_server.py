@@ -1,15 +1,15 @@
-"""Local web UI for the human gold review.
+"""Local web UI for the manual gold review.
 
     env/venv/bin/python scripts/review_server.py [--port 8777]
     then open http://localhost:8777  (VS Code / ssh port-forward the port if the repo is on a remote machine)
 
 Shows, per TEST page: the reference screenshot (design intent), the generated page with element ids drawn on it, and
-the agent-drafted gold relations (violated ones = ground-truth bugs are marked). For each relation: keep / delete /
+the LLM-drafted gold relations (violated ones = ground-truth bugs are marked). For each relation: keep / delete /
 correct; plus "add missing relation". Saving writes review/<page_id>.md in the markup scripts/apply_review.py reads
 (and review/<page_id>.state.json to restore the UI). Shows NO method outputs. The "Apply & regenerate" button runs
 scripts/regen_after_review.sh in the background and streams its log.
 """
-import argparse, html, json, os, re, subprocess, threading
+import argparse, html, json, os, re, subprocess
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, unquote
 
@@ -152,7 +152,7 @@ function render(){const only=$('#onlyviol').checked;let nv=0,nd=0,nc=0;
 let _t=null;function dirty(){$('#saved').textContent='保存中…';$('#saved').style.background='#eee';clearTimeout(_t);_t=setTimeout(save,500)}
 async function save(){try{const r=await fetch('/api/save/'+cur,{method:'POST',body:JSON.stringify(st)});
  if(!r.ok)throw new Error(await r.text());$('#saved').textContent='已自动保存 ✓ '+new Date().toLocaleTimeString();$('#saved').style.background='#c8e6c9'}
- catch(e){$('#saved').textContent='保存失败！请截图告诉我：'+e;$('#saved').style.background='#ffcdd2'}}
+ catch(e){$('#saved').textContent='保存失败：'+e;$('#saved').style.background='#ffcdd2'}}
 function act(i,a){const r=data.rels.find(x=>x.i==i);st.decisions[i]=Object.assign(st.decisions[i]||{},{action:a});
  if(a=='correct'&&!st.decisions[i].type){st.decisions[i].type=r.type;st.decisions[i].elements=r.elements.slice()}
  dirty();render()}

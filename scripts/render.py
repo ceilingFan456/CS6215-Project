@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Screenshot a page at an exact layout width via the iframe trick (pitfall P9).
+"""Screenshot a page at an exact layout width via the iframe rendering of scripts/oracle.py.
 
     env/venv/bin/python scripts/render.py <page_id|path.html> <width> <out.png>
     env/venv/bin/python scripts/render.py --m3 <page_id> [<page_id> ...]

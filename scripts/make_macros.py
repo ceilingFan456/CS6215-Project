@@ -1,5 +1,5 @@
 """Generate results/tables/numbers.tex: one LaTeX macro per number quoted in the report text, so that the
-report updates automatically when results are regenerated (e.g. after the human gold review).
+report updates automatically when results are regenerated (e.g. after the gold review).
 
 Naming: \\num<Split><Method><Metric>, e.g. \\numTestMfourP (precision), \\numTestMoneR, \\numTestGT (GT bugs).
 """

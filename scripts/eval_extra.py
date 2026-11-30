@@ -1,4 +1,4 @@
-"""Extra analyses for the report (D21): solver time distribution, M4 false-negative breakdown, synthesis saturation.
+"""Extra analyses for the report: solver time distribution, M4 false-negative breakdown, synthesis saturation.
 -> results/tables/extra.json (macros are emitted by scripts/make_macros.py)."""
 import glob, json, os, statistics, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

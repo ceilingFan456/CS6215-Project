@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Browser oracle (WS4): ground-truth border boxes of every id'd element at 201 widths.
+"""Browser oracle: ground-truth border boxes of every id'd element at 201 widths.
 
 Usage:
     env/venv/bin/python scripts/oracle.py p10582_v1 [p9656_v1 ...]
     env/venv/bin/python scripts/oracle.py --all [-j 6] [--force]
-    env/venv/bin/python scripts/oracle.py --html baseline/testpages/sidebar.html --out /tmp/x.json
+    env/venv/bin/python scripts/oracle.py --html baseline/testpages/sidebar.html --out x.json
 
-Rendering (interfaces.md §5, pitfall P9): the page is loaded inside an <iframe> whose
+Rendering (interfaces.md §5): the page is loaded inside an <iframe> whose
 width is the target layout width; headless Firefox floors the *window* width at 500 px,
 so the window width is never used as the layout width. The iframe is 3000 px tall with
 scrolling="no", so the layout viewport width VW = iframe width = the iframe document's

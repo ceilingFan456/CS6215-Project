@@ -1,4 +1,4 @@
-"""Judge probe (D22): can M4's LLM judge reject a WRONG assertion at all?  (RQ2 component analysis)
+"""Judge probe: can M4's LLM judge reject a wrong assertion at all?
 
 On every page, take relations that M4 synthesized and VizAssert VERIFIED (they hold), and reverse their element order
 (left_of(A,B)->left_of(B,A), above(A,B)->above(B,A), contained(A,P)->contained(P,A)). Such a reversed relation

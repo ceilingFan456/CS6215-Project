@@ -1,4 +1,4 @@
-"""Post-hoc RQ3 ablation M4s4 (D21): M4's own synthesized relations (round-1, before refinement) checked WITHOUT the
+"""Ablation M4s4: M4's own synthesized relations (round-1, before refinement) checked WITHOUT the
 solver, only in the browser at M3's four widths (320/768/1280/1920 px, restricted to each kind's range).
 A relation violated at any of those widths is reported with the interval spanned by the violating sample widths.
 Isolates what the all-width solver adds over sampling the same specification at four widths. No LLM or solver calls.
