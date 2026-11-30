@@ -1,0 +1,15 @@
+{
+ "method": "M1",
+ "page_id": "p10942_v1",
+ "wall_seconds": 15333.5,
+ "solver_calls": 143,
+ "solver_seconds": 15333.5,
+ "llm_calls": 0,
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "extra": {
+  "assertions": 143,
+  "cex": 46,
+  "errors": 0
+ }
+}

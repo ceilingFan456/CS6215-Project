@@ -1,0 +1,636 @@
+[
+ {
+  "id": "p10582_v1:gold:000",
+  "page_id": "p10582_v1",
+  "type": "above",
+  "elements": [
+   "header",
+   "nav"
+  ],
+  "rationale": "Reference: white header band with logo and title sits directly above the dark nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:001",
+  "page_id": "p10582_v1",
+  "type": "above",
+  "elements": [
+   "nav",
+   "content"
+  ],
+  "rationale": "Reference: the dark nav bar with its orange bottom border sits above the two-column content area.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:002",
+  "page_id": "p10582_v1",
+  "type": "above",
+  "elements": [
+   "content",
+   "footer"
+  ],
+  "rationale": "Reference: the dark footer bar with the Impressum link closes the page below all content.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:003",
+  "page_id": "p10582_v1",
+  "type": "above",
+  "elements": [
+   "archive-title",
+   "post-1"
+  ],
+  "rationale": "Reference: the 'interpretation English' heading and its rule come before the grey post box.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:004",
+  "page_id": "p10582_v1",
+  "type": "above",
+  "elements": [
+   "widget-upcoming",
+   "widget-congress"
+  ],
+  "rationale": "Reference: the sidebar stacks UPCOMING EVENTS above CONGRESS.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:005",
+  "page_id": "p10582_v1",
+  "type": "above",
+  "elements": [
+   "widget-congress",
+   "widget-camp"
+  ],
+  "rationale": "Reference: the CONGRESS widget comes before the CAMP widget.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:006",
+  "page_id": "p10582_v1",
+  "type": "above",
+  "elements": [
+   "widget-camp",
+   "widget-remote"
+  ],
+  "rationale": "Reference: the CAMP widget comes before REMOTE CHAOS EXPERIENCE.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:007",
+  "page_id": "p10582_v1",
+  "type": "above",
+  "elements": [
+   "widget-remote",
+   "widget-other"
+  ],
+  "rationale": "Reference: REMOTE CHAOS EXPERIENCE comes before OTHER EVENTS.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:008",
+  "page_id": "p10582_v1",
+  "type": "above",
+  "elements": [
+   "widget-other",
+   "widget-subscribe"
+  ],
+  "rationale": "Reference: OTHER EVENTS comes before SUBSCRIBE at the bottom of the sidebar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:009",
+  "page_id": "p10582_v1",
+  "type": "above",
+  "elements": [
+   "events-img",
+   "cap-1"
+  ],
+  "rationale": "Reference: the captions ('37C3: Unlocked', 'Fireshonks') sit under the blue events image.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:010",
+  "page_id": "p10582_v1",
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "site-title"
+  ],
+  "rationale": "Reference: the blue logo and 'CCC EVENT BLOG' title are separate side-by-side items with a clear gap.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:011",
+  "page_id": "p10582_v1",
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Reference: the main post column and the right sidebar are distinct, adjacent columns with a gutter.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:012",
+  "page_id": "p10582_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: ABOUT and CCC are separate nav cells divided by a thin separator.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:013",
+  "page_id": "p10582_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "[added by reviewer] Reference: CCC and ORGA-TEAMS are separate nav cells divided by a thin separator.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:014",
+  "page_id": "p10582_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: ORGA-TEAMS and RECORDINGS are separate nav cells divided by a thin separator.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:015",
+  "page_id": "p10582_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-4",
+   "search"
+  ],
+  "rationale": "Reference: the last nav item RECORDINGS and the right-aligned search box share the nav bar and must not collide.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:016",
+  "page_id": "p10582_v1",
+  "type": "non_overlap",
+  "elements": [
+   "search",
+   "search-btn"
+  ],
+  "rationale": "Reference: the search input and the orange search button sit next to each other without overlapping.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:017",
+  "page_id": "p10582_v1",
+  "type": "non_overlap",
+  "elements": [
+   "cap-1",
+   "cap-2"
+  ],
+  "rationale": "Reference: the two event captions are separate adjacent labels.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:018",
+  "page_id": "p10582_v1",
+  "type": "left_of",
+  "elements": [
+   "logo",
+   "site-title"
+  ],
+  "rationale": "Reference: the logo is at the left of the header and the site title is to its right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:019",
+  "page_id": "p10582_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: the nav reads ABOUT then CCC, left to right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:020",
+  "page_id": "p10582_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: the nav reads CCC then ORGA-TEAMS, left to right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:021",
+  "page_id": "p10582_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: the nav reads ORGA-TEAMS then RECORDINGS, left to right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:022",
+  "page_id": "p10582_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-4",
+   "search"
+  ],
+  "rationale": "Reference: the nav items are on the left and the search box is right-aligned in the bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:023",
+  "page_id": "p10582_v1",
+  "type": "left_of",
+  "elements": [
+   "search",
+   "search-btn"
+  ],
+  "rationale": "Reference: the orange search button is directly right of the 'Search Blog...' input.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:024",
+  "page_id": "p10582_v1",
+  "type": "left_of",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Reference: two-column desktop layout, main column on the left and sidebar on the right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:025",
+  "page_id": "p10582_v1",
+  "type": "left_of",
+  "elements": [
+   "cap-1",
+   "cap-2"
+  ],
+  "rationale": "Reference: the caption '37C3: Unlocked' is to the left of 'Fireshonks' under the image.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:026",
+  "page_id": "p10582_v1",
+  "type": "same_row",
+  "elements": [
+   "logo",
+   "site-title"
+  ],
+  "rationale": "Reference: the logo and site title share one header row, title vertically centred on the logo.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:027",
+  "page_id": "p10582_v1",
+  "type": "same_row",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: all nav items sit in one horizontal bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:028",
+  "page_id": "p10582_v1",
+  "type": "same_row",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "[added by reviewer] Reference: CCC and ORGA-TEAMS sit on the same single-row nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:029",
+  "page_id": "p10582_v1",
+  "type": "same_row",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "[added by reviewer] Reference: ORGA-TEAMS and RECORDINGS sit on the same single-row nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:030",
+  "page_id": "p10582_v1",
+  "type": "same_row",
+  "elements": [
+   "search",
+   "search-btn"
+  ],
+  "rationale": "Reference: the search input and its orange button form one row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:031",
+  "page_id": "p10582_v1",
+  "type": "same_row",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Reference: the main column and the sidebar both start just below the nav and sit side by side.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:032",
+  "page_id": "p10582_v1",
+  "type": "same_row",
+  "elements": [
+   "cap-1",
+   "cap-2"
+  ],
+  "rationale": "Reference: the two captions sit on one line under the image.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:033",
+  "page_id": "p10582_v1",
+  "type": "equal_width",
+  "elements": [
+   "cap-1",
+   "cap-2"
+  ],
+  "rationale": "Reference: the two captions split the image width into equal halves, each centred in its half.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:034",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Reference: the blue logo is drawn inside the white header band.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:035",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "site-title",
+   "header"
+  ],
+  "rationale": "Reference: the site title 'CCC EVENT BLOG' is drawn inside the white header band.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:036",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-1",
+   "nav"
+  ],
+  "rationale": "Reference: ABOUT is inside the dark nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:037",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-2",
+   "nav"
+  ],
+  "rationale": "Reference: CCC is inside the dark nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:038",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-3",
+   "nav"
+  ],
+  "rationale": "Reference: ORGA-TEAMS is inside the dark nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:039",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "nav"
+  ],
+  "rationale": "Reference: RECORDINGS is inside the dark nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:040",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "search",
+   "nav"
+  ],
+  "rationale": "Reference: the search input sits inside the dark nav bar on the right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:041",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "search-btn",
+   "nav"
+  ],
+  "rationale": "Reference: the orange search button sits inside the dark nav bar, short of its right edge.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:042",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "read-more",
+   "post-1"
+  ],
+  "rationale": "Reference: the dark 'Read more ...' button is inside the bottom right of the grey post box.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:043",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "events-img",
+   "widget-upcoming"
+  ],
+  "rationale": "Reference: the blue events image is part of the UPCOMING EVENTS widget, below its heading.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:044",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "main",
+   "content"
+  ],
+  "rationale": "Reference: the main column lies within the white content area of the page card.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:045",
+  "page_id": "p10582_v1",
+  "type": "contained",
+  "elements": [
+   "sidebar",
+   "content"
+  ],
+  "rationale": "Reference: the sidebar lies within the white content area of the page card.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:046",
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Reference: the centred white page card (about 1080 px wide) is fully visible with no horizontal overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:047",
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "rationale": "Reference: the full-width dark nav bar with right-aligned search spans the page card and must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10582_v1:gold:048",
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer"
+  ],
+  "rationale": "Reference: the full-width dark footer bar with right-aligned text spans the page card and must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ }
+]

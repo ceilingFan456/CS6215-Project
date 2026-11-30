@@ -1,0 +1,56 @@
+[
+ {
+  "id": "p9656_v1:gold:041",
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Reference: fixed-width (960 px) centered header box must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false,
+  "widths": [
+   [
+    320,
+    952
+   ]
+  ]
+ },
+ {
+  "id": "p9656_v1:gold:043",
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero"
+  ],
+  "rationale": "Reference: hero is a top-level centered 960-px container.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false,
+  "widths": [
+   [
+    320,
+    952
+   ]
+  ]
+ },
+ {
+  "id": "p9656_v1:gold:044",
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "rationale": "Reference: top-level centered 960-px two-column content container.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false,
+  "widths": [
+   [
+    320,
+    952
+   ]
+  ]
+ }
+]

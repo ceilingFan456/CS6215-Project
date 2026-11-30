@@ -1,0 +1,100 @@
+[
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   1066.0,
+   1066.0
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1066.0px; The page wrapper has a fixed width of 1080 px, so at a 1066 px window it overflows to the right by 14 px and forces horizontal scrolling; the search button is clipped at the window edge. The reference intends a centered wrapper that fits the window, and the defect policy counts horizontal overflow at any width from 320 px up as a defect, so the relation is correct and the re-implementation is at fault.",
+  "assertion_id": "p10582_v1:M4:000"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   1067.6004,
+   1067.6004
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1067.6px; The header keeps a fixed 1080 px width, so at a 1067 px window its right edge sits at 1080 px and sticks out of the viewport, forcing horizontal scrolling (the search button is visibly clipped). Under the study's policy, horizontal overflow at any width from 320 px up is a genuine defect, and in_viewport(header) correctly captures the intended layout.",
+  "assertion_id": "p10582_v1:M4:001"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   1077.9242,
+   1077.9242
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1077.9px; The nav keeps a fixed 1080 px width, so at a 1077 px window it extends to x=1080 and sticks out 3 px past the viewport, forcing horizontal scrolling. The defect policy counts any horizontal overflow from 320 px up as a defect, even when it comes from a fixed width, and the relation correctly captures the intent that the nav bar stays within the window.",
+  "assertion_id": "p10582_v1:M4:002"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "widths": [
+   1066.0,
+   1066.0
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1066.0px; The reference intends the main content area to sit fully inside the window. At 1066 px the re-implementation keeps a fixed 1080 px width, so content spans 0\u20131080 and sticks out 14 px past the viewport, forcing horizontal scrolling; the defect policy counts this as a defect even when a fixed width makes it unavoidable.",
+  "assertion_id": "p10582_v1:M4:003"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer"
+  ],
+  "widths": [
+   1066.5,
+   1066.5
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1066.5px; The reference shows the footer as a full-width bar inside the page container, so it should never stick out of the window. At 1066 px the footer keeps a fixed 1080 px width, overflows the viewport to x=1080, and forces horizontal scrolling, which the defect policy counts as a defect.",
+  "assertion_id": "p10582_v1:M4:004"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "search"
+  ],
+  "widths": [
+   1040.9279,
+   1040.9279
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1040.9px; At 1040 px the search box spans to x=1043, past the 1040 px window edge, so it forces horizontal scrolling; the page container also appears not to shrink (sidebar and footer text are cut off on the right). The reference keeps search fully on screen, and the defect policy treats horizontal overflow as a defect even when a fixed width causes it.",
+  "assertion_id": "p10582_v1:M4:005"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "widths": [
+   380.4725,
+   380.4725
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 380.5px; The reference intends the sidebar to be visible inside the page. At 380 px the re-implementation keeps a fixed-width two-column layout, which places the sidebar at x=729\u20131055, entirely off-screen, and forces horizontal scrolling. Under policy (1), horizontal overflow at any width from 320 px up is a defect.",
+  "assertion_id": "p10582_v1:M4:006"
+ }
+]

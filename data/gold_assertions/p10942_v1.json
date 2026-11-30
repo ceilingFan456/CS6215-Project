@@ -1,0 +1,597 @@
+[
+ {
+  "id": "p10942_v1:gold:000",
+  "page_id": "p10942_v1",
+  "type": "above",
+  "elements": [
+   "header",
+   "content"
+  ],
+  "rationale": "Reference: white header bar with logo and nav (y 0-88) sits above the two-column content area.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:001",
+  "page_id": "p10942_v1",
+  "type": "above",
+  "elements": [
+   "content",
+   "footer"
+  ],
+  "rationale": "Reference: the content columns end around y 1230, before the black footer band starts at y~1284.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:002",
+  "page_id": "p10942_v1",
+  "type": "non_overlap",
+  "elements": [
+   "header",
+   "content"
+  ],
+  "rationale": "Reference: the header bar (with drop shadow) and the content area below it are separate regions (checklist b: header vs content).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:003",
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Reference: header is a full-width white bar, edge to edge at 1280; must not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:004",
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "rationale": "Reference: wide centered 80-1200 container holding the text column and contact form is the outermost content wrapper; must fit the viewport.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p10942_v1:gold:005",
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer"
+  ],
+  "rationale": "Reference: footer is a full-width black band; must not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:006",
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Reference: blue logo block is drawn inside the white header bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:007",
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-1",
+   "header"
+  ],
+  "rationale": "Reference: the first nav link 'Home' is inside the header bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p10942_v1:gold:008",
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "header"
+  ],
+  "rationale": "Reference: the last nav link 'IT Asset Disposition' is inside the header bar at its right edge (~1192).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p10942_v1:gold:009",
+  "page_id": "p10942_v1",
+  "type": "left_of",
+  "elements": [
+   "logo",
+   "nav"
+  ],
+  "rationale": "Reference: logo at the left (x 80-180), nav links to its right in the same header row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:010",
+  "page_id": "p10942_v1",
+  "type": "same_row",
+  "elements": [
+   "logo",
+   "nav"
+  ],
+  "rationale": "Reference: logo and nav links are vertically centered in one header row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:011",
+  "page_id": "p10942_v1",
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "nav"
+  ],
+  "rationale": "Reference: clear gap between the blue logo and the 'Home' link.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:012",
+  "page_id": "p10942_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: 'Home' precedes 'Sell Excess IT Equipment' left to right in one nav row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:013",
+  "page_id": "p10942_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: 'Sell Excess IT Equipment' precedes 'Buy Used IT Equipment'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:014",
+  "page_id": "p10942_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: 'Buy Used IT Equipment' precedes 'IT Asset Disposition'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:015",
+  "page_id": "p10942_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: adjacent nav links are clearly separated.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:016",
+  "page_id": "p10942_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: adjacent nav links are clearly separated.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:017",
+  "page_id": "p10942_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: adjacent nav links are clearly separated.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:018",
+  "page_id": "p10942_v1",
+  "type": "left_of",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Reference: main text column (x 80-760) is left of the CONTACT US form column (x 803-1200).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:019",
+  "page_id": "p10942_v1",
+  "type": "same_row",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Reference: article title and 'CONTACT US' both start at y~130, side by side.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:020",
+  "page_id": "p10942_v1",
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Reference: gutter between the text column (ends ~x760) and the form column (starts ~x803).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:021",
+  "page_id": "p10942_v1",
+  "type": "above",
+  "elements": [
+   "title",
+   "sub-1"
+  ],
+  "rationale": "Reference: big 'Problems We Solve - Buffalo, NY' title is above the first green subheading.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:022",
+  "page_id": "p10942_v1",
+  "type": "above",
+  "elements": [
+   "sub-1",
+   "sub-2"
+  ],
+  "rationale": "Reference: 'PROBLEMS WE HELP BUSINESSES...' heading and its paragraphs come before 'GREENTEK SOLUTIONS HAS OVER 30 YEARS...'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:023",
+  "page_id": "p10942_v1",
+  "type": "above",
+  "elements": [
+   "sub-2",
+   "list"
+  ],
+  "rationale": "Reference: second subheading is directly above the bulleted services list.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:024",
+  "page_id": "p10942_v1",
+  "type": "above",
+  "elements": [
+   "contact-title",
+   "field-name"
+  ],
+  "rationale": "Reference: 'CONTACT US' heading sits above the first form row (Full Name).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:025",
+  "page_id": "p10942_v1",
+  "type": "above",
+  "elements": [
+   "field-name",
+   "field-phone"
+  ],
+  "rationale": "Reference: Full Name row is above the Phone Number row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:026",
+  "page_id": "p10942_v1",
+  "type": "above",
+  "elements": [
+   "field-email",
+   "field-location"
+  ],
+  "rationale": "[added by reviewer] Reference: in the right form column, Email field is above Equipment Location (second form row).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:027",
+  "page_id": "p10942_v1",
+  "type": "above",
+  "elements": [
+   "field-phone",
+   "field-comment"
+  ],
+  "rationale": "Reference: Phone/Location row is above the full-width comment textarea.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:028",
+  "page_id": "p10942_v1",
+  "type": "above",
+  "elements": [
+   "field-comment",
+   "submit"
+  ],
+  "rationale": "Reference: comment textarea is above the gray Submit button.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:029",
+  "page_id": "p10942_v1",
+  "type": "left_of",
+  "elements": [
+   "field-name",
+   "field-email"
+  ],
+  "rationale": "Reference: Full Name on the left, Email on the right in the form's first row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:030",
+  "page_id": "p10942_v1",
+  "type": "same_row",
+  "elements": [
+   "field-name",
+   "field-email"
+  ],
+  "rationale": "Reference: Full Name and Email labels/inputs are aligned in one row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:031",
+  "page_id": "p10942_v1",
+  "type": "non_overlap",
+  "elements": [
+   "field-name",
+   "field-email"
+  ],
+  "rationale": "Reference: small gap between the two adjacent input boxes.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:032",
+  "page_id": "p10942_v1",
+  "type": "equal_width",
+  "elements": [
+   "field-name",
+   "field-email"
+  ],
+  "rationale": "Reference: the two first-row inputs are equally wide halves (~191 px each).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:033",
+  "page_id": "p10942_v1",
+  "type": "left_of",
+  "elements": [
+   "field-phone",
+   "field-location"
+  ],
+  "rationale": "Reference: Phone Number on the left, Equipment Location on the right in the second form row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:034",
+  "page_id": "p10942_v1",
+  "type": "same_row",
+  "elements": [
+   "field-phone",
+   "field-location"
+  ],
+  "rationale": "Reference: the second row's two fields are aligned at the same height.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:035",
+  "page_id": "p10942_v1",
+  "type": "non_overlap",
+  "elements": [
+   "field-phone",
+   "field-location"
+  ],
+  "rationale": "Reference: gap between the phone and location inputs.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:036",
+  "page_id": "p10942_v1",
+  "type": "equal_width",
+  "elements": [
+   "field-phone",
+   "field-location"
+  ],
+  "rationale": "Reference: the two second-row inputs are equally wide halves.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:037",
+  "page_id": "p10942_v1",
+  "type": "left_of",
+  "elements": [
+   "footer-about",
+   "footer-links"
+  ],
+  "rationale": "Reference: footer about text (x 80-480) is left of the LINKS column (x~629).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:038",
+  "page_id": "p10942_v1",
+  "type": "left_of",
+  "elements": [
+   "footer-links",
+   "footer-contact"
+  ],
+  "rationale": "Reference: LINKS column is left of the CONTACT column (x~971).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:039",
+  "page_id": "p10942_v1",
+  "type": "same_row",
+  "elements": [
+   "footer-about",
+   "footer-links"
+  ],
+  "rationale": "Reference: about text and LINKS heading start at the same top in the footer.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:040",
+  "page_id": "p10942_v1",
+  "type": "same_row",
+  "elements": [
+   "footer-links",
+   "footer-contact"
+  ],
+  "rationale": "Reference: LINKS and CONTACT headings are aligned in one row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:041",
+  "page_id": "p10942_v1",
+  "type": "non_overlap",
+  "elements": [
+   "footer-about",
+   "footer-links"
+  ],
+  "rationale": "Reference: wide gap between the about paragraph and the links column.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:042",
+  "page_id": "p10942_v1",
+  "type": "non_overlap",
+  "elements": [
+   "footer-links",
+   "footer-contact"
+  ],
+  "rationale": "Reference: links column and contact column are separated.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p10942_v1:gold:043",
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "footer-about",
+   "footer"
+  ],
+  "rationale": "Reference: about paragraph is drawn on the black footer background.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p10942_v1:gold:044",
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "footer-links",
+   "footer"
+  ],
+  "rationale": "Reference: LINKS column is drawn on the black footer background.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p10942_v1:gold:045",
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "footer-contact",
+   "footer"
+  ],
+  "rationale": "Reference: CONTACT column is drawn on the black footer background.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ }
+]

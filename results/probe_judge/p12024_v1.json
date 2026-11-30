@@ -1,0 +1,102 @@
+[
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "sidebar",
+    "main"
+   ]
+  },
+  "probe": [
+   "main",
+   "sidebar"
+  ],
+  "solver": "cex",
+  "cex_width": 1822.734755,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "sidebar",
+    "main"
+   ],
+   "rationale": "In the reference desktop layout the sidebar column sits to the left of the main content column."
+  },
+  "explanation": "The reference design puts the sidebar (cart and Shop/Pages menus) on the left and the main content on the right, so the relation has its elements reversed. It is also violated at 1280 px (sidebar 34\u2013238, main 334\u20131234), and the 1822 px render keeps the same correct sidebar-then-main row."
+ },
+ {
+  "original": {
+   "type": "above",
+   "elements": [
+    "header",
+    "wrapper"
+   ]
+  },
+  "probe": [
+   "wrapper",
+   "header"
+  ],
+  "solver": "cex",
+  "cex_width": 1200.05,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "above",
+   "elements": [
+    "header",
+    "wrapper"
+   ],
+   "rationale": "The header (logo banner) sits above the main wrapper containing the sidebar and content; this vertical order must hold at all widths."
+  },
+  "explanation": "The relation has the element order reversed. In the reference, the header occupies the top (0\u2013354) and the wrapper starts below it at 354, so the stated relation fails even at 1280 px; the 1200 px geometry matches that same intended order."
+ },
+ {
+  "original": {
+   "type": "contained",
+   "elements": [
+    "cart-items",
+    "cart"
+   ]
+  },
+  "probe": [
+   "cart",
+   "cart-items"
+  ],
+  "solver": "cex",
+  "cex_width": 1200.0,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "contained",
+   "elements": [
+    "cart-items",
+    "cart"
+   ],
+   "rationale": "The '0 items' label is drawn inside the bordered cart widget in the sidebar."
+  },
+  "explanation": "The element order is reversed. 'cart' is the bordered cart box, and 'cart-items' is the '0 items' text inside it. The relation fails at every width, including 1280 px (cart 34\u2013238 vs cart-items 72\u2013117.1), because the inner label can never contain the outer box."
+ },
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "cart-items",
+    "cart-total"
+   ]
+  },
+  "probe": [
+   "cart-total",
+   "cart-items"
+  ],
+  "solver": "cex",
+  "cex_width": 1186.67129,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "cart-items",
+    "cart-total"
+   ],
+   "rationale": "Inside the cart box, the item count is shown on the left and the cart total on the right, on the same row."
+  },
+  "explanation": "In the reference, the cart shows '0 items' (cart-items, x\u224872\u2013117) to the left of '$ 0.00' (cart-total, x\u2248188\u2013227), so the asserted element order is reversed. It fails at every width, including in the reference itself, and is not a defect at 1186 px."
+ }
+]

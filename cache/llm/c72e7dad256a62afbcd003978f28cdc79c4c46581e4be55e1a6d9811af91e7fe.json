@@ -1,0 +1,29 @@
+{
+ "tag": "generate:p4518_v2:1",
+ "provider": "anthropic",
+ "model": "claude-opus-5-5",
+ "temperature": null,
+ "max_tokens": 16000,
+ "system": null,
+ "request": [
+  {
+   "content": [
+    {
+     "text": "You are a front-end developer. Re-create the web page shown in the screenshot as a single, self-contained HTML file.\nThe screenshot was taken in a browser window 1280 px wide. Blue rectangles in the screenshot are image placeholders.\n\nHard technical constraints (the page will be analysed by a formal CSS 2.1 layout verifier that supports only this fragment):\n- One HTML file with a single `<style>` element in `<head>`. No JavaScript, no external resources, no web fonts (use `font-family: Arial, sans-serif` or `Georgia, serif`).\n- Units: only `px` and `%`. No `em`, `rem`, `vh`, `vw`, `calc()`, `min()/max()/clamp()`, CSS variables or `@media`/`@import`/`@font-face`.\n- `display` may only be `block`, `inline`, `inline-block` or `none`. No flexbox, grid, tables or CSS columns.\n- Layout tools you may use: normal flow, `float`/`clear`, `position: static | relative | absolute`, margins (incl. `auto`), padding, borders, `width`/`height`/`min-width`/`max-width` in px or %, `text-align`, `line-height`, `font-size` in px, colors.\n- No `transform`, `transition`, `animation`, `position: fixed/sticky`.\n- Do not use `<img>`, `<svg>`, `<table>`, `<input>`, `<button>`, `<textarea>`, `<select>`, `<iframe>`. Draw images as `<div>`s with a solid `background-color: #0000ff` and an explicit width and height; draw form fields and buttons as styled `<div>`s.\n\nStructure requirements:\n- Give every layout element a unique, meaningful `id` (lower-case, letters/digits/hyphens, e.g. `header`, `logo`, `nav`, `nav-item-2`, `sidebar`, `main`, `card-3`, `footer`). \"Layout element\" = any container, column, bar, card, image placeholder, button, or navigation item, i.e. every block or inline-block box that participates in the page layout. Plain text tags inside them (p, h1\u2013h6, span, a inside a paragraph) do not need ids.\n- Keep the visible text short but representative (you may shorten long paragraphs to 1\u20133 sentences), and reproduce at most the first ~1600 px of the page height.\n\nReproduce the layout of the screenshot as faithfully as you can at 1280 px. Return only the HTML in one ```html fenced block.\n\n(Independent implementation variant 2.)\n",
+     "type": "text"
+    },
+    {
+     "sha256": "76f22c1fcfd7461620fa00ccb391d06253b4d6eccdee540c13b5ccaf98a04239",
+     "type": "image"
+    }
+   ],
+   "role": "user"
+  }
+ ],
+ "text": "```html\n<!DOCTYPE html>\n<html>\n<head>\n<style>\nbody { margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #ffffff; }\n#hero { background-color: #111111; height: 612px; position: relative; }\n#header { position: absolute; left: 48px; top: 0; width: 1184px; height: 61px; border-bottom: 1px solid #555555; }\n#site-title { position: absolute; left: 0; top: 14px; font-family: Georgia, serif; font-size: 24px; line-height: 32px; color: #ffffff; }\n#nav { position: absolute; right: 0; top: 22px; height: 20px; }\n.nav-item { display: inline-block; margin-left: 33px; font-size: 15px; line-height: 20px; letter-spacing: 1px; color: #ffffff; }\n#nav-item-1 { font-weight: bold; margin-left: 0; }\n#hero-content { position: absolute; left: 242px; top: 262px; width: 800px; }\n#hero-title { margin: 0; font-family: Georgia, serif; font-weight: normal; font-size: 64px; line-height: 76px; color: #ffffff; }\n#hero-address { margin: 8px 0 0 0; font-size: 22px; line-height: 33px; color: #ffffff; }\n#welcome { padding: 56px 0 104px 0; text-align: center; }\n#welcome-title { margin: 0 0 26px 0; font-size: 22px; line-height: 30px; font-weight: normal; color: #1b1b1b; }\n#welcome-text { width: 720px; margin: 0 auto; font-size: 16px; line-height: 24px; color: #555555; }\n#welcome-text p { margin: 0 0 24px 0; }\n#footer { background-color: #000000; height: 182px; padding-top: 0; text-align: center; position: relative; }\n#copyright { position: absolute; left: 0; top: 56px; width: 100%; font-size: 14px; line-height: 20px; color: #aaaaaa; }\n#footer-rule { position: absolute; left: 615px; top: 101px; width: 50px; height: 1px; background-color: #333333; }\n</style>\n</head>\n<body>\n<div id=\"hero\">\n  <div id=\"header\">\n    <div id=\"site-title\">At Tyland Baptist Church...YOU are loved!</div>\n    <div id=\"nav\">\n      <div class=\"nav-item\" id=\"nav-item-1\">HOME</div><div class=\"nav-item\" id=\"nav-item-2\">ABOUT US</div><div class=\"nav-item\" id=\"nav-item-3\">SERMONS</div><div class=\"nav-item\" id=\"nav-item-4\">SUPPORT TBC</div>\n    </div>\n  </div>\n  <div id=\"hero-content\">\n    <h1 id=\"hero-title\">Tyland Baptist Church</h1>\n    <p id=\"hero-address\">2818 Silver Creek Dr.<br>Tyler, Texas 75702<br><br>[PHONE REDACTED]</p>\n  </div>\n</div>\n<div id=\"welcome\">\n  <h2 id=\"welcome-title\">Welcome!</h2>\n  <div id=\"welcome-text\">\n    <p>At Tyland Baptist Church, our mission is simple: \"To know the Lord Jesus Christ, and to make Him known.\" Both are lifelong pursuits, and we'd love to have you join us...no matter where you are along either journeys.</p>\n    <p><b>\"At Tyland Baptist Church... <i>YOU</i> are <u>Loved </u>!\"</b></p>\n    <p>We invite you to join us anytime during <b>our weekly worship schedule:</b></p>\n    <p><b><u>Sundays</u></b><br>9:25 a.m. -- Prayer Meeting<br>9:40 a.m. -- Sunday School<br>10:40 a.m. -- Worship Service<br>6:00 p.m. -- Worship Service</p>\n    <p><b><u>Wednesdays</u></b><br>6:30 p.m. -- Prayer Meeting and Study</p>\n  </div>\n</div>\n<div id=\"footer\">\n  <div id=\"copyright\">Copyright \u00a9 2023 Tyland Baptist Church - All Rights Reserved.</div>\n  <div id=\"footer-rule\"></div>\n</div>\n</body>\n</html>\n```",
+ "usage": {
+  "input_tokens": 3164,
+  "output_tokens": 1473,
+  "seconds": 11.13
+ }
+}

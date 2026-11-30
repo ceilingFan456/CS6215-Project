@@ -1,0 +1,45 @@
+[
+ {
+  "page": "p11791_v2",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 3532,
+   "output_tokens": 2602,
+   "seconds": 20.58
+  },
+  "stage": "css_scan",
+  "ok": false,
+  "errors": [
+   "transform/transition/animation are not allowed (found `; color: #000; text-transform: uppercase`)"
+  ]
+ },
+ {
+  "page": "p11791_v2",
+  "attempt": 2,
+  "tokens": {
+   "input_tokens": 6228,
+   "output_tokens": 2815,
+   "seconds": 19.48
+  },
+  "stage": "accept",
+  "ok": false,
+  "accept_seconds": 17.1,
+  "errors": [
+   "        ([TEXT :x 942 :y 947/2 :w 2909/20 :h 20]))\n       ([LINE]\n        ([TEXT :x 942 :y 989/2 :w 6601/30 :h 20]))\n       ([LINE]\n        ([TEXT :x 942 :y 1031/2 :w 323/6 :h 20]))))\n     ([BLOCK :x 841 :y 581 :w 347 :h 105 :elt 52]\n      ([BLOCK :x 841 :y 581 :w 85 :h 85 :elt 53])\n      ([BLOCK :x 942 :y 581 :w 246 :h 84 :elt 54]\n       ([LINE]\n        ([TEXT :x 942 :y 1163/2 :w 730/3 :h 20]))\n       ([LINE]\n        ([TEXT :x 942 :y 1205/2 :w 3173/15 :h 20]))\n       ([LINE]\n        ([TEXT :x 942 :y 1247/2 :w 4539/20 :h 20]))\n       ([LINE]\n        ([TEXT :x 942 :y 1289/2 :w 646/3 :h 20]))))\n     ([BLOCK :x 841 :y 710 :w 347 :h 24 :elt 55]\n      ([LINE]\n       ([TEXT :x 841 :y 1421/2 :w 621/5 :h 23])))\n     ([BLOCK :x 841 :y 750 :w 347 :h 78 :elt 56]\n      ([LINE]\n       ([INLINE :x 841 :y 750 :w 170 :h 29 :elt 57]\n        ([LINE]\n         ([TEXT :x 841 :y 753 :w 8873/60 :h 23])))\n       ([INLINE :x 1011 :y 750 :w 170 :h 29 :elt 58]\n        ([LINE]\n         ([TEXT :x 1011 :y 753 :w 152/3 :h 23])))\n       ([TEXT :x 1181 :y 750 :w 0 :h 19]))\n      ([LINE]\n       ([INLINE :x 841 :y 789 :w 170 :h 29 :elt 59]\n        ([LINE]\n         ([TEXT :x 841 :y 792 :w 586/15 :h 23])))\n       ([INLINE :x 1011 :y 789 :w 170 :h 29 :elt 60]\n        ([LINE]\n         ([TEXT :x 1011 :y 792 :w 5893/60 :h 23]))))))))))\n[   0.000s] Read 1 documents with 61 elements, 181 boxes, 145 rules, and 8 fonts\n[   0.779s] Produced 7361 constraints of 65922 terms\n[   9.443s] Prepared 26598 constraints of 491599 terms\n[   5.587s] Found core with 5 constraints\nRejected."
+  ]
+ },
+ {
+  "page": "p11791_v2",
+  "attempt": 3,
+  "tokens": {
+   "input_tokens": 10016,
+   "output_tokens": 3382,
+   "seconds": 47.42
+  },
+  "stage": "capture",
+  "ok": false,
+  "errors": [
+   "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/poolmanager.py\", line 459, in urlopen\n    response = conn.urlopen(method, u.request_uri, **kw)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n              ^^^^^^^^^^^^^^^^^^\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n               ^^^^^^^^^^^^^^^^^^^\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 542, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\nurllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=38103): Read timed out. (read timeout=120)\n"
+  ]
+ }
+]

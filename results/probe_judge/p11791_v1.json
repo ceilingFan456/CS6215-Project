@@ -1,0 +1,102 @@
+[
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "logo",
+    "nav"
+   ]
+  },
+  "probe": [
+   "nav",
+   "logo"
+  ],
+  "solver": "cex",
+  "cex_width": 1024.0,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "logo",
+    "nav"
+   ],
+   "rationale": "Header shows the logo on the left with the navigation menu to its right on desktop widths."
+  },
+  "explanation": "In the reference the logo is at the left of the header and the nav sits to its right, so the relation has the element order reversed. The geometry at 1024 px (logo 86\u2013261, nav 305\u2013707) matches the reference arrangement exactly."
+ },
+ {
+  "original": {
+   "type": "above",
+   "elements": [
+    "header",
+    "page"
+   ]
+  },
+  "probe": [
+   "page",
+   "header"
+  ],
+  "solver": "cex",
+  "cex_width": 320.0,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "above",
+   "elements": [
+    "header",
+    "page"
+   ],
+   "rationale": "In the reference design the site header (logo + nav) ends at y=109 and the page content (main article + sidebar) begins directly below it."
+  },
+  "explanation": "The element order is reversed. In the reference the header spans y 0\u2013109 and the page content starts at y 109 below it, so the relation is violated even at 1280 px; the intended relation is that the header sits above the page."
+ },
+ {
+  "original": {
+   "type": "contained",
+   "elements": [
+    "logo",
+    "header"
+   ]
+  },
+  "probe": [
+   "header",
+   "logo"
+  ],
+  "solver": "cex",
+  "cex_width": 1193.55,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "contained",
+   "elements": [
+    "logo",
+    "header"
+   ],
+   "rationale": "The logo is drawn inside the header bar in the reference design and should stay within it at all widths."
+  },
+  "explanation": "The relation has the element order reversed: it says the header lies inside the logo, but the header is the full-width bar and the logo sits inside it. This would fail at every width, and the reference clearly shows the logo contained in the header."
+ },
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "main",
+    "sidebar"
+   ]
+  },
+  "probe": [
+   "sidebar",
+   "main"
+  ],
+  "solver": "cex",
+  "cex_width": 1150.026515,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "main",
+    "sidebar"
+   ],
+   "rationale": "The reference shows a two-column desktop layout with the article (main) on the left and the sidebar column to its right."
+  },
+  "explanation": "In the reference design the sidebar is the right-hand column and main is on the left. The relation has its element order reversed, so it fails at every width, including 1280 px, where sidebar starts at 847 and main starts at 86."
+ }
+]

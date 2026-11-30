@@ -1,0 +1,251 @@
+{
+ "page_id": "p11791_v1",
+ "method": "M4",
+ "synthesis": [
+  {
+   "attempt": 0,
+   "cache_key": "3e070c301ab49bc83d6d69dc598558861bd233fd4fe9962283fe0213a5c0b61f",
+   "n_valid": 40,
+   "problems": []
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "verified": 40,
+   "cex": 6,
+   "judgments": [
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "header-inner"
+      ],
+      "rationale": "Centered header container must fit the window",
+      "id": "p11791_v1:M4:002",
+      "page_id": "p11791_v1",
+      "source": "M4"
+     },
+     "cex_width": 320.0,
+     "cex_boxes": {
+      "b1": [
+       86.0,
+       0.0,
+       1194.0,
+       108.0
+      ]
+     },
+     "browser_vw": 320,
+     "browser_boxes": {
+      "header-inner": [
+       86,
+       0,
+       1194,
+       108
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 320,
+     "verdict": "real_bug",
+     "explanation": "In the reference design the header container is centered and meant to fit inside the window. At 320 px the re-implementation keeps it at a fixed 1108 px width starting at x=86, so it extends to x=1194 and forces horizontal scrolling, which the defect policy counts as a defect.",
+     "revised": null,
+     "cache_key": "e053fd3e5d91c4617eecf9026c8038e12fca2cd1a4564f9f4c0749a1f8593230"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "page"
+      ],
+      "rationale": "Page wrapper must fit the window",
+      "id": "p11791_v1:M4:003",
+      "page_id": "p11791_v1",
+      "source": "M4"
+     },
+     "cex_width": 718.319075,
+     "cex_boxes": {
+      "b1": [
+       86.0,
+       109.0,
+       1194.0,
+       1552.0
+      ]
+     },
+     "browser_vw": 718,
+     "browser_boxes": {
+      "page": [
+       86,
+       109,
+       1194,
+       1552
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 718,
+     "verdict": "real_bug",
+     "explanation": "At 718 px the page wrapper keeps its fixed 1108 px width (86\u20131194), so it extends far past the window's right edge. The title, intro, hero image and body text are visibly clipped and force horizontal scrolling, which the policy counts as a defect at any width from 320 px.",
+     "revised": null,
+     "cache_key": "d9842cbbdbda7e95e5df9a09f12b72f74780bceb52c0e04815521341d0777632"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "main"
+      ],
+      "rationale": "Main article column must fit the window",
+      "id": "p11791_v1:M4:004",
+      "page_id": "p11791_v1",
+      "source": "M4"
+     },
+     "cex_width": 324.974755,
+     "cex_boxes": {
+      "b1": [
+       86.0,
+       109.0,
+       814.0,
+       1552.0
+      ]
+     },
+     "browser_vw": 324,
+     "browser_boxes": {
+      "main": [
+       86,
+       109,
+       814,
+       1552
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 324,
+     "verdict": "real_bug",
+     "explanation": "At 324 px the main column keeps its fixed 728 px width (86\u2013814), so it extends far past the 324 px window and forces horizontal scrolling. The policy treats horizontal overflow as a defect at any width from 320 px up, and the assertion that main stays in the viewport correctly captures that intent.",
+     "revised": null,
+     "cache_key": "b1ab411d927078bebc8d12ed6e646afbd2583793f4336f327d76b2844fa622b8"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "sidebar"
+      ],
+      "rationale": "Sidebar must fit the window",
+      "id": "p11791_v1:M4:005",
+      "page_id": "p11791_v1",
+      "source": "M4"
+     },
+     "cex_width": 743.099495,
+     "cex_boxes": {
+      "b1": [
+       847.0,
+       109.0,
+       1194.0,
+       780.0
+      ]
+     },
+     "browser_vw": 743,
+     "browser_boxes": {
+      "sidebar": [
+       847,
+       109,
+       1194,
+       780
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 743,
+     "verdict": "real_bug",
+     "explanation": "At 743 px the re-implementation keeps its fixed desktop layout, so the sidebar sits at x=847\u20131194, entirely outside the window, and the main content is also clipped. Under the policy, horizontal overflow at any width from 320 px up is a defect, and the relation correctly captures that the sidebar must fit the window.",
+     "revised": null,
+     "cache_key": "df43e827f1ab955dc649368766ce040e645c76d1eaf0967aa1a7fa580642269c"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "hero-image"
+      ],
+      "rationale": "Large hero image must not force horizontal scrolling",
+      "id": "p11791_v1:M4:006",
+      "page_id": "p11791_v1",
+      "source": "M4"
+     },
+     "cex_width": 566.915315,
+     "cex_boxes": {
+      "b1": [
+       86.0,
+       507.0,
+       814.0,
+       917.0
+      ]
+     },
+     "browser_vw": 566,
+     "browser_boxes": {
+      "hero-image": [
+       86,
+       507,
+       814,
+       917
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 566,
+     "verdict": "real_bug",
+     "explanation": "The hero image keeps a fixed 728px width at x=86\u2013814, so it extends well past the 566px viewport and forces horizontal scrolling. Under the defect policy, horizontal overflow is a defect at any width from 320px up, so the relation correctly captures the intent.",
+     "revised": null,
+     "cache_key": "2418abe088d8d63b617663cb4d2a6e9f5bb2512cc75903b9b1a6877cc6e6f1ed"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "nav",
+       "header"
+      ],
+      "rationale": "Navigation is drawn inside the header bar",
+      "id": "p11791_v1:M4:013",
+      "page_id": "p11791_v1",
+      "source": "M4"
+     },
+     "cex_width": 705.4833333333333,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       0.0,
+       705.5,
+       109.0
+      ],
+      "b1": [
+       305.0,
+       43.0,
+       706.9,
+       63.0
+      ]
+     },
+     "browser_vw": 705,
+     "browser_boxes": {
+      "nav": [
+       305,
+       43,
+       706.93,
+       63
+      ],
+      "header": [
+       0,
+       0,
+       705,
+       109
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 705,
+     "verdict": "real_bug",
+     "explanation": "The reference draws the nav inside the header bar. At 705 px the nav's right edge (706.9) extends past both the header (705) and the window. It escapes its container and sticks out of the viewport, which the policy counts as a defect even though the overflow comes from fixed widths.",
+     "revised": null,
+     "cache_key": "737419966c30b1c82242881b8a7447d4706c1e3bcf8e6f6ef25a7e192675fca5"
+    }
+   ]
+  }
+ ],
+ "dropped": []
+}

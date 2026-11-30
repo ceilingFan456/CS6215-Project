@@ -1,0 +1,116 @@
+[
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   781.7801,
+   781.7801
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 781.8px; The header keeps a fixed 960 px width at a 782 px window, so it sticks out to the right (the 'Download' link is clipped) and forces horizontal scrolling. Under the study policy this overflow is a defect even though the reference uses a fixed width, and in_viewport(header) correctly captures the intent that the header fit the window.",
+  "assertion_id": "p9656_v1:M4:006"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   554.91386,
+   554.91386
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 554.9px; The nav keeps its fixed 960 px width at a 555 px window, so it spans [0, 960] and forces horizontal scrolling; the screenshot also shows the page content cut off on the right. Under the policy, horizontal overflow at any width from 320 px is a defect, and the relation correctly captures that the centered nav should fit the window.",
+  "assertion_id": "p9656_v1:M4:008"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero"
+  ],
+  "widths": [
+   843.47852,
+   843.47852
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 843.5px; The hero is a fixed 960 px wide block, so at 843 px it sticks out of the window by 117 px and forces horizontal scrolling; the right screenshot is clipped at the edge. The policy counts any horizontal overflow from 320 px up as a defect, even when it comes from a fixed-width design, so the relation correctly captures the intent.",
+  "assertion_id": "p9656_v1:M4:009"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "widths": [
+   827.1278,
+   827.1278
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 827.1px; The content section keeps a fixed 960 px width at an 827 px window, so it runs past the right edge (960 > 827) and forces horizontal scrolling; the 'Supported programs' column is visibly cut off. The study's policy counts any horizontal overflow at widths of 320 px and above as a defect, and the relation correctly states that the main content must fit the window.",
+  "assertion_id": "p9656_v1:M4:010"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-screenshot"
+  ],
+  "widths": [
+   382.70912,
+   382.70912
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 382.7px; At 383 px the hero-screenshot box sits at x=585\u2013837, entirely past the 383 px window edge, so it forces horizontal scrolling. The relation correctly captures the requirement that the screenshot stay inside the viewport, and the defect policy counts horizontal overflow as a defect at any width from 320 px up, even when caused by a fixed-width design.",
+  "assertion_id": "p9656_v1:M4:012"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "widths": [
+   316.35227,
+   316.35227
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 316.4px; The hero image has a fixed width of about 321 px and starts at x=48, so its right edge (369 px) passes the window edge. This forces horizontal scrolling, and the same overflow occurs at 320 px and above, which the defect policy treats as a defect even though the fixed width comes from the original design.",
+  "assertion_id": "p9656_v1:M4:013"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "contained",
+  "elements": [
+   "header-links",
+   "header-wrap"
+  ],
+  "widths": [
+   453.55874,
+   453.55874
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 453.6px; In the reference, the Download/Order now links sit inside the dark header band. At 454 px the re-implementation places them at x=622\u2013882, entirely outside the 454 px-wide header-wrap and off-screen. The links escape their container and force horizontal overflow, which is a genuine defect under the policy.",
+  "assertion_id": "p9656_v1:M4:016"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "nav-wrap"
+  ],
+  "widths": [
+   420.47436,
+   420.47436
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 420.5px; In the reference, the 'Screenshots' item sits inside the grey nav bar. At 420 px the nav items do not wrap, so nav-item-4 runs from x=398 to 518 and sticks out past both the nav bar and the window. This is an escape from its container plus horizontal overflow, which the defect policy counts as a defect at any width.",
+  "assertion_id": "p9656_v1:M4:021"
+ }
+]

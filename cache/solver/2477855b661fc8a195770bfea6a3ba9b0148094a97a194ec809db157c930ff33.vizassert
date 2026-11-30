@@ -1,0 +1,3 @@
+(define-test (t b1)
+  (=> (matches b1 (id search-btn))
+      (and (>= (left b1) (- 0 1)) (<= (right b1) (+ (right root) 1)))))

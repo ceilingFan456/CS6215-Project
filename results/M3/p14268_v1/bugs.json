@@ -1,0 +1,117 @@
+[
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   320.0,
+   507.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed 420px logo starting at x=88 extends past the right edge of narrow windows (cut off at 320px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "visit-btn"
+  ],
+  "widths": [
+   320.0,
+   830.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed 830px cta-inner pushes the VISIT button off-screen on narrow windows (cut off at 768px, invisible at 320px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cta-title"
+  ],
+  "widths": [
+   320.0,
+   660.0
+  ],
+  "method": "M3",
+  "evidence": "660px-wide nowrap CTA title overflows the window at small widths.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "links-grid",
+   "links-panel"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3",
+  "evidence": "Links panel is 40% of the width, but the grid needs 384px from x=64, so it escapes the panel below ~1130px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "link-2",
+   "feature-image"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3",
+  "evidence": "Second-column link slides under the feature image when the panel becomes narrower than the grid.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "link-4",
+   "feature-image"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3",
+  "evidence": "SERMONS link is covered by the feature image when the panel becomes narrower than the grid.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gathering-3"
+  ],
+  "widths": [
+   320.0,
+   1005.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed-width 994px gatherings row pushes the third gathering off-screen on narrower windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gathering-2"
+  ],
+  "widths": [
+   320.0,
+   640.0
+  ],
+  "method": "M3",
+  "evidence": "Second gathering (x 368\u2013626) is outside the window at small widths.",
+  "assertion_id": null
+ }
+]

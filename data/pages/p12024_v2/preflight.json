@@ -1,0 +1,14 @@
+[
+ {
+  "page": "p12024_v2",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 3532,
+   "output_tokens": 2947,
+   "seconds": 25.52
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 28.2
+ }
+]

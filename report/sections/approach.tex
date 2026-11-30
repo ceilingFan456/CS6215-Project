@@ -1,0 +1,53 @@
+\section{Our Approach}
+\label{sec:approach}
+
+The idea is to give each part the job it is good at: \textbf{the LLM writes the rules, and the solver checks them}. The LLM is good at reading a design screenshot and saying what the layout should look like, so it writes the rules. The solver is good at checking a precise rule for every window width, so it checks them. A browser and the LLM then double-check every counterexample before it is reported. Figure~\ref{fig:pipelines} shows the three methods side by side. Boxes in the same column do the same kind of work, so the hybrid (\Mfour) can be read as the solver of \Mone plus the LLM of \Mthree, with the LLM moved to two new places: writing the rules and judging the counterexamples.
+
+\input{figs/pipelines}
+
+\subsection{Rules}
+
+The LLM does not write raw VizAssert formulas. It chooses from a small, fixed vocabulary of seven rule kinds over element ids (Table~\ref{tab:dsl}). This has three benefits. The LLM cannot make syntax errors. Every rule compiles to one VizAssert test by the same code that \Mone and \Mtwo use, so the methods differ only in \emph{which} rules they check. And the same definitions are used by the browser check and by the ground truth, so all of them check the same thing.
+
+\begin{table}[t]
+\caption{The rule vocabulary. The first four rules are checked at every width. The last three are checked only from 1024\,px, because columns may stack on small screens.}
+\label{tab:dsl}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Rule & Meaning & Widths (px) \\
+\midrule
+\rel{non\_overlap(A,B)} & A and B do not overlap & 320--1920 \\
+\rel{contained(A,P)} & A stays inside P & 320--1920 \\
+\rel{in\_viewport(A)} & A does not leave the window & 320--1920 \\
+\rel{above(A,B)} & A ends above B & 320--1920 \\
+\rel{left\_of(A,B)} & A ends left of B & 1024--1920 \\
+\rel{same\_row(A,B)} & A and B are in one row & 1024--1920 \\
+\rel{equal\_width(A,B)} & A and B are equally wide & 1024--1920 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The Four Steps}
+
+\para{Step 1: the LLM writes page-specific rules.} Input: the design screenshot, the generated page rendered at 1280\,px, and a list of the page's elements (id, parent, position). The LLM writes 15--40 rules that the \emph{design} intends, for example ``the \emph{Visit} button stays inside its banner'', written \rel{contained(visit-btn, cta)}. Invalid rules (unknown element, wrong number of elements) are sent back to the LLM, at most twice.
+
+\para{Step 2: VizAssert proves or refutes each rule.} Each rule becomes one solver query over its width range. Either the rule is proved for every width, or the solver returns a counterexample: a width $w$ and the box positions at $w$.
+
+\para{Step 3: Firefox checks the counterexample.} The page is rendered at width $w$ (both $\lfloor w\rfloor$ and $\lceil w\rceil$) and the rule is checked on the real boxes. If the rule holds there, the counterexample comes from a gap between the formal model and the browser, and it is dropped. This step uses no LLM.
+
+\para{Step 4: the LLM judges.} For a confirmed violation, the LLM sees the design, the rendering at $w$ and the box positions, and decides: is this a \emph{real bug}, or is the \emph{rule wrong} (wrong element, or not what the design wants)? A real bug is reported with its width. A wrong rule is fixed once and checked again from Step~2, or dropped.
+
+The bottom row of Figure~\ref{fig:pipelines} follows these four steps for one rule on the page of Figure~\ref{fig:motivation}.
+
+\subsection{What Counts as a Bug}
+
+All LLM prompts in this study (for \Mthree and \Mfour) contain the same written policy: content that leaves the window at any width from 320\,px is a bug, overlapping elements and elements that leave their container are bugs at any width, and side-by-side arrangements only count from 1024\,px. This matches WCAG~2.1 ``Reflow''~\cite{wcag21}, which asks that a page works at 320\,px without horizontal scrolling.
+
+\subsection{Design Choices}
+
+\para{The LLM cannot report a bug by itself.} It can write, fix or drop rules, but every reported bug has a solver counterexample that Firefox confirms. This keeps the method a checker rather than a second opinion from the LLM.
+
+\para{Browser check before the LLM.} It is cheap, needs no judgment, and removes counterexamples that only exist in the formal model.
+
+\para{Tuned on two development pages only.} Two changes came from failures there. The LLM judge once said that a fixed-width page ``naturally scrolls'' and dropped a real bug, so I added the bug policy above to all prompts, the same text for every LLM method. Step~3 once rounded $w=444.7$ to 445\,px, where the violation disappears, and dropped a real bug, so it now checks both neighbouring integer widths. Then the prompts were frozen and the test pages run once.

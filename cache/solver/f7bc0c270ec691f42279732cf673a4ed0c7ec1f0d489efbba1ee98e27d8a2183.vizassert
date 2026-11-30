@@ -1,0 +1,3 @@
+(define-test (t b1 b2)
+  (=> (matches b1 (id cart-items)) (matches b2 (id cart-total))
+      (<= (right b1) (+ (left b2) 1))))

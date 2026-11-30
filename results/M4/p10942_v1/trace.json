@@ -1,0 +1,277 @@
+{
+ "page_id": "p10942_v1",
+ "method": "M4",
+ "synthesis": [
+  {
+   "attempt": 0,
+   "cache_key": "24b1424f48fc93eb8a0590d4887d06291530d1563b45411ba76ed45efa3710fe",
+   "n_valid": 40,
+   "problems": []
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "verified": 40,
+   "cex": 6,
+   "judgments": [
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "content"
+      ],
+      "rationale": "Main content area must not force horizontal scroll",
+      "id": "p10942_v1:M4:003",
+      "page_id": "p10942_v1",
+      "source": "M4"
+     },
+     "cex_width": 1083.73243,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       89.0,
+       1120.0,
+       1189.0
+      ]
+     },
+     "browser_vw": 1083,
+     "browser_boxes": {
+      "content": [
+       0,
+       89,
+       1120,
+       1189
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1083,
+     "verdict": "real_bug",
+     "explanation": "The content area keeps a fixed 1120px width, so in a 1083px window it extends to x=1120 and forces horizontal scrolling. The contact form fields, nav and footer text are visibly clipped at the right edge. Under the defect policy, horizontal overflow at any width from 320px up is a genuine defect, and the reference intends the content to fit inside the window.",
+     "revised": null,
+     "cache_key": "7ba9cce8444314078649112699bb7e30d207f9c39407cab492a2f72ff4b79f5b"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "sidebar"
+      ],
+      "rationale": "Contact form column must stay within window",
+      "id": "p10942_v1:M4:005",
+      "page_id": "p10942_v1",
+      "source": "M4"
+     },
+     "cex_width": 947.48437,
+     "cex_boxes": {
+      "b1": [
+       723.0,
+       129.0,
+       1120.0,
+       557.0
+      ]
+     },
+     "browser_vw": 947,
+     "browser_boxes": {
+      "sidebar": [
+       723,
+       129,
+       1120,
+       557
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 947,
+     "verdict": "real_bug",
+     "explanation": "In the reference design the contact form sidebar sits fully inside the window. At 947 px the re-implementation's sidebar extends to x=1120, past the right edge of the window, which clips the form and forces horizontal scrolling. Under the defect policy this horizontal overflow is a genuine defect.",
+     "revised": null,
+     "cache_key": "1f658e91dfe86d8b194f3fc41e1c6c7bc656663630ffcda29890eddbf1355cfa"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "nav"
+      ],
+      "rationale": "Navigation must stay within window",
+      "id": "p10942_v1:M4:006",
+      "page_id": "p10942_v1",
+      "source": "M4"
+     },
+     "cex_width": 308.0,
+     "cex_boxes": {
+      "b1": [
+       190.0,
+       32.0,
+       1120.0,
+       56.0
+      ]
+     },
+     "browser_vw": 308,
+     "browser_boxes": {
+      "nav": [
+       190,
+       32,
+       1120,
+       56
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 308,
+     "verdict": "real_bug",
+     "explanation": "The nav keeps a fixed width of about 930 px (190 to 1120) and sticks far past the 308 px window. The screenshot shows it cut off after \"Home\", and with that fixed width it would equally overflow at 320 px and above, so the re-implementation forces horizontal scrolling. The reference intends the navigation to stay within the window, so the relation is correct and its violation is a genuine overflow defect.",
+     "revised": null,
+     "cache_key": "0c57bff710123566b33e86aed5494b2c2f208f1c5781cc9008b4c9976ed4a628"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "nav",
+       "header"
+      ],
+      "rationale": "Nav drawn inside header bar",
+      "id": "p10942_v1:M4:016",
+      "page_id": "p10942_v1",
+      "source": "M4"
+     },
+     "cex_width": 567.0429,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       0.0,
+       567.0,
+       89.0
+      ],
+      "b1": [
+       190.0,
+       32.0,
+       1120.0,
+       56.0
+      ]
+     },
+     "browser_vw": 567,
+     "browser_boxes": {
+      "nav": [
+       190,
+       32,
+       1120,
+       56
+      ],
+      "header": [
+       0,
+       0,
+       567,
+       89
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 567,
+     "verdict": "real_bug",
+     "explanation": "The reference draws the nav inside the header bar, so the relation is correct. At 567 px the re-implemented nav keeps a fixed width and runs to x=1120, escaping both the 567 px header and the window. That forces horizontal scrolling, which the defect policy counts as a genuine defect.",
+     "revised": null,
+     "cache_key": "d3d4e0071f9934f86839637e8534166ef1220c739b503aeab66a18429f0a10cc"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "footer-contact",
+       "footer"
+      ],
+      "rationale": "Contact column inside black footer",
+      "id": "p10942_v1:M4:038",
+      "page_id": "p10942_v1",
+      "source": "M4"
+     },
+     "cex_width": 723.65,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       1189.0,
+       723.6,
+       1505.0
+      ],
+      "b1": [
+       880.0,
+       1229.0,
+       1120.0,
+       1469.0
+      ]
+     },
+     "browser_vw": 723,
+     "browser_boxes": {
+      "footer-contact": [
+       880,
+       1229,
+       1120,
+       1469
+      ],
+      "footer": [
+       0,
+       1189,
+       723,
+       1505
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 723,
+     "verdict": "real_bug",
+     "explanation": "The reference shows the Contact column inside the black footer. At 723 px the footer-contact column sits at x=880\u20131120, entirely outside the 723 px-wide footer and off-screen. It escapes its container and forces horizontal overflow, which is a genuine defect.",
+     "revised": null,
+     "cache_key": "788c70dd8f11ce9a03d2274f5b9b66b6fc743e5828dd97679fb095b1f7e0c62e"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "footer-about",
+       "footer"
+      ],
+      "rationale": "About column inside black footer",
+      "id": "p10942_v1:M4:039",
+      "page_id": "p10942_v1",
+      "source": "M4"
+     },
+     "cex_width": 408.35,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       1189.0,
+       408.4,
+       1505.0
+      ],
+      "b1": [
+       0.0,
+       1229.0,
+       410.0,
+       1365.0
+      ]
+     },
+     "browser_vw": 408,
+     "browser_boxes": {
+      "footer-about": [
+       0,
+       1229,
+       410,
+       1365
+      ],
+      "footer": [
+       0,
+       1189,
+       408,
+       1505
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 408,
+     "verdict": "real_bug",
+     "explanation": "In the reference, the About column clearly sits inside the black footer. At 408 px the re-implementation keeps it at a fixed 410 px width, so it spills past the 408 px footer and the window edge. The rest of the page is also visibly cut off, so this is genuine horizontal overflow and container escape, which the policy counts as a defect.",
+     "revised": null,
+     "cache_key": "769ca3abb7364382c800365d3a23abf5b98320089cb75df6da6b7d8733ebca79"
+    }
+   ]
+  }
+ ],
+ "dropped": []
+}

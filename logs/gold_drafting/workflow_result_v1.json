@@ -1,0 +1,3638 @@
+{
+  "summary": "Draft and adversarially review gold layout relations (design intent) for 8 pages",
+  "agentCount": 24,
+  "logs": [],
+  "result": [
+    {
+      "pid": "p10582_v1",
+      "final": {
+        "relations": [
+          {
+            "type": "above",
+            "elements": [
+              "header",
+              "nav"
+            ],
+            "rationale": "Reference: white header band with logo and title sits directly above the dark nav bar."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "nav",
+              "content"
+            ],
+            "rationale": "Reference: the dark nav bar with its orange bottom border sits above the two-column content area."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "content",
+              "footer"
+            ],
+            "rationale": "Reference: the dark footer bar with the Impressum link closes the page below all content."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "archive-title",
+              "post-1"
+            ],
+            "rationale": "Reference: the 'interpretation English' heading and its rule come before the grey post box."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "widget-upcoming",
+              "widget-congress"
+            ],
+            "rationale": "Reference: the sidebar stacks UPCOMING EVENTS above CONGRESS."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "widget-congress",
+              "widget-camp"
+            ],
+            "rationale": "Reference: the CONGRESS widget comes before the CAMP widget."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "widget-camp",
+              "widget-remote"
+            ],
+            "rationale": "Reference: the CAMP widget comes before REMOTE CHAOS EXPERIENCE."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "widget-remote",
+              "widget-other"
+            ],
+            "rationale": "Reference: REMOTE CHAOS EXPERIENCE comes before OTHER EVENTS."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "widget-other",
+              "widget-subscribe"
+            ],
+            "rationale": "Reference: OTHER EVENTS comes before SUBSCRIBE at the bottom of the sidebar."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "events-img",
+              "cap-1"
+            ],
+            "rationale": "Reference: the captions ('37C3: Unlocked', 'Fireshonks') sit under the blue events image."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "logo",
+              "site-title"
+            ],
+            "rationale": "Reference: the blue logo and 'CCC EVENT BLOG' title are separate side-by-side items with a clear gap."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "main",
+              "sidebar"
+            ],
+            "rationale": "Reference: the main post column and the right sidebar are distinct, adjacent columns with a gutter."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: ABOUT and CCC are separate nav cells divided by a thin separator."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "[added by reviewer] Reference: CCC and ORGA-TEAMS are separate nav cells divided by a thin separator."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: ORGA-TEAMS and RECORDINGS are separate nav cells divided by a thin separator."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-4",
+              "search"
+            ],
+            "rationale": "Reference: the last nav item RECORDINGS and the right-aligned search box share the nav bar and must not collide."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "search",
+              "search-btn"
+            ],
+            "rationale": "Reference: the search input and the orange search button sit next to each other without overlapping."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "cap-1",
+              "cap-2"
+            ],
+            "rationale": "Reference: the two event captions are separate adjacent labels."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "logo",
+              "site-title"
+            ],
+            "rationale": "Reference: the logo is at the left of the header and the site title is to its right."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: the nav reads ABOUT then CCC, left to right."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: the nav reads CCC then ORGA-TEAMS, left to right."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: the nav reads ORGA-TEAMS then RECORDINGS, left to right."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-4",
+              "search"
+            ],
+            "rationale": "Reference: the nav items are on the left and the search box is right-aligned in the bar."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "search",
+              "search-btn"
+            ],
+            "rationale": "Reference: the orange search button is directly right of the 'Search Blog...' input."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "main",
+              "sidebar"
+            ],
+            "rationale": "Reference: two-column desktop layout, main column on the left and sidebar on the right."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "cap-1",
+              "cap-2"
+            ],
+            "rationale": "Reference: the caption '37C3: Unlocked' is to the left of 'Fireshonks' under the image."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "logo",
+              "site-title"
+            ],
+            "rationale": "Reference: the logo and site title share one header row, title vertically centred on the logo."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: all nav items sit in one horizontal bar."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "[added by reviewer] Reference: CCC and ORGA-TEAMS sit on the same single-row nav bar."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "[added by reviewer] Reference: ORGA-TEAMS and RECORDINGS sit on the same single-row nav bar."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "search",
+              "search-btn"
+            ],
+            "rationale": "Reference: the search input and its orange button form one row."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "main",
+              "sidebar"
+            ],
+            "rationale": "Reference: the main column and the sidebar both start just below the nav and sit side by side."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "cap-1",
+              "cap-2"
+            ],
+            "rationale": "Reference: the two captions sit on one line under the image."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "cap-1",
+              "cap-2"
+            ],
+            "rationale": "Reference: the two captions split the image width into equal halves, each centred in its half."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "logo",
+              "header"
+            ],
+            "rationale": "Reference: the blue logo is drawn inside the white header band."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "site-title",
+              "header"
+            ],
+            "rationale": "Reference: the site title 'CCC EVENT BLOG' is drawn inside the white header band."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-1",
+              "nav"
+            ],
+            "rationale": "Reference: ABOUT is inside the dark nav bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-2",
+              "nav"
+            ],
+            "rationale": "Reference: CCC is inside the dark nav bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-3",
+              "nav"
+            ],
+            "rationale": "Reference: ORGA-TEAMS is inside the dark nav bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-4",
+              "nav"
+            ],
+            "rationale": "Reference: RECORDINGS is inside the dark nav bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "search",
+              "nav"
+            ],
+            "rationale": "Reference: the search input sits inside the dark nav bar on the right."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "search-btn",
+              "nav"
+            ],
+            "rationale": "Reference: the orange search button sits inside the dark nav bar, short of its right edge."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "read-more",
+              "post-1"
+            ],
+            "rationale": "Reference: the dark 'Read more ...' button is inside the bottom right of the grey post box."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "events-img",
+              "widget-upcoming"
+            ],
+            "rationale": "Reference: the blue events image is part of the UPCOMING EVENTS widget, below its heading."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "main",
+              "content"
+            ],
+            "rationale": "Reference: the main column lies within the white content area of the page card."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "sidebar",
+              "content"
+            ],
+            "rationale": "Reference: the sidebar lies within the white content area of the page card."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "page"
+            ],
+            "rationale": "Reference: the centred white page card (about 1080 px wide) is fully visible with no horizontal overflow."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "nav"
+            ],
+            "rationale": "Reference: the full-width dark nav bar with right-aligned search spans the page card and must not overflow."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "footer"
+            ],
+            "rationale": "Reference: the full-width dark footer bar with right-aligned text spans the page card and must not overflow."
+          }
+        ],
+        "notes": "The final gold list for p10582_v1 has 49 relations: 46 unique proposals and 3 the reviewer added.\n\nThe two drafters proposed 79 relations (drafter 1: 39, drafter 2: 40). I rejected 33, all of them duplicates: same kind and same elements, ignoring element order for non_overlap, same_row and equal_width. Drafter 2 overlapped drafter 1 on 33 relations; one copy of each was kept. No proposal was rejected on substance:\n- Every id exists in dom.json.\n- Every ordered relation has its elements in the right order (contained as [child, container], above as [upper, lower], left_of as [left, right]).\n- Every relation describes something the reference screenshot shows.\n- The non_overlap pairs are all adjacent items that could plausibly collide: logo/title, main/sidebar, consecutive nav items, last nav item vs. search, search vs. button, and the two captions.\n\nDrafter 2 supplied 7 unique relations that drafter 1 lacked:\n- same_row for logo/site-title, nav-item-1/nav-item-2, search/search-btn and cap-1/cap-2\n- non_overlap for nav-item-1/nav-item-2 and nav-item-3/nav-item-4\n- contained events-img in widget-upcoming\n\nBorderline relations I kept:\n- contained main and sidebar in content: the white page card is the visible container.\n- contained events-img in widget-upcoming: the image sits inside that section.\n- above events-img before cap-1: the captions clearly sit under the image.\n\nAdded by the reviewer under coverage items (b) and (c), to cover the consecutive nav-item pairs evenly:\n- non_overlap nav-item-2/nav-item-3\n- same_row nav-item-2/nav-item-3\n- same_row nav-item-3/nav-item-4\n\nI checked all five coverage items:\n- a (vertical structure): header above nav above content above footer.\n- b (non-overlap): covered by the pairs listed above.\n- c (columns and rows): left_of, same_row and equal_width cover the logo/title row, nav items, search, main vs. sidebar and the captions.\n- d (containment): header, nav bar, post box, widget and content.\n- e (overflow): in_viewport for page, nav and footer.\n\nI deliberately did not add:\n- contained for the sidebar widgets, because the sidebar has no visible box;\n- in_viewport for header, which the page assertion already covers.\n\nAt 49 the list is above the typical 15–40, but every relation is consecutive and points to something the reference shows."
+      },
+      "drafts": [
+        39,
+        40
+      ],
+      "notes": [
+        "I drafted 39 relations for p10582_v1, working top-down through each region and checking items a–e. All ids exist in dom.json. Ordered kinds use these orders: contained [child, container], above [upper, lower], left_of [left, right].\n\nThese reference regions have no id in dom.json, so I could not map them:\n- the orange bottom border of the nav bar (a border on #nav)\n- the dark horizontal rules under the archive title and below the post (probably borders)\n- the post title 'Lost in Interpretation ...'\n- the post date\n- the post excerpt paragraph\n- the heading text and orange underline of each sidebar widget\n- the thin separator lines between sidebar list items\n- the 'Impressum und Datenschutzerklärung' link in the footer\n\nI chose not to add these:\n- `contained` for sidebar list items inside their widgets: the widgets have no visible box in the reference.\n- `contained` for events-img: same reason.\n- `non_overlap` between consecutive nav items: the left_of chain already covers them at desktop widths.\n\nI wrote no files.",
+        "I drafted 40 relations for p10582_v1 using the alignment-first lens, and I did not write any files. Every id used is in dom.json. Ordered kinds have the right element order: above is [upper, lower], left_of is [left, right], contained is [child, container].\n\nCheck before using this: interfaces.md section 1 lists reference 10582 as a dev page, not a test page.\n\nReference regions I could not map to any id:\n1. Inside post-1, the post title 'Lost in Interpretation ...', the date 'December 27, 2008' and the excerpt paragraph.\n2. The heading of each sidebar widget (UPCOMING EVENTS, CONGRESS, CAMP, REMOTE CHAOS EXPERIENCE, OTHER EVENTS, SUBSCRIBE) and its orange underline.\n3. The thick dark rules under the archive title and under the post box. They may be borders of archive-title and main, not separate elements.\n4. The orange line at the bottom of the nav bar. It is probably the bottom border of nav, since the nav box ends at y=213 while the nav items end at y=208.\n5. The thin separators between nav items.\n6. The footer link text 'Impressum und Datenschutzerklärung'.\n7. Any content below the SUBSCRIBE heading. The reference shows only the heading, and widget-subscribe has no child ids.\n\nRelations I considered and left out:\n- Containment of the remaining nav items (nav-item-1 to nav-item-3) and of the sidebar list items in their widgets. They are implied by the same pattern, and leaving them out keeps the total near 40.\n- equal_width for main and sidebar. The reference shows them as unequal columns, about 678 px and 326 px."
+      ]
+    },
+    {
+      "pid": "p9656_v1",
+      "final": {
+        "relations": [
+          {
+            "type": "above",
+            "elements": [
+              "header-wrap",
+              "nav-wrap"
+            ],
+            "rationale": "Reference: dark header band (title, tagline, Download/Order now) sits directly above the grey nav bar."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "nav-wrap",
+              "hero"
+            ],
+            "rationale": "Reference: grey nav bar is followed by the hero area ('Recover Passwords' + blue images)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "hero",
+              "content"
+            ],
+            "rationale": "Reference: hero block ends at the thin horizontal rule (~y 645) that starts the Features / Supported programs section."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "content",
+              "footer-wrap"
+            ],
+            "rationale": "Reference: Features/Supported programs section ends above the grey footer bar (~y 1008)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "footer-bar",
+              "footer-bottom"
+            ],
+            "rationale": "Reference: grey footer link bar (Refund policy ... Top) is above the copyright/credit line."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "hero-image",
+              "hero-links"
+            ],
+            "rationale": "Reference: 'Try it out | Buy now | Information' links sit below the left blue image."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "features-head",
+              "features-list"
+            ],
+            "rationale": "Reference: 'Features' heading row with underline is above the bulleted feature list."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "programs-head",
+              "programs-list"
+            ],
+            "rationale": "Reference: 'Supported programs' heading row with underline is above the program bullet list."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "header-links",
+              "logo"
+            ],
+            "rationale": "Reference: title/tagline block (upper left) and Download/Order now links (lower right) of the header are distinct, separated regions."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: 'Home' and 'Features' nav items are separate, side by side."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: 'Features' and 'Supported software' nav items are separate."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: 'Supported software' and 'Screenshots' nav items are separate."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "hero-left",
+              "hero-right"
+            ],
+            "rationale": "Reference: hero text/image column and the tall blue screenshot on the right are distinct columns separated by whitespace."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "features",
+              "programs"
+            ],
+            "rationale": "Reference: Features column and Supported programs column are distinct columns separated by a gutter."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "features-link",
+              "features-title"
+            ],
+            "rationale": "Reference: 'Features' heading and 'All features »' link sit apart on one line."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "programs-link",
+              "programs-title"
+            ],
+            "rationale": "Reference: 'Supported programs' heading and 'View all »' link sit apart on one line."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "footer-links",
+              "footer-top"
+            ],
+            "rationale": "Reference: footer links at left and 'Top ^' at right of the footer bar are distinct."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "copyright",
+              "credit"
+            ],
+            "rationale": "Reference: copyright line at left and 'Website template by Arcsin' at right are distinct."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: 'Home' is left of 'Features' in the horizontal nav."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: 'Features' is left of 'Supported software'."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: 'Supported software' is left of 'Screenshots'."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "hero-left",
+              "hero-right"
+            ],
+            "rationale": "Reference: hero text column on the left, tall blue screenshot on the right."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "features",
+              "programs"
+            ],
+            "rationale": "Reference: Features column is left of Supported programs column."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "features-title",
+              "features-link"
+            ],
+            "rationale": "Reference: 'Features' heading at left, 'All features »' right-aligned on the same line."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "programs-title",
+              "programs-link"
+            ],
+            "rationale": "Reference: 'Supported programs' heading at left, 'View all »' at right on the same line."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "footer-links",
+              "footer-top"
+            ],
+            "rationale": "Reference: footer links at left, 'Top ^' at right of the grey bar."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "copyright",
+              "credit"
+            ],
+            "rationale": "Reference: copyright at left, template credit right-aligned on the bottom line."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "hero-left",
+              "hero-right"
+            ],
+            "rationale": "Reference: both hero columns start at the same top (~y 212) and sit side by side."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "features",
+              "programs"
+            ],
+            "rationale": "Reference: Features and Supported programs columns share the same row under the divider."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "features-title",
+              "features-link"
+            ],
+            "rationale": "Reference: 'Features' heading and 'All features »' share one row."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "programs-title",
+              "programs-link"
+            ],
+            "rationale": "Reference: 'Supported programs' heading and 'View all »' share one row."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "footer-links",
+              "footer-top"
+            ],
+            "rationale": "Reference: footer links and 'Top ^' are on the same line within the grey bar."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "copyright",
+              "credit"
+            ],
+            "rationale": "Reference: copyright and template credit share the bottom line."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "features",
+              "programs"
+            ],
+            "rationale": "Reference: the two content columns are equally wide (~428 px, underlines x 184-612 and 668-1096)."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "logo",
+              "header"
+            ],
+            "rationale": "Reference: site title and tagline are drawn inside the dark 960-px header box."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "header-links",
+              "header"
+            ],
+            "rationale": "Reference: 'Download | Order now' links sit inside the dark header box at its lower right."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-1",
+              "nav"
+            ],
+            "rationale": "Reference: 'Home' (first item) is drawn inside the grey nav bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-4",
+              "nav"
+            ],
+            "rationale": "Reference: 'Screenshots' (last item) is drawn inside the grey nav bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "footer-links",
+              "footer-bar"
+            ],
+            "rationale": "Reference: Refund policy / Technical support / Contact us are inside the grey footer box."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "footer-top",
+              "footer-bar"
+            ],
+            "rationale": "Reference: 'Top ^' is inside the grey footer box."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "header-wrap"
+            ],
+            "rationale": "Reference: full-width dark header band spans the viewport without overflow."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "header"
+            ],
+            "rationale": "Reference: fixed-width (960 px) centered header box must not overflow."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "nav-wrap"
+            ],
+            "rationale": "Reference: full-width grey nav band."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "hero"
+            ],
+            "rationale": "Reference: hero is a top-level centered 960-px container."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "content"
+            ],
+            "rationale": "Reference: top-level centered 960-px two-column content container."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "footer-wrap"
+            ],
+            "rationale": "Reference: full-width footer band."
+          }
+        ],
+        "notes": "88 proposals in, 46 relations out. All ids are in dom.json and every ordered kind has its elements in the right order.\n\nRejected 42 proposals:\n- 35 were duplicates across the two drafters (same kind and elements; for non_overlap, same_row and equal_width the element order was ignored). One copy of each was kept. Examples: the 5 structural above relations, all 6 in_viewport, the 6 contained, the nav left_of chain, the hero and content column relations, and non_overlap logo vs header-links.\n- 7 were dropped as low-value or redundant (all from drafter 2):\n  - above logo-title -> logo-tagline, hero-title-2 -> hero-text and hero-text -> hero-image: these just restate ordinary top-to-bottom flow inside a single block. Only hero-image -> hero-links, which both drafters proposed, was kept.\n  - above feature-1 -> 2, 2 -> 3 and 3 -> 4: this is ordinary list stacking inside the list. The checklist covers regions and items, not lines within a list. Coverage was also lopsided, because the programs list got no matching relations.\n  - same_row nav-item-1/2 and nav-item-3/4: the chain had a gap (2/3 was missing), and the left_of chain from nav-item-1 to nav-item-4 already enforces one horizontal row at desktop widths.\n\nAdded: nothing. Checklist a-e is already covered:\n- a: the chain of top-level regions running header -> nav -> hero -> content -> footer, plus footer-bar above footer-bottom.\n- b: the nav items, the hero columns, the content columns, the heading/link pairs, the two footer pairs and logo vs header-links.\n- c: left_of and same_row for the side-by-side items, and equal_width for the content columns.\n- d: contained for the header, nav and footer bars.\n- e: in_viewport for every top-level container and the 960-px header.\n\nNot added, on purpose: contained for the hero columns or the content columns. The reference draws no visible box around either region; content has only a top rule.\n\nPossible issue for the human reviewer: contained [nav-item-1, nav] and [nav-item-4, nav] check against the inner 960-px nav element. The visible grey bar is the full-width nav-wrap. The relations were kept because the nav items line up with the 960-px column (x 160-1120) in the reference."
+      },
+      "drafts": [
+        42,
+        46
+      ],
+      "notes": [
+        "I drafted 42 relations. That is 2 over the guideline's typical maximum of 40. I wrote them from the reference screenshot (9656.png) and used the 1280 px render and dom.json only to map regions to ids. All ids exist in dom.json, and the ordered kinds (above, left_of, contained) are listed in the required order.\n\nReference regions with no separate id, so no relation was written for them:\n- The separator between Download and Order now in the header. Both links are one element, header-links.\n- The individual hero links (Try it out, Buy now, Information). Only the hero-links container has an id.\n- The horizontal rule above the content section and the rule under each column heading. These are borders, not separate elements.\n- The individual footer links (Refund policy, Technical support, Contact us). Only the footer-links container has an id.\n- Privacy Policy and EULA in the bottom line. They are part of copyright.\n\nChoices worth checking in review:\n- I placed the nav items inside nav (the 960 px centered element) rather than nav-wrap. In the reference the grey bar spans the full width, so nav-wrap would also be a valid container.\n- I left out containment for the hero contents because the hero area has no visible border or background box in the reference.\n- I left out the individual bullet and list-item relations. They seemed too fine-grained for the 15–40 relation budget.",
+        "Draft only. Lens: alignment first. I wrote no files and read nothing outside the allowed inputs.\n\nReference regions I could not map to a specific id:\n- The individual links in several rows have no ids of their own. These are Download / Order now (only `header-links` has an id), Try it out / Buy now / Information (only `hero-links`), Refund policy / Technical support / Contact us (only `footer-links`), and Privacy Policy / EULA (part of `copyright`). Because those links have no ids, I could not write relations between them.\n- The thin divider lines have no element of their own: the full-width line above the content section (about y 645) and the underlines below the Features and Supported programs headings. The line above the content section is only covered by `hero` being above `content`.\n- The vertical rows inside the hero title ('Recover' / 'Passwords') map to `hero-title-1` and `hero-title-2`. I left out a relation between those two title lines on purpose, to keep the total near 40.\n\nJudgment calls:\n- For containment I used `nav` (the 960-px centred box) as the nav items' container, not the full-width `nav-wrap`. Being inside `nav` also means being inside `nav-wrap`.\n- I did not assert `contained` for `hero-screenshot` in `hero-right`, because the reference draws no visible box around it.\n- I left out the programs list items (`program-1` to `program-4`) and the bullet ids, to keep the size near 40. `above` relations between consecutive `program-N` items could be added if wanted."
+      ]
+    },
+    {
+      "pid": "p12024_v1",
+      "final": {
+        "relations": [
+          {
+            "type": "above",
+            "elements": [
+              "header",
+              "wrapper"
+            ],
+            "rationale": "Reference: the logo header band, ending at the thin rule at y~354, sits above the whole sidebar+content area."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "header"
+            ],
+            "rationale": "Reference: the header band and its divider rule span the full 1280 px page width."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "logo",
+              "header"
+            ],
+            "rationale": "Reference: the centered blue logo block is drawn inside the header band, above the separator rule."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "wrapper"
+            ],
+            "rationale": "Reference: the outermost content container (40 px margins, x 40-1240) below the header must not overflow."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "sidebar",
+              "main"
+            ],
+            "rationale": "Reference: two-column layout with the narrow sidebar on the left (x 40-244) and the main column on the right (x 340-1240)."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "sidebar",
+              "main"
+            ],
+            "rationale": "Reference: sidebar and main column both start at y~394, side by side."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "main",
+              "sidebar"
+            ],
+            "rationale": "Reference: sidebar and main column are separate columns with a gutter between them."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "main"
+            ],
+            "rationale": "Reference: the wide main column extends to the right margin (x 1240) and must not overflow."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "cart-items",
+              "cart"
+            ],
+            "rationale": "Reference: '0 items' text is drawn inside the bordered cart box."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "cart-total",
+              "cart"
+            ],
+            "rationale": "Reference: '$ 0.00' text is drawn inside the bordered cart box."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "cart-items",
+              "cart-total"
+            ],
+            "rationale": "Reference: '0 items' on the left and '$ 0.00' on the right inside the cart box."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "cart-items",
+              "cart-total"
+            ],
+            "rationale": "Reference: item count and total are on one line in the cart box."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "cart",
+              "shop-title"
+            ],
+            "rationale": "Reference: the bordered cart box sits above the 'Shop' heading in the sidebar."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "shop-title",
+              "nav-item-1"
+            ],
+            "rationale": "Reference: the 'Shop' heading with its underline comes before 'All Products'."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: vertical menu, 'All Products' above 'Enamel Pins'."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: 'Enamel Pins' above 'Apparel'."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: 'Apparel' above 'Acrylic Charms'."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "nav-item-4",
+              "pages-title"
+            ],
+            "rationale": "Reference: the Shop menu ends with 'Acrylic Charms' before the 'Pages' heading."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "pages-title",
+              "nav-item-5"
+            ],
+            "rationale": "Reference: the 'Pages' heading with its underline comes before 'About'."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "nav-item-5",
+              "nav-item-6"
+            ],
+            "rationale": "Reference: 'About' above 'Etsy'."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "nav-item-6",
+              "nav-item-7"
+            ],
+            "rationale": "Reference: 'Etsy' above 'Contact'."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "nav-item-7",
+              "nav-item-8"
+            ],
+            "rationale": "Reference: 'Contact' above 'Back to Site'."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "slider"
+            ],
+            "rationale": "Reference: the wide 900 px hero slider must stay inside the page horizontally."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "slider",
+              "dots"
+            ],
+            "rationale": "Reference: the four pagination dots sit centered just below the slider."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "dot-1",
+              "dot-2"
+            ],
+            "rationale": "Reference: the slider dots form one horizontal row, dot 1 leftmost."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "dot-2",
+              "dot-3"
+            ],
+            "rationale": "Reference: dot 2 is left of dot 3 in the horizontal dot row."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "dot-3",
+              "dot-4"
+            ],
+            "rationale": "Reference: dot 3 is left of dot 4 in the horizontal dot row."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "dots",
+              "featured-title"
+            ],
+            "rationale": "Reference: the 'Featured Products' heading is below the slider dots."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "featured-title",
+              "card-1"
+            ],
+            "rationale": "Reference: the product card grid starts below the 'Featured Products' heading."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "card-1",
+              "card-2"
+            ],
+            "rationale": "Reference: in the first product row, card 1 (Spoopy pin) is left of card 2 (Nook Phone keychain)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "card-2",
+              "card-3"
+            ],
+            "rationale": "Reference: in the first product row, card 2 is left of card 3 (Nook Phone pins)."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "card-1",
+              "card-2"
+            ],
+            "rationale": "Reference: cards 1 and 2 are top-aligned in the first row at y~1042."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "card-2",
+              "card-3"
+            ],
+            "rationale": "Reference: cards 2 and 3 are top-aligned in the first row at y~1042."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "card-1",
+              "card-2"
+            ],
+            "rationale": "Reference: adjacent product cards are separated by a ~20 px gutter."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "card-2",
+              "card-3"
+            ],
+            "rationale": "Reference: adjacent product cards are separated by a ~20 px gutter."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "card-1",
+              "card-2"
+            ],
+            "rationale": "Reference: the 3-column product grid has equally wide cards (~287 px)."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "card-2",
+              "card-3"
+            ],
+            "rationale": "Reference: the 3-column product grid has equally wide cards (~287 px)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "card-1",
+              "card-4"
+            ],
+            "rationale": "Reference: card 4 (K.K. Slider pins) wraps to a second row directly below card 1."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "card-1",
+              "card-4"
+            ],
+            "rationale": "Reference: the second-row card has the same column width as card 1 above it."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "sold-out",
+              "card-4-img"
+            ],
+            "rationale": "Reference: the 'SOLD OUT' badge is drawn inside the top-right corner of card 4's image."
+          }
+        ],
+        "notes": "Final list for p12024_v1: 40 relations, all taken from the proposals. Element order for ordered kinds and ids were checked against dom.json.\n\nProposals: 86 in total (drafter 1: 43, drafter 2: 43). They reduce to 53 unique relations, because 33 were duplicates across drafters (unordered kinds compared by sorted elements). Of the 53, 40 were kept and 13 rejected.\n\nRejected (13):\n(1) Containment in containers the reference does not draw (no border or background), against guideline 3d. There are 7: sidebar/wrapper, main/wrapper, slider/main, card-1/main, card-3/main, dot-1/dots, card-1-img/card-1, card-4-img/card-4. The cards are not visibly boxed, and the wrapper, main and dots are invisible layout divs.\n(2) Two non_overlap pairs, nav-item-1/nav-item-2 and nav-item-5/nav-item-6. Each is subsumed by the stronger 'above' relation kept for the same pair in the consecutive nav chain, which holds on the same 320-1920 range.\n(3) non_overlap cart-items/cart-total. It is redundant with left_of plus same_row, and dropping it keeps the list within the 15-40 size limit.\n(4) in_viewport card-3. card-3 is a ~287 px card, not an outermost container or a wide or fixed-width element (guideline 3e). Overflow of the main column is already covered by in_viewport main.\n(5) same_row dot-1/dot-4. It skips the middle dots, and guideline 4 prefers consecutive pairs. The left_of chain over the dots already encodes the row order.\n\nAdded by reviewer: none. The coverage checklist a-e is already met: header above wrapper; non_overlap for sidebar/main and adjacent cards; left_of, same_row and equal_width across the card grid and sidebar/main; contained for the logo, the cart contents and the sold-out badge; in_viewport for the header, wrapper, main and slider. No other clearly intended relation was found.\n\nNo files were written, and nothing under results/, cache/, logs/, data/oracle/ or data/ground_truth/ was read. The generated page's w1280 render was not opened: box_1280 in dom.json was enough to map reference regions to ids."
+      },
+      "drafts": [
+        43,
+        43
+      ],
+      "notes": [
+        "Structure-first walk of the reference: header (logo + rule) -> wrapper (sidebar | main) -> main: slider, dots, 'Featured Products', 3-col card grid + second-row card. Every reference region maps to an id. The reference has no footer (it is cropped at 1600 px), so no footer relations. Sub-regions without their own ids: the header separator rule, the underlines of the Shop/Pages headings, and the card titles and prices (these sit inside card-N, which has no separate title or price ids). I deliberately avoided 'products' as a container because its 1280-px box has zero height, since it only holds floats, and it extends to x=1260. That box is an implementation artifact, not a region visible in the reference. I covered consecutive pairs only: sidebar links through a sample of above/non_overlap pairs, and the dots through left_of chains. I did not add same_row for the dots because left_of already captures their horizontal row order. In total I drafted 43 relations, slightly above the guideline's typical 15–40 range. A reviewer could drop the redundant ones (for example nav-item non_overlap, dot-1 contained, card-1-img contained) without losing any coverage.",
+        "Mapped the reference regions to ids. Lens: alignment first. Reference regions with no element id: the product title and price text inside each card (no ids, only the card and card-N-img), the underline rules under the 'Shop' and 'Pages' headings, and the header divider line, which is only the header's bottom edge. The 'products' element has zero height at 1280 px (box [340,1042,1260,1042]) and its right edge goes 20 px past main, so I left it out of every relation and used the cards directly. The cart box is the only visible bordered container in the sidebar. The wrapper, main and dots elements have no visible box in the reference, so they have no 'contained' relations, apart from the logo inside the header band and the badge or image inside the product cards. Sidebar nav order is written as consecutive 'above' pairs. The slider dots are written as consecutive 'left_of' pairs plus one 'same_row' between dot-1 and dot-4."
+      ]
+    },
+    {
+      "pid": "p11791_v1",
+      "final": {
+        "relations": [
+          {
+            "type": "above",
+            "elements": [
+              "header",
+              "page"
+            ],
+            "rationale": "Reference: white header bar (logo + nav, bottom rule at ~108px) sits on top of the two-column content area."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "header"
+            ],
+            "rationale": "Reference: header is a full-width bar with a full-width bottom border."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "page"
+            ],
+            "rationale": "Reference: outermost centered content container (86-1194px) holding article column and sidebar must not overflow horizontally."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "logo",
+              "header"
+            ],
+            "rationale": "Reference: blue logo block is drawn inside the header bar, above its bottom rule."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav",
+              "header"
+            ],
+            "rationale": "Reference: nav links Home/Fitness/Nutrition/Weight Loss sit inside the header bar."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "logo",
+              "nav"
+            ],
+            "rationale": "Reference: logo block and nav links are distinct adjacent items in the header."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "logo",
+              "nav"
+            ],
+            "rationale": "Reference: logo at left, nav links to its right."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "logo",
+              "nav"
+            ],
+            "rationale": "Reference: logo and nav share the header row (nav vertically centered on logo)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: 'Home' precedes 'Fitness' horizontally."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: 'Fitness' precedes 'Nutrition' horizontally."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: 'Nutrition' precedes 'Weight Loss' horizontally."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: separate, spaced nav links."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: separate, spaced nav links."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: separate, spaced nav links."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "main",
+              "sidebar"
+            ],
+            "rationale": "Reference: article column on the left, Popular Posts/Categories sidebar on the right."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "main",
+              "sidebar"
+            ],
+            "rationale": "Reference: article and sidebar start at the same height side by side at desktop."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "main",
+              "sidebar"
+            ],
+            "rationale": "Reference: article column and sidebar are distinct adjacent columns separated by a vertical rule."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "main",
+              "divider"
+            ],
+            "rationale": "Reference: thin vertical rule at ~830px lies right of the article column."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "divider",
+              "sidebar"
+            ],
+            "rationale": "Reference: vertical rule lies left of the sidebar content."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "crumb-1",
+              "crumb-2"
+            ],
+            "rationale": "Reference: breadcrumb 'Home' > 'facts' in one horizontal row."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "crumb-2",
+              "crumb-3"
+            ],
+            "rationale": "Reference: breadcrumb 'facts' > 'lose weight'."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "crumb-3",
+              "crumb-4"
+            ],
+            "rationale": "Reference: breadcrumb 'lose weight' > 'weight loss'."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "breadcrumb",
+              "title"
+            ],
+            "rationale": "Reference: breadcrumb line sits directly above the large article headline."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "title",
+              "meta"
+            ],
+            "rationale": "Reference: headline above the 'Joy  9 Apr, 2019' meta line."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "meta-author",
+              "meta-date"
+            ],
+            "rationale": "Reference: author 'Joy' left of the date on the same line."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "meta",
+              "share"
+            ],
+            "rationale": "Reference: meta line above the row of round colored share icons."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "share-1",
+              "share-2"
+            ],
+            "rationale": "Reference: share icons in a single horizontal row, left to right."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "share-1",
+              "share-2"
+            ],
+            "rationale": "Reference: share icons are identical-size circles."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "share",
+              "intro"
+            ],
+            "rationale": "Reference: share icon row above the bold intro paragraph."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "intro",
+              "hero-image"
+            ],
+            "rationale": "Reference: intro paragraph above the large blue image."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "hero-image",
+              "content"
+            ],
+            "rationale": "Reference: large image above the article body paragraphs."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "hero-image"
+            ],
+            "rationale": "Reference: wide (~728px) image filling the article column must not overflow."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "sidebar"
+            ],
+            "rationale": "Reference: fixed-width right sidebar ends at ~1194px inside the viewport; must not overflow."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "popular-title",
+              "post-1"
+            ],
+            "rationale": "Reference: 'POPULAR POSTS' heading above the first post."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "post-1",
+              "post-2"
+            ],
+            "rationale": "Reference: popular posts stacked vertically (Apple and Cinnamon above 15-Minute Ab)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "post-2",
+              "post-3"
+            ],
+            "rationale": "Reference: 15-Minute Ab post above 1000 Step Challenge post."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "post-3",
+              "post-4"
+            ],
+            "rationale": "Reference: 1000 Step Challenge post above How to Lose 10 Pounds post."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "post-thumb-1",
+              "post-title-1"
+            ],
+            "rationale": "Reference: blue thumbnail at left, title text to its right."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "post-thumb-2",
+              "post-title-2"
+            ],
+            "rationale": "Reference: thumbnail left of title in post 2 row."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "post-thumb-3",
+              "post-title-3"
+            ],
+            "rationale": "Reference: thumbnail left of title in post 3 row."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "post-thumb-4",
+              "post-title-4"
+            ],
+            "rationale": "Reference: thumbnail left of title in post 4 row."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "post-thumb-1",
+              "post-title-1"
+            ],
+            "rationale": "Reference: thumbnail and multi-line title are side by side; title never runs under the image."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "post-thumb-2",
+              "post-title-2"
+            ],
+            "rationale": "Reference: thumbnail and long 5-line title are separate."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "post-thumb-3",
+              "post-title-3"
+            ],
+            "rationale": "Reference: thumbnail and title are separate."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "post-thumb-4",
+              "post-title-4"
+            ],
+            "rationale": "Reference: thumbnail and long title are separate."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "post-thumb-1",
+              "post-thumb-2"
+            ],
+            "rationale": "Reference: popular-post thumbnails are same-size squares."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "popular-posts",
+              "categories"
+            ],
+            "rationale": "Reference: Popular Posts block above the Categories block in the sidebar."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "categories-title",
+              "cat-list"
+            ],
+            "rationale": "Reference: 'CATEGORIES' heading above the category links grid."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "cat-1",
+              "cat-2"
+            ],
+            "rationale": "Reference: '1200 calorie diet' left of 'detox' in a two-column grid."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "cat-1",
+              "cat-2"
+            ],
+            "rationale": "Reference: '1200 calorie diet' and 'detox' share the first grid row."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "cat-1",
+              "cat-2"
+            ],
+            "rationale": "Reference: two equal category columns (second column starts at the sidebar midpoint)."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "cat-1",
+              "cat-2"
+            ],
+            "rationale": "Reference: adjacent category links are distinct."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "cat-1",
+              "cat-3"
+            ],
+            "rationale": "Reference: '1200 calorie diet' row above 'keto' row."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "cat-3",
+              "cat-4"
+            ],
+            "rationale": "Reference: 'keto' left of 'low calorie' in the second grid row."
+          }
+        ],
+        "notes": "Final list for p11791_v1: 54 relations. 98 proposals came in (51 from drafter 1, 47 from drafter 2). I rejected 44 of them, all as duplicates: every drafter-2 proposal except three repeated a drafter-1 proposal with the same kind and elements. I rejected none on substance. Every proposal matches the reference screenshot (11791.png), uses ids that exist in dom.json, and has the right element order for ordered kinds. The divider (absolute vertical rule at x=830) matches the visible rule in the reference. in_viewport on sidebar is kept because the sidebar is a fixed-width column that could overflow at narrow widths. Each drafter contributed something the other lacked: crumb-3 left_of crumb-4 came only from drafter 1, and share-1 left_of share-2, equal_width share-1/share-2 and equal_width post-thumb-1/post-thumb-2 came only from drafter 2. I went through checklist items a-e myself and added nothing, because none of the gaps I found was clearly intended. (a) The vertical chain from header to page and inside main and the sidebar is complete, and the reference shows no footer. (b)/(c) Adjacent pairs are covered for nav, header, columns, posts and categories. (d) The only visible container is the header bar, and logo and nav are already inside it. The sidebar and categories have no drawn box. (e) header, page, hero-image and sidebar are covered. The total of 54 is above the typical 15-40 range because the page has many repeated rows (4 nav items, 4 posts, a 2x2 category grid). Every relation still pairs consecutive items."
+      },
+      "drafts": [
+        51,
+        47
+      ],
+      "notes": [
+        "Every reference region maps to an id in dom.json: header with logo and 4 nav links, breadcrumb, headline, meta, 7 share buttons, intro, hero image, body paragraphs (content), vertical divider, sidebar with Popular Posts (4 thumb+title rows) and the Categories 2x2 grid. I added no relations for individual share buttons (share-1..7) or breadcrumb separators (sep-1..3). They are small inline glyphs, and the guidelines say to prefer fewer relations. The reference has no footer in its top 1600 px, and the generated page has no footer id either. I skipped `contained` for main-column and sidebar items because the reference draws no visible box or background around those groups. Only the header bar, which has a bottom rule, counts as a visible container. There are 51 relations, somewhat above the typical 15–40, because there are four parallel post rows. To trim, drop the left_of/non_overlap pairs for posts 2–4 first.",
+        "I drafted 47 relations for p11791_v1 with an alignment-first lens. They cover checklist items a–e: the vertical order of the header and page and inside the article and sidebar, the header row (logo and nav), the nav items, the main/divider/sidebar columns, the breadcrumb, the meta pair, the share icons, the thumbnail/title pairs for each popular post, and the 2x2 categories grid. Containment is limited to logo and nav inside the header bar, because the reference draws no other visible boxes. Every id comes from dom.json. Ordered kinds use the order [left, right], [upper, lower] and [child, container].\n\nAll reference regions mapped to ids. The faint horizontal rules after the 'POPULAR POSTS' and 'CATEGORIES' headings in the reference have no id of their own; they render as part of popular-title and categories-title. Content below the 1600 px crop of the reference (the end of the article and any footer) could not be checked.\n\nI followed the forbidden-path rules: I read nothing under results/, cache/, logs/, oracle or ground_truth, used no render other than 1280 px, and wrote no files."
+      ]
+    },
+    {
+      "pid": "p14268_v1",
+      "final": {
+        "relations": [
+          {
+            "type": "above",
+            "elements": [
+              "topbar",
+              "header"
+            ],
+            "rationale": "Reference: dark nav bar strip (y 0-48) sits above the dark header band with the logo and social icons."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "header",
+              "cta"
+            ],
+            "rationale": "Reference: header band ends at ~389 and the light-grey 'COME WORSHIP CHRIST WITH US' band follows."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "cta",
+              "feature"
+            ],
+            "rationale": "Reference: CTA band (389-582) sits directly above the green links panel / blue image row."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "feature",
+              "gatherings"
+            ],
+            "rationale": "Reference: green/blue feature row ends at ~1014, where the navy 'Our Gatherings' section begins."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "gatherings",
+              "resources"
+            ],
+            "rationale": "Reference: 'Our Gatherings' ends at ~1408, followed by the light 'Recommended Resources' section."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "gatherings-title",
+              "gatherings-bar"
+            ],
+            "rationale": "Reference: 'Our Gatherings' heading is stacked above the small blue accent bar."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "gatherings-bar",
+              "gatherings-row"
+            ],
+            "rationale": "Reference: the accent bar sits above the three-column row of gathering times and buttons."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "resources-title",
+              "resources-bar"
+            ],
+            "rationale": "Reference: 'Recommended Resources' heading is stacked above its blue accent bar."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference nav bar: I'M NEW is left of ABOUT US on one line."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference nav bar: ABOUT US is left of MEMBERS."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference nav bar: MEMBERS is left of GET CONNECTED."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: all four nav items share one horizontal line in the top bar."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: ABOUT US and MEMBERS sit on the same line."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: MEMBERS and GET CONNECTED sit on the same line."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: adjacent nav labels are clearly separated."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: adjacent nav labels are clearly separated."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: adjacent nav labels are clearly separated."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-1",
+              "topbar"
+            ],
+            "rationale": "Reference: I'M NEW is drawn inside the dark top bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-2",
+              "topbar"
+            ],
+            "rationale": "Reference: ABOUT US is drawn inside the dark top bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-3",
+              "topbar"
+            ],
+            "rationale": "Reference: MEMBERS is drawn inside the dark top bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-4",
+              "topbar"
+            ],
+            "rationale": "Reference: GET CONNECTED is drawn inside the dark top bar."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "logo",
+              "social"
+            ],
+            "rationale": "Reference header: blue logo block at the left (88-508), social icon cluster at the far right."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "logo",
+              "social"
+            ],
+            "rationale": "Reference: logo and social icons are separate header items in the same band, so they could collide at narrow widths."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "logo",
+              "header"
+            ],
+            "rationale": "Reference: logo block sits inside the dark header band with margins on all sides."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "social",
+              "header"
+            ],
+            "rationale": "Reference: social icons are drawn inside the dark header band (top right)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "social-1",
+              "social-2"
+            ],
+            "rationale": "Reference: three round social icons in a horizontal row; the first is left of the second."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "social-2",
+              "social-3"
+            ],
+            "rationale": "Reference: the second social icon is left of the third."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "cta-title",
+              "visit-btn"
+            ],
+            "rationale": "Reference CTA band: 'COME WORSHIP CHRIST WITH US' is left of the VISIT button."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "cta-title",
+              "visit-btn"
+            ],
+            "rationale": "Reference: CTA title and VISIT button are vertically aligned on one line."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "cta-title",
+              "visit-btn"
+            ],
+            "rationale": "Reference: a clear gap separates the CTA heading from the VISIT button."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "cta-title",
+              "cta"
+            ],
+            "rationale": "Reference: CTA title is drawn within the light-grey CTA band."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "visit-btn",
+              "cta"
+            ],
+            "rationale": "Reference: green VISIT button is drawn within the light-grey CTA band."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "links-panel",
+              "feature-image"
+            ],
+            "rationale": "Reference: green links panel takes the left ~40% and the blue image the right side of the feature row."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "links-panel",
+              "feature-image"
+            ],
+            "rationale": "Reference: green panel and blue image share the same vertical band (582-1014)."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "links-panel",
+              "feature-image"
+            ],
+            "rationale": "Reference: green panel and blue image are adjacent, separate columns meeting at x=512."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "links-grid",
+              "links-panel"
+            ],
+            "rationale": "Reference: the 2x2 icon-link grid is drawn inside the green panel background."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "link-1",
+              "link-2"
+            ],
+            "rationale": "Reference: THE GOOD NEWS is left of LIVESTREAM in the first grid row."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "link-3",
+              "link-4"
+            ],
+            "rationale": "Reference: CONNECT is left of SERMONS in the second grid row."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "link-1",
+              "link-3"
+            ],
+            "rationale": "Reference: THE GOOD NEWS is stacked above CONNECT in the left grid column."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "link-2",
+              "link-4"
+            ],
+            "rationale": "Reference: LIVESTREAM is stacked above SERMONS in the right grid column."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "link-1",
+              "link-2"
+            ],
+            "rationale": "Reference: adjacent icon links in the first grid row are separate."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "link-3",
+              "link-4"
+            ],
+            "rationale": "[added by reviewer] Reference: CONNECT and SERMONS are adjacent, separate icon links in the second grid row (the same pattern as link-1/link-2)."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "link-1",
+              "link-2"
+            ],
+            "rationale": "Reference: the two grid columns are evenly spaced, equal-width cells (labels centred at ~160 and ~352)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "gathering-1",
+              "gathering-2"
+            ],
+            "rationale": "Reference: the SUNDAY SCHOOL column is left of the MORNING WORSHIP column."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "gathering-2",
+              "gathering-3"
+            ],
+            "rationale": "Reference: the MORNING WORSHIP column is left of the EVENING GATHERING column."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "gathering-1",
+              "gathering-2"
+            ],
+            "rationale": "Reference: the gathering columns share one row (times at ~1230, buttons at ~1300)."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "gathering-2",
+              "gathering-3"
+            ],
+            "rationale": "Reference: the MORNING WORSHIP and EVENING GATHERING columns are on the same row."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "gathering-1",
+              "gathering-2"
+            ],
+            "rationale": "Reference: the gathering buttons/columns are the same size (~258 px each)."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "gathering-2",
+              "gathering-3"
+            ],
+            "rationale": "Reference: the gathering buttons/columns are the same size (~258 px each)."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "gathering-1",
+              "gathering-2"
+            ],
+            "rationale": "Reference: consecutive gathering columns are separated by a wide gap."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "gathering-2",
+              "gathering-3"
+            ],
+            "rationale": "Reference: consecutive gathering columns are separated by a wide gap."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "gatherings-row",
+              "gatherings"
+            ],
+            "rationale": "Reference: the three gathering columns are drawn inside the navy 'Our Gatherings' background."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "topbar"
+            ],
+            "rationale": "Reference: full-width dark top nav bar."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "header"
+            ],
+            "rationale": "Reference: full-width dark header band."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "cta"
+            ],
+            "rationale": "Reference: full-width light-grey CTA band."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "feature"
+            ],
+            "rationale": "Reference: full-width feature row (green panel + blue image), edge to edge."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "feature-image"
+            ],
+            "rationale": "Reference: wide blue image runs to the right page edge but not past it."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "gatherings"
+            ],
+            "rationale": "Reference: full-width navy gatherings section."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "resources"
+            ],
+            "rationale": "Reference: full-width light 'Recommended Resources' section."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "gatherings-row"
+            ],
+            "rationale": "[added by reviewer] Reference: the three-column gathering row is a wide container (~1000 px, x 143-1137) that must not overflow horizontally."
+          }
+        ],
+        "notes": "Final gold list for p14268_v1: 60 relations, 58 kept from the proposals and 2 added by me.\n\nRejected (46): all 46 rejections were duplicates. Both drafters proposed the same relations for the 8 'above' links, the nav 'left_of' and 'contained' relations, the logo/social group, the feature row, the gathering columns and the 7 'in_viewport' items. Drafter 1 sent 51 proposals and drafter 2 sent 53, for 104 in total and 58 unique. I checked every unique proposal against the reference screenshot and dom.json. Every id exists and every ordered relation (above, left_of, contained) has its elements in the right order. None was rejected as not being design intent, as a far-apart 'non_overlap' pair, or as covering a region the reference does not show. The logo/social 'non_overlap' pair was kept because the two sit in the same header band, one floated left and one floated right, so they could collide at narrow widths.\n\nKept from only one drafter:\n- Drafter 1 only: 'non_overlap' for each pair of adjacent nav items, 'contained' cta-title in cta, and 'non_overlap' link-1/link-2.\n- Drafter 2 only: 'same_row' for each pair of adjacent nav items, 'left_of' social-1/social-2 and social-2/social-3, 'left_of' link-3/link-4, and 'above' link-2/link-4.\n\nAdded by me (2):\n- 'non_overlap' link-3/link-4 (checklist b): matches link-1/link-2 for the second row of the link grid.\n- 'in_viewport' gatherings-row (checklist e): a wide container of about 1000 px.\n\nSize: 60 relations is above the guideline's typical 15-40. That is because the page has many repeated sibling groups: 4 nav items, 3 social icons, 4 grid links and 3 gathering columns. Each group follows the 'consecutive pairs only' rule. I did not drop anything, because no rule-based rejection applies and the guideline gives the size only as typical, not as a limit."
+      },
+      "drafts": [
+        51,
+        53
+      ],
+      "notes": [
+        "I drafted 51 relations for p14268_v1 (reference 14268), going through the page top-down: nav bar, header, CTA band, feature row, Our Gatherings, then Recommended Resources. Every id comes from dom.json, and ordered kinds give elements as [child, container], [upper, lower] or [left, right].\n\nThat is more than the guideline's usual 15–40. Every one is drawn in the reference, so I kept them all. The easiest to cut would be the extra in_viewport relations on cta, resources and feature-image, and the per-item nav containment.\n\nReference regions I could not map to an id:\n- The small dropdown arrow after each nav label has no element of its own. It is only text inside nav-item-1 to nav-item-4.\n- The individual \"Sundays at ...\" time lines have no ids. Only the columns gathering-1 to gathering-3 and their buttons gathering-btn-1 to gathering-btn-3 have ids.\n- The title text inside each link-N tile has no id. Only the tiles and their icons (link-icon-N) do.\n- The Recommended Resources content below 1600 px is cut off in the reference, so I wrote no relations for it beyond its title and accent bar.\n\nMapping choice: I put the nav items inside topbar (the visible dark bar, 0–48 px) rather than nav. In dom.json, nav's box is 0–33 px, which does not reach the full bar the reference shows.\n\nLeft out on purpose:\n- Relations between the social icons (social-1 to social-3). They are tiny and sit next to each other inside the social group.\n- same_row for the nav items. left_of plus non_overlap already cover them.\n- Relations between far-apart pairs that could not plausibly collide.",
+        "Mapping: reference regions map cleanly onto dom.json ids (topbar/nav-item-1..4, header/logo/social-1..3, cta/cta-title/visit-btn, feature/links-panel/links-grid/link-1..4/feature-image, gatherings/gatherings-title/gatherings-bar/gatherings-row/gathering-1..3/gathering-btn-1..3, resources/resources-title/resources-bar). I used topbar rather than nav as the container for nav items because the visible dark bar is topbar (0-48), while nav's box (0-33) is shorter than its items (16-34). Reference regions with no id of their own: the dropdown caret icons beside each nav label; the link labels (THE GOOD NEWS, LIVESTREAM, CONNECT, SERMONS) as separate elements from their link-N wrappers; the 'Sundays at ...' time text lines in each gathering column (these are only reachable through gathering-N, so I added no time-above-button relation); and the content below y=1600 in Recommended Resources, which the reference crop cuts off. The total is 53 relations, above the guideline's typical 15-40, because the alignment-first lens adds same_row/left_of/equal_width for every row. Candidates to drop when merging: the four nav-item contained relations, the cta and resources in_viewport relations, and equal_width link-1/link-2."
+      ]
+    },
+    {
+      "pid": "p7_v1",
+      "final": {
+        "relations": [
+          {
+            "type": "above",
+            "elements": [
+              "header",
+              "title"
+            ],
+            "rationale": "Reference: header band (nav columns, buttons, blurb, logo; y<=110) sits above the large 'Bisagra' title (y~170)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "title",
+              "main"
+            ],
+            "rationale": "Reference: 'Bisagra' title is above the left body-text column starting at 'Based in Peru' (y~325)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "title",
+              "related"
+            ],
+            "rationale": "Reference: 'Bisagra' title is above the RELATED heading in the right column (y~325)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "related",
+              "related-card"
+            ],
+            "rationale": "Reference: RELATED heading sits above the Exhibition item (label, title, thumbnail, divider) at y~400."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "related-card",
+              "explore"
+            ],
+            "rationale": "Reference: related item with its divider line (y~560) ends well above the EXPLORE heading (y~865)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "explore",
+              "cards"
+            ],
+            "rationale": "Reference: EXPLORE heading precedes the three-card row (images start y~965)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "main",
+              "cards"
+            ],
+            "rationale": "Reference: body text column ends (~y 800) before the explore card row (~y 965), which spans beneath it horizontally."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "btn-donate",
+              "search-line"
+            ],
+            "rationale": "Reference: thin search underline (~y 90) sits below the DONATE/NEWSLETTER buttons."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "card-3-image",
+              "card-3-tag"
+            ],
+            "rationale": "Reference: in the RECORD card the 'ADDIS ABABA, ETHIOPIA' time pill sits below the image and title."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-primary",
+              "nav-secondary"
+            ],
+            "rationale": "Reference: INITIATIVES/EXHIBITIONS/LEARNING and About/Shop/Support are adjacent, distinct header columns."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "actions",
+              "nav-secondary"
+            ],
+            "rationale": "Reference: About/Shop/Support column is separate from the DONATE/NEWSLETTER button group."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "about-text",
+              "actions"
+            ],
+            "rationale": "Reference: button group + search line is separate from the ICI description paragraph."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "about-text",
+              "logo"
+            ],
+            "rationale": "Reference: description paragraph ends before the blue logo block at the top right."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "btn-donate",
+              "btn-newsletter"
+            ],
+            "rationale": "Reference: DONATE and NEWSLETTER pills are side by side with a visible gap."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "main",
+              "related"
+            ],
+            "rationale": "Reference: body text column and RELATED heading are adjacent distinct columns at the same height."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "main",
+              "related-card"
+            ],
+            "rationale": "Reference: left body-text column and the right RELATED item are distinct side-by-side regions (y~400-560)."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "related-image",
+              "related-text"
+            ],
+            "rationale": "Reference: 'EXHIBITION / Publishing Against the Grain' text sits left of the blue thumbnail without touching it."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "card-1",
+              "card-2"
+            ],
+            "rationale": "Reference: Journal and Initiative cards are consecutive cards separated by a gutter."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "card-2",
+              "card-3"
+            ],
+            "rationale": "Reference: Initiative and Record cards are consecutive cards separated by a gutter."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-primary",
+              "nav-secondary"
+            ],
+            "rationale": "Reference: primary nav column (x 30) is left of secondary nav column (x 242)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-secondary",
+              "actions"
+            ],
+            "rationale": "Reference: secondary nav column is left of the button group (x 404)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "actions",
+              "about-text"
+            ],
+            "rationale": "Reference: button group is left of the description paragraph (x 740)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "about-text",
+              "logo"
+            ],
+            "rationale": "Reference: description paragraph is left of the logo block at the far right (x 1158)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "btn-donate",
+              "btn-newsletter"
+            ],
+            "rationale": "Reference: DONATE pill is left of NEWSLETTER pill."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "main",
+              "related"
+            ],
+            "rationale": "Reference: two-column content: body text (x 100-610) left of the RELATED column (x 666-1180)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "related-text",
+              "related-image"
+            ],
+            "rationale": "Reference: related item text is left of its blue thumbnail."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "card-1",
+              "card-2"
+            ],
+            "rationale": "Reference: Journal card (x 100) is left of Initiative card (x 477)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "card-2",
+              "card-3"
+            ],
+            "rationale": "Reference: Initiative card is left of Record card (x 855)."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "nav-primary",
+              "nav-secondary"
+            ],
+            "rationale": "Reference: both nav columns share the top header row (y 21-96)."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "actions",
+              "nav-secondary"
+            ],
+            "rationale": "Reference: button group shares the header row with the secondary nav column."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "about-text",
+              "actions"
+            ],
+            "rationale": "Reference: description paragraph is top-aligned with the buttons in the header row."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "about-text",
+              "logo"
+            ],
+            "rationale": "Reference: description paragraph and logo are top-aligned in the header row."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "btn-donate",
+              "btn-newsletter"
+            ],
+            "rationale": "Reference: both pill buttons sit on the same line at y~21-51."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "main",
+              "related"
+            ],
+            "rationale": "Reference: 'Based in Peru' and the RELATED heading start at the same height (y~325)."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "related-image",
+              "related-text"
+            ],
+            "rationale": "Reference: related text and thumbnail are top-aligned at y~402."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "card-1",
+              "card-2"
+            ],
+            "rationale": "Reference: explore cards form a single horizontal row."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "card-2",
+              "card-3"
+            ],
+            "rationale": "Reference: explore cards form a single horizontal row."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "card-1",
+              "card-2"
+            ],
+            "rationale": "Reference: card columns start at x 100/477/855 (equal ~377 px pitch) with the last ending at 1180, i.e. an equal three-column grid (images differ, columns do not)."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "card-2",
+              "card-3"
+            ],
+            "rationale": "Reference: same equal three-column explore grid."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "card-1-image",
+              "card-1"
+            ],
+            "rationale": "Reference: Journal image belongs to the first card column above its label/title."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "card-2-image",
+              "card-2"
+            ],
+            "rationale": "Reference: Initiative image belongs to the second card column."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "card-3-image",
+              "card-3"
+            ],
+            "rationale": "Reference: Record image belongs to the third card column."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "card-3-tag",
+              "card-3"
+            ],
+            "rationale": "Reference: 'ADDIS ABABA, ETHIOPIA' pill sits within the Record card column (x 855-1170)."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "related-image",
+              "related-card"
+            ],
+            "rationale": "Reference: thumbnail lies inside the related item, above its bottom divider line and within x 666-1180."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "related-text",
+              "related-card"
+            ],
+            "rationale": "[added by reviewer] Reference: 'EXHIBITION / Publishing Against the Grain' text lies inside the related item, above its divider line (symmetric with the thumbnail)."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "page"
+            ],
+            "rationale": "Reference: outermost page container spans the 1280 px width with no horizontal overflow."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "header"
+            ],
+            "rationale": "Reference: full-width header band from nav columns to the logo at the right edge."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "logo"
+            ],
+            "rationale": "Reference: fixed-width logo block pinned near the right edge (x 1158-1250) must stay on screen."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "cards"
+            ],
+            "rationale": "Reference: wide three-card row spans x 100-1180 and must not overflow."
+          }
+        ],
+        "notes": "I reviewed 86 proposals: 44 from drafter 1 and 42 from drafter 2. There were 49 distinct relations, comparing non_overlap, same_row and equal_width without regard to element order. The final list has 49 relations: 48 from the proposals plus 1 I added.\n\nRejected: 38 proposals.\n- 37 were exact duplicates of drafter 1 (drafter 2's copies of the same relation): 4 in_viewport, 7 above, 7 left_of, 7 same_row, 7 non_overlap, 2 equal_width, and the related-text/related-image left_of, same_row and non_overlap.\n- 1 was rejected on substance: above [main, explore]. The left column (x 100-610) and the EXPLORE heading (x 666-1180) don't overlap horizontally, so they can't collide. The vertical order is already covered by above [main, cards] and above [explore, cards], following the guideline to prefer consecutive pairs.\n\nChecked and kept: all ids exist in dom.json, and every ordered relation has its elements in the right order (contained [child, container], above [upper, lower], left_of [left, right]). I kept equal_width for the cards. In the reference the columns are about 325 px wide, start every ~377 px and end at 1180, so they form an equal grid even though the images differ in size. I kept contained for the card images even though the cards have no drawn border, because each image, label and title share one column.\n\nAdded: contained [related-text, related-card]. The text sits inside the related item above its divider line, the same way the already-kept thumbnail relation does.\n\nConsidered and not added: the stacked nav items inside each nav column (normal flow, so they can't plausibly collide), above [btn-newsletter, search-line] (redundant with the DONATE relation), and in_viewport for related-card (not clearly a fixed-width element).\n\nThe final list has 49 relations, above the typical 15-40 range in the guidelines. This is because the header row has 5 parts and the page has 3 column or card groups, each with left_of, same_row and non_overlap. Those kinds are checked over different width ranges, so they are not redundant."
+      },
+      "drafts": [
+        44,
+        42
+      ],
+      "notes": [
+        "Draft for p7_v1 (reference 7), 44 relations, using the structure-first lens: header, title, two-column content (main and related), the explore heading, the three-card row. Every id used exists in dom.json.\n\nReference regions I could not map to any id:\n- The individual nav links INITIATIVES/EXHIBITIONS/LEARNING and About/Shop/Support do have ids (nav-item-1..6). I left them out because they are just stacked text inside the column containers.\n- Inside main: the 'Based in Peru. Active since 2014' heading and the two body paragraphs.\n- The divider line under the RELATED item. I treated it as part of related-card, whose box ends at the line (y 561).\n- The EXHIBITION label and 'Publishing Against the Grain' title as separate elements. Only related-text exists.\n- The card labels (JOURNAL / INITIATIVE / RECORD) and card titles. Only the card containers, the images and card-3-tag have ids.\n\nJudgment calls for review:\n1. In dom.json, 'related' covers only the RELATED heading (y 320-356). related-card is its child but lies outside that box, so I used above(related, related-card) rather than containment.\n2. The equal_width relations on the cards come from the equal 377 px column pitch in the reference. In the generated page the widths are currently 330, 330 and 325. That is a likely ground-truth hit, so check it carefully.\n3. There is no containment on header, nav or actions, because the reference shows no visible box or background around them.\n4. above(main, explore) relies on the reference's left text ending around y 800, before EXPLORE at about y 865.",
+        "Unmapped reference regions (no own id in dom.json): the card labels/titles (JOURNAL, INITIATIVE, RECORD and their headings) exist only as content inside card-1/2/3; the Related item's horizontal divider line (~y 560) has no id (it lies within related-card's box); the body paragraphs ('Based in Peru', two Bisagra paragraphs) are all inside 'main' with no separate ids; the EXHIBITION label and 'Publishing Against the Grain' have no separate ids (inside related-text). Deliberate omissions: containment relations were skipped because the reference shows no visible container boxes (header, cards and nav groups have no background or border distinct from the page); equal_width was not asserted between the card images because the reference makes them deliberately different sizes (325, 273 and 183 px wide); the vertical order of the nav items inside each nav column was left out to keep the count near the guideline's 15–40 relations. Read only the allowed files: guidelines, interfaces, reference 7.png, the w1280 render, dom.json. Wrote no files. That gives 42 relations, slightly above the 15–40 guideline."
+      ]
+    },
+    {
+      "pid": "p10942_v1",
+      "final": {
+        "relations": [
+          {
+            "type": "above",
+            "elements": [
+              "header",
+              "content"
+            ],
+            "rationale": "Reference: white header bar with logo and nav (y 0-88) sits above the two-column content area."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "content",
+              "footer"
+            ],
+            "rationale": "Reference: the content columns end around y 1230, before the black footer band starts at y~1284."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "header",
+              "content"
+            ],
+            "rationale": "Reference: the header bar (with drop shadow) and the content area below it are separate regions (checklist b: header vs content)."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "header"
+            ],
+            "rationale": "Reference: header is a full-width white bar, edge to edge at 1280; must not overflow horizontally."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "content"
+            ],
+            "rationale": "Reference: wide centered 80-1200 container holding the text column and contact form is the outermost content wrapper; must fit the viewport."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "footer"
+            ],
+            "rationale": "Reference: footer is a full-width black band; must not overflow horizontally."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "logo",
+              "header"
+            ],
+            "rationale": "Reference: blue logo block is drawn inside the white header bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-1",
+              "header"
+            ],
+            "rationale": "Reference: the first nav link 'Home' is inside the header bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-4",
+              "header"
+            ],
+            "rationale": "Reference: the last nav link 'IT Asset Disposition' is inside the header bar at its right edge (~1192)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "logo",
+              "nav"
+            ],
+            "rationale": "Reference: logo at the left (x 80-180), nav links to its right in the same header row."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "logo",
+              "nav"
+            ],
+            "rationale": "Reference: logo and nav links are vertically centered in one header row."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "logo",
+              "nav"
+            ],
+            "rationale": "Reference: clear gap between the blue logo and the 'Home' link."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: 'Home' precedes 'Sell Excess IT Equipment' left to right in one nav row."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: 'Sell Excess IT Equipment' precedes 'Buy Used IT Equipment'."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: 'Buy Used IT Equipment' precedes 'IT Asset Disposition'."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: adjacent nav links are clearly separated."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: adjacent nav links are clearly separated."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: adjacent nav links are clearly separated."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "main",
+              "sidebar"
+            ],
+            "rationale": "Reference: main text column (x 80-760) is left of the CONTACT US form column (x 803-1200)."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "main",
+              "sidebar"
+            ],
+            "rationale": "Reference: article title and 'CONTACT US' both start at y~130, side by side."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "main",
+              "sidebar"
+            ],
+            "rationale": "Reference: gutter between the text column (ends ~x760) and the form column (starts ~x803)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "title",
+              "sub-1"
+            ],
+            "rationale": "Reference: big 'Problems We Solve - Buffalo, NY' title is above the first green subheading."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "sub-1",
+              "sub-2"
+            ],
+            "rationale": "Reference: 'PROBLEMS WE HELP BUSINESSES...' heading and its paragraphs come before 'GREENTEK SOLUTIONS HAS OVER 30 YEARS...'."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "sub-2",
+              "list"
+            ],
+            "rationale": "Reference: second subheading is directly above the bulleted services list."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "contact-title",
+              "field-name"
+            ],
+            "rationale": "Reference: 'CONTACT US' heading sits above the first form row (Full Name)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "field-name",
+              "field-phone"
+            ],
+            "rationale": "Reference: Full Name row is above the Phone Number row."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "field-email",
+              "field-location"
+            ],
+            "rationale": "[added by reviewer] Reference: in the right form column, Email field is above Equipment Location (second form row)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "field-phone",
+              "field-comment"
+            ],
+            "rationale": "Reference: Phone/Location row is above the full-width comment textarea."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "field-comment",
+              "submit"
+            ],
+            "rationale": "Reference: comment textarea is above the gray Submit button."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "field-name",
+              "field-email"
+            ],
+            "rationale": "Reference: Full Name on the left, Email on the right in the form's first row."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "field-name",
+              "field-email"
+            ],
+            "rationale": "Reference: Full Name and Email labels/inputs are aligned in one row."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "field-name",
+              "field-email"
+            ],
+            "rationale": "Reference: small gap between the two adjacent input boxes."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "field-name",
+              "field-email"
+            ],
+            "rationale": "Reference: the two first-row inputs are equally wide halves (~191 px each)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "field-phone",
+              "field-location"
+            ],
+            "rationale": "Reference: Phone Number on the left, Equipment Location on the right in the second form row."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "field-phone",
+              "field-location"
+            ],
+            "rationale": "Reference: the second row's two fields are aligned at the same height."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "field-phone",
+              "field-location"
+            ],
+            "rationale": "Reference: gap between the phone and location inputs."
+          },
+          {
+            "type": "equal_width",
+            "elements": [
+              "field-phone",
+              "field-location"
+            ],
+            "rationale": "Reference: the two second-row inputs are equally wide halves."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "footer-about",
+              "footer-links"
+            ],
+            "rationale": "Reference: footer about text (x 80-480) is left of the LINKS column (x~629)."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "footer-links",
+              "footer-contact"
+            ],
+            "rationale": "Reference: LINKS column is left of the CONTACT column (x~971)."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "footer-about",
+              "footer-links"
+            ],
+            "rationale": "Reference: about text and LINKS heading start at the same top in the footer."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "footer-links",
+              "footer-contact"
+            ],
+            "rationale": "Reference: LINKS and CONTACT headings are aligned in one row."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "footer-about",
+              "footer-links"
+            ],
+            "rationale": "Reference: wide gap between the about paragraph and the links column."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "footer-links",
+              "footer-contact"
+            ],
+            "rationale": "Reference: links column and contact column are separated."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "footer-about",
+              "footer"
+            ],
+            "rationale": "Reference: about paragraph is drawn on the black footer background."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "footer-links",
+              "footer"
+            ],
+            "rationale": "Reference: LINKS column is drawn on the black footer background."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "footer-contact",
+              "footer"
+            ],
+            "rationale": "Reference: CONTACT column is drawn on the black footer background."
+          }
+        ],
+        "notes": "Proposals: 87 total (drafter 1: 44, drafter 2: 43), 47 unique after merging. 40 were rejected as exact duplicates: drafter 2 repeated drafter 1 on everything except 3 relations (same kind and same elements; element order ignored for non_overlap, same_row and equal_width).\n\n2 unique proposals were rejected on substance:\n(1) contained [nav, header] from drafter 1. `nav` is an invisible float wrapper (box 270-1200) and not a visual element in the reference. The relations that carry the intent are nav-item-1 and nav-item-4 contained in the visible header bar, and both are kept.\n(2) contained [input-name, field-name] from drafter 2. The field group is not a visible container in the reference (guideline 3d needs a drawn box, background or bar). It also covered only 1 of 5 input/field pairs.\n\nKept from drafter 2 only: non_overlap [header, content] (checklist 3b names header vs content) and same_row [field-phone, field-location] (drafter 1 had the matching relation for the first form row but not the second).\n\nAdded by reviewer (1): above [field-email, field-location]. In the reference the right form column stacks Email over Equipment Location, and only the left column's vertical order was covered.\n\nCoverage check:\n- a (vertical order): header above content above footer; vertical order inside the main column and the form.\n- b (non-overlap): logo vs nav, consecutive nav items, main vs sidebar, the form field pairs, footer columns, header vs content.\n- c (side by side): left_of and same_row for header row, columns, form rows and footer; equal_width for the two halved form rows.\n- d (containment): logo and first/last nav item in the header bar; the three footer columns in the black footer.\n- e (overflow): in_viewport for header, content and footer.\n\nAll ids exist in dom.json, and ordered kinds use [child, container], [upper, lower] and [left, right]. The final list has 46 relations, a little above the guideline's typical 15-40, because the form and footer are dense. No files were written."
+      },
+      "drafts": [
+        44,
+        43
+      ],
+      "notes": [
+        "I drafted 44 relations for p10942_v1, slightly above the typical 15–40. I wrote no files and only used ids from dom.json.\n\nTwo things in the dom are worth knowing:\n- header-inner and footer-inner are wrappers with no visible box of their own. footer-inner's box is [80,1189,1200,1229] because its floated columns are not cleared, so it does not enclose them. That is why I contained the footer columns in footer (the visible black band), not in footer-inner.\n- The nav items are contained in header (the visible bar), not in nav.\n\nReference regions with no element id:\n- The individual paragraph blocks in the main column. They have no ids, so only title, sub-1, sub-2 and list are ordered.\n- The form labels (Full Name *, Email *, etc.) and the inline phone link in the last paragraph.\n- The individual lines inside the footer about text and the footer column headings (LINKS, CONTACT).\n\nclearfix maps to nothing visible in the reference. I left out containment for list-item-* and foot-link-*, and the vertical order of the footer link and contact items, because the reference shows no visible container for them beyond their columns.",
+        "I drafted 43 relations from the reference screenshot only. I read nothing that the rules forbid and wrote no files.\n\nReference regions I could not map to any id:\n- The individual paragraphs in the left column. They have no ids, so they are covered only through `main`.\n- The field labels ('Full Name *', 'Email *', and so on). They have no ids of their own and sit inside the field-* groups.\n- The phone link in the last paragraph.\n- The Address, Phone and Email headings inside foot-address, foot-phone and foot-email. These only stack vertically, so I wrote no relations for them.\n\nChoices I made on purpose:\n- **Containment:** I used `header` and `footer` as the containers because they are the visible bars. `header-inner` and `footer-inner` are not visible boxes. Also, at 1280 px the `footer-inner` box is only 40 px tall (y 1189-1229) because its floats are not cleared, so the footer columns would not sit inside it.\n- **Content blocks:** `content`, `main` and `sidebar` have no visible box in the reference, so they are not used as containers. `clearfix` is not used at all.\n- **Left-column ordering:** I left out `above` between `title`, `sub-1`, `sub-2` and `list`. That order is plain document flow, and including it would have pushed the page past about 40 relations.\n- **Nav row:** I wrote `same_row` only for logo vs nav. For the nav items I used `left_of` plus `contained` in `header`.\n- **Nav equal widths:** I wrote no `equal_width` for the nav items, because their widths differ in the reference."
+      ]
+    },
+    {
+      "pid": "p8699_v1",
+      "final": {
+        "relations": [
+          {
+            "type": "above",
+            "elements": [
+              "header",
+              "nav"
+            ],
+            "rationale": "Reference: the logo/title header band (y 0-120) sits fully above the black nav bar (y 140)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "title-large",
+              "nav"
+            ],
+            "rationale": "Reference: the large 'Richard Kissen & Associates' title ends (~y 110) above the nav bar, not running into it."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "logo",
+              "nav"
+            ],
+            "rationale": "Reference: the blue logo box (y 4-120) ends above the nav bar (y 140), with a clear gap."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "nav",
+              "main"
+            ],
+            "rationale": "Reference: the BOOKKEEPING text column starts (~y 270) below the nav bar (ends y 205)."
+          },
+          {
+            "type": "above",
+            "elements": [
+              "nav",
+              "hero-image"
+            ],
+            "rationale": "Reference: the blue image (starts y 305) sits below the nav bar (ends y 205)."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: HOME and ABOUT are separate, spaced nav labels."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: ABOUT and SERVICES are separate, spaced nav labels."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: SERVICES and RESOURCES are separate, spaced nav labels."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "hero-image",
+              "main"
+            ],
+            "rationale": "Reference: the text column (x 90-600) and the blue image (x 720-1170) are distinct side-by-side regions with a ~120 px gutter."
+          },
+          {
+            "type": "non_overlap",
+            "elements": [
+              "logo",
+              "title-small"
+            ],
+            "rationale": "Reference: the small title starts (x ~266) to the right of the blue logo box (ends x 241); they do not touch."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: HOME is left of ABOUT in the horizontal nav."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: ABOUT is left of SERVICES in the horizontal nav."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: SERVICES is left of RESOURCES in the horizontal nav."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "nav-item-1",
+              "nav-item-2"
+            ],
+            "rationale": "Reference: HOME and ABOUT are on one line in the nav bar."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "nav-item-2",
+              "nav-item-3"
+            ],
+            "rationale": "Reference: ABOUT and SERVICES are on one line in the nav bar."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "nav-item-3",
+              "nav-item-4"
+            ],
+            "rationale": "Reference: SERVICES and RESOURCES are on one line in the nav bar."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "main",
+              "hero-image"
+            ],
+            "rationale": "Reference: two-column content, text column (x 90-600) on the left, blue image (x 720-1170) on the right."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "hero-image",
+              "main"
+            ],
+            "rationale": "Reference: text column (y 270-612) and image (y 305-605) share the same vertical band."
+          },
+          {
+            "type": "left_of",
+            "elements": [
+              "logo",
+              "title-small"
+            ],
+            "rationale": "Reference: the blue logo box (x 41-241) is left of the small header title (starts x ~266)."
+          },
+          {
+            "type": "same_row",
+            "elements": [
+              "logo",
+              "title-small"
+            ],
+            "rationale": "Reference: logo box and small title occupy the same top header row (y ~4-60)."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-1",
+              "nav"
+            ],
+            "rationale": "Reference: HOME is drawn inside the black nav bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-2",
+              "nav"
+            ],
+            "rationale": "Reference: ABOUT is drawn inside the black nav bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-3",
+              "nav"
+            ],
+            "rationale": "Reference: SERVICES is drawn inside the black nav bar."
+          },
+          {
+            "type": "contained",
+            "elements": [
+              "nav-item-4",
+              "nav"
+            ],
+            "rationale": "Reference: RESOURCES is drawn inside the black nav bar (right end x ~583 < bar end 621)."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "page"
+            ],
+            "rationale": "Outermost page container; the reference has no horizontal overflow."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "header"
+            ],
+            "rationale": "Full-width header band should not overflow horizontally."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "title-large"
+            ],
+            "rationale": "Very wide (~1040 px) large title spans most of the reference width; must stay within the viewport."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "title-small"
+            ],
+            "rationale": "[added by reviewer] Reference: the small serif title is a wide (~810 px, x 266-1078) single-line element; it must not overflow horizontally."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "nav"
+            ],
+            "rationale": "Fixed-width (580 px) black nav bar is a wide element that should not overflow."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "hero-image"
+            ],
+            "rationale": "Fixed-size (450x300 px) blue image block is wide and should stay within the viewport."
+          },
+          {
+            "type": "in_viewport",
+            "elements": [
+              "main"
+            ],
+            "rationale": "Wide (~510 px) text column should not overflow horizontally."
+          }
+        ],
+        "notes": "The two drafters proposed 60 relations, and only 30 of them are distinct. The final list keeps all 30 distinct relations, rejects 30 and adds 1, for 31 in total.\n\nRejected (30): all of drafter 2's proposals were exact duplicates of drafter 1's. They match on kind and elements, ignoring element order for the unordered kinds (non_overlap main/hero-image and same_row main/hero-image are the same as drafter 1's hero-image/main entries). None was rejected for intent, missing ids or element order.\n\nChecks on the 30 kept relations:\n- All ids exist in dom.json.\n- Ordered kinds are in the right order: above has the upper element first, left_of the left element first, and contained the child first with the nav as container.\n- Every relation matches what the reference shows.\n\nOverlaps the design intends, so no non_overlap was added for them:\n- The large title runs over the blue logo box ('Rich' sits on top of it).\n- The small and large titles overlap vertically (small ends around y 64, large starts around y 36).\n\nAdded by reviewer (1): in_viewport for title-small. It is a wide single-line title of about 810 px (x 266-1078) that both drafters skipped under checklist item e.\n\nCoverage:\n- a: header, then nav, then content (main and hero-image) is covered. The reference shows no footer.\n- b: covered by consecutive nav items, logo vs small title, and the text column vs the image.\n- c: covered by left_of and same_row for nav items, the logo and small-title pair, and the two content columns. equal_width does not apply because main is about 512 px wide and hero-image 450 px.\n- d: covered by the four nav items inside the nav bar. The header has no visible container, so nothing was added for it.\n- e: covered by page, header, both titles, nav, main and hero-image."
+      },
+      "drafts": [
+        30,
+        30
+      ],
+      "notes": [
+        "I drafted 30 relations for p8699_v1, using the structure-first lens: header (logo, two titles) -> nav bar with 4 items -> a two-column content area (text column \"main\" on the left, blue image \"hero-image\" on the right). There is no footer in the reference.\n\nAll reference regions mapped to ids. The heading, paragraph and question blocks have no ids of their own; they are all inside \"main\".\n\nLeft out on purpose:\n- No non_overlap for logo vs title-large, or for title-small vs title-large. In the reference the large title deliberately overlaps the blue logo and the small title.\n- No equal_width relations. The nav items fit their text, so their widths differ, and the two content columns differ too (about 510 px vs 450 px).\n- No contained for logo or titles in header. The header has no visible background or box in the reference.\n- No contained for children in \"page\". \"page\" is only a wrapper with no visible box; in_viewport covers it instead.\n- No non_overlap for header/nav or nav/main, because the matching above relations already imply it.",
+        "All visible reference regions mapped to ids: logo (blue box), title-small, title-large, nav + nav-item-1..4 (HOME/ABOUT/SERVICES/RESOURCES), main (BOOKKEEPING heading + 3 paragraphs; no separate ids for heading/paragraphs), hero-image (blue block). Unmapped: none. Deliberately omitted: non_overlap logo/title-large and title-small/title-large, because the reference itself shows the large title overlapping the logo and the small title (overlap is part of the design). Did not add contained for the header children because the header has no visible box in the reference. Did not add equal_width for nav items because their widths differ with label length."
+      ]
+    }
+  ],
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Draft"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Review"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "draft:p10582_v1:1",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a419072b1452a84ef",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810189,
+      "queuedAt": 1795978810180,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I drafted 39 relations for p10582_v1, working top-down thro…",
+      "promptPreview": "Repository: <REPO>. Page id: p10582_v1. Reference id: 10582.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978845977,
+      "tokens": 34153,
+      "toolCalls": 6,
+      "durationMs": 35787,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"nav\"],\"rationale\":\"Reference: white header band with logo and title sits directly above the dark nav bar.\"},{\"type\":\"above\",\"elements\":[\"nav\",\"content\"],\"rationale\":\"Reference: the dark nav bar with its orange bottom border sits above the two-column content area.\"},{\"type\":\"above\",\"elements\":[\"content\",\"footer\"],\"rationale\":\"Reference: the dark f…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "draft:p10582_v1:2",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "afcfe712919150e93",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810189,
+      "queuedAt": 1795978810180,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I drafted 40 relations for p10582_v1 using the alignment-fi…",
+      "promptPreview": "Repository: <REPO>. Page id: p10582_v1. Reference id: 10582.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978853080,
+      "tokens": 34180,
+      "toolCalls": 6,
+      "durationMs": 41766,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"nav\"],\"rationale\":\"Reference: the white header band with the logo and title sits directly above the dark nav bar.\"},{\"type\":\"above\",\"elements\":[\"nav\",\"content\"],\"rationale\":\"Reference: the dark nav bar, with its orange bottom border, sits above the two-column content area.\"},{\"type\":\"above\",\"elements\":[\"content\",\"footer\"],\"rationale\":\"Reference: …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "draft:p9656_v1:1",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a9b0e39e3ef6cd9e2",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810213,
+      "queuedAt": 1795978810209,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I drafted 42 relations. That is 2 over the guideline's typi…",
+      "promptPreview": "Repository: <REPO>. Page id: p9656_v1. Reference id: 9656.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference scr…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978850431,
+      "tokens": 34320,
+      "toolCalls": 6,
+      "durationMs": 39115,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header-wrap\",\"nav-wrap\"],\"rationale\":\"Reference: dark header band (title, tagline, Download/Order now) sits directly above the grey nav bar.\"},{\"type\":\"above\",\"elements\":[\"nav-wrap\",\"hero\"],\"rationale\":\"Reference: grey nav bar (Home/Features/...) is followed by the hero area with 'Recover Passwords' and blue images.\"},{\"type\":\"above\",\"elements\":[\"hero\",\"c…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "draft:p9656_v1:2",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a2d6543762222fb92",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810213,
+      "queuedAt": 1795978810209,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Draft only. Lens: alignment first. I wrote no files and rea…",
+      "promptPreview": "Repository: <REPO>. Page id: p9656_v1. Reference id: 9656.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference scr…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978844948,
+      "tokens": 34343,
+      "toolCalls": 6,
+      "durationMs": 33630,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header-wrap\",\"nav-wrap\"],\"rationale\":\"Reference: dark header band (y 0-124) sits directly above the gray nav bar (y 124-170).\"},{\"type\":\"above\",\"elements\":[\"nav-wrap\",\"hero\"],\"rationale\":\"Reference: nav bar is above the hero area (Recover Passwords title + blue images).\"},{\"type\":\"above\",\"elements\":[\"hero\",\"content\"],\"rationale\":\"Reference: hero block end…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "draft:p12024_v1:1",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "aa7efe4d33f12dbf7",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810216,
+      "queuedAt": 1795978810213,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Structure-first walk of the reference: header (logo + rule)…",
+      "promptPreview": "Repository: <REPO>. Page id: p12024_v1. Reference id: 12024.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978843646,
+      "tokens": 34816,
+      "toolCalls": 6,
+      "durationMs": 32326,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"wrapper\"],\"rationale\":\"Reference: the logo header band (ending at the thin rule at y~354) sits above the whole sidebar+content area.\"},{\"type\":\"in_viewport\",\"elements\":[\"header\"],\"rationale\":\"Reference: the header with its rule spans the full 1280 px page width and must not overflow.\"},{\"type\":\"contained\",\"elements\":[\"logo\",\"header\"],\"rationale\":…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "draft:p12024_v1:2",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a35bcd37db362e9cd",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810217,
+      "queuedAt": 1795978810213,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Mapped the reference regions to ids. Lens: alignment first.…",
+      "promptPreview": "Repository: <REPO>. Page id: p12024_v1. Reference id: 12024.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978843896,
+      "tokens": 34843,
+      "toolCalls": 6,
+      "durationMs": 32575,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"wrapper\"],\"rationale\":\"Reference: logo header band (ending with the thin divider line at ~354px) sits above the sidebar+content area.\"},{\"type\":\"contained\",\"elements\":[\"logo\",\"header\"],\"rationale\":\"Reference: the large blue logo block is centered inside the top header band, above the divider line.\"},{\"type\":\"in_viewport\",\"elements\":[\"header\"],\"ra…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 7,
+      "label": "draft:p11791_v1:1",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a3b9bf3521654efdb",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810220,
+      "queuedAt": 1795978810217,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Every reference region maps to an id in dom.json: header wi…",
+      "promptPreview": "Repository: <REPO>. Page id: p11791_v1. Reference id: 11791.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978856017,
+      "tokens": 36049,
+      "toolCalls": 6,
+      "durationMs": 44694,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"page\"],\"rationale\":\"Reference: white header bar (logo + nav, bottom rule at ~108px) sits on top of the two-column content area.\"},{\"type\":\"in_viewport\",\"elements\":[\"header\"],\"rationale\":\"Reference: header is a full-width bar spanning the viewport with a full-width bottom border.\"},{\"type\":\"in_viewport\",\"elements\":[\"page\"],\"rationale\":\"Reference: …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 8,
+      "label": "draft:p11791_v1:2",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a220c5f6b95e62744",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810220,
+      "queuedAt": 1795978810217,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I drafted 47 relations for p11791_v1 with an alignment-firs…",
+      "promptPreview": "Repository: <REPO>. Page id: p11791_v1. Reference id: 11791.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978850092,
+      "tokens": 36076,
+      "toolCalls": 6,
+      "durationMs": 38768,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"page\"],\"rationale\":\"Reference: header bar (logo + nav, bottom border at ~108px) sits above the two-column page body.\"},{\"type\":\"above\",\"elements\":[\"breadcrumb\",\"title\"],\"rationale\":\"Reference: breadcrumb 'Home > facts > lose weight > weight loss' is directly above the H1 title.\"},{\"type\":\"above\",\"elements\":[\"title\",\"meta\"],\"rationale\":\"Reference:…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 9,
+      "label": "draft:p14268_v1:1",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "ab45c495a6fc193d9",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810223,
+      "queuedAt": 1795978810220,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I drafted 51 relations for p14268_v1 (reference 14268), goi…",
+      "promptPreview": "Repository: <REPO>. Page id: p14268_v1. Reference id: 14268.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978859622,
+      "tokens": 35190,
+      "toolCalls": 6,
+      "durationMs": 48297,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"topbar\",\"header\"],\"rationale\":\"Reference: dark nav bar strip (0-48) sits above the dark header band with logo and social icons.\"},{\"type\":\"above\",\"elements\":[\"header\",\"cta\"],\"rationale\":\"Reference: header band (logo/social) ends at ~389 and is followed by the light-grey 'COME WORSHIP' CTA band.\"},{\"type\":\"above\",\"elements\":[\"cta\",\"feature\"],\"rationale\":\"R…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 10,
+      "label": "draft:p14268_v1:2",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a605b20257b204d44",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810224,
+      "queuedAt": 1795978810221,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Mapping: reference regions map cleanly onto dom.json ids (t…",
+      "promptPreview": "Repository: <REPO>. Page id: p14268_v1. Reference id: 14268.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978857076,
+      "tokens": 35216,
+      "toolCalls": 6,
+      "durationMs": 45750,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"topbar\",\"header\"],\"rationale\":\"Reference: thin dark nav bar (y 0-48) sits directly above the hero/header band with logo and social icons.\"},{\"type\":\"above\",\"elements\":[\"header\",\"cta\"],\"rationale\":\"Reference: dark header band ends at ~389 and the light 'COME WORSHIP CHRIST WITH US' band starts below it.\"},{\"type\":\"above\",\"elements\":[\"cta\",\"feature\"],\"ratio…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 11,
+      "label": "draft:p7_v1:1",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a312131dc36577e19",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810236,
+      "queuedAt": 1795978810233,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Draft for p7_v1 (reference 7), 44 relations, using the stru…",
+      "promptPreview": "Repository: <REPO>. Page id: p7_v1. Reference id: 7.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference screensho…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978867267,
+      "tokens": 34577,
+      "toolCalls": 6,
+      "durationMs": 55939,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"title\"],\"rationale\":\"Reference: header band (nav columns, buttons, blurb, logo, y<=110) sits above the large 'Bisagra' title (y~170).\"},{\"type\":\"above\",\"elements\":[\"title\",\"main\"],\"rationale\":\"Reference: 'Bisagra' title is above the left text column that starts at y~325.\"},{\"type\":\"above\",\"elements\":[\"title\",\"related\"],\"rationale\":\"Reference: 'Bi…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 12,
+      "label": "draft:p7_v1:2",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "ad00b75ae7b16eeee",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810236,
+      "queuedAt": 1795978810233,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Unmapped reference regions (no own id in dom.json): the car…",
+      "promptPreview": "Repository: <REPO>. Page id: p7_v1. Reference id: 7.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference screensho…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978859047,
+      "tokens": 34603,
+      "toolCalls": 6,
+      "durationMs": 47719,
+      "resultPreview": "{\"relations\":[{\"type\":\"in_viewport\",\"elements\":[\"page\"],\"rationale\":\"Outermost page container spans the full 1280 px reference width with no horizontal scroll.\"},{\"type\":\"in_viewport\",\"elements\":[\"header\"],\"rationale\":\"Header is a full-width top band (nav columns through the logo at the right edge).\"},{\"type\":\"in_viewport\",\"elements\":[\"logo\"],\"rationale\":\"Fixed-width blue logo block sits flush nea…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 13,
+      "label": "draft:p10942_v1:1",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a11689a9f7133cd10",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810240,
+      "queuedAt": 1795978810237,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I drafted 44 relations for p10942_v1, slightly above the ty…",
+      "promptPreview": "Repository: <REPO>. Page id: p10942_v1. Reference id: 10942.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978853477,
+      "tokens": 35118,
+      "toolCalls": 6,
+      "durationMs": 42147,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"content\"],\"rationale\":\"Reference: white header bar with logo+nav (y 0-88, drop shadow) sits above the two-column content area.\"},{\"type\":\"above\",\"elements\":[\"content\",\"footer\"],\"rationale\":\"Reference: the content block (title/text column + contact form) ends before the black footer band at y~1284.\"},{\"type\":\"in_viewport\",\"elements\":[\"header\"],\"ra…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 14,
+      "label": "draft:p10942_v1:2",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a1f959669dc11ff35",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810240,
+      "queuedAt": 1795978810237,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I drafted 43 relations from the reference screenshot only. …",
+      "promptPreview": "Repository: <REPO>. Page id: p10942_v1. Reference id: 10942.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978852051,
+      "tokens": 35142,
+      "toolCalls": 6,
+      "durationMs": 40720,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"content\"],\"rationale\":\"Reference: white header bar with logo and nav (y 0-88) sits above the two-column content area.\"},{\"type\":\"above\",\"elements\":[\"content\",\"footer\"],\"rationale\":\"Reference: the content columns end around y 1230, before the black footer bar starts at y 1284.\"},{\"type\":\"in_viewport\",\"elements\":[\"header\"],\"rationale\":\"Reference: t…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 15,
+      "label": "draft:p8699_v1:1",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "ad22534b89261e675",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810243,
+      "queuedAt": 1795978810240,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I drafted 30 relations for p8699_v1, using the structure-fi…",
+      "promptPreview": "Repository: <REPO>. Page id: p8699_v1. Reference id: 8699.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference scr…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978840451,
+      "tokens": 30541,
+      "toolCalls": 6,
+      "durationMs": 29119,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"nav\"],\"rationale\":\"Reference: the logo/title header band (y 0-120) sits fully above the black nav bar (y 140).\"},{\"type\":\"above\",\"elements\":[\"title-large\",\"nav\"],\"rationale\":\"Reference: the large 'Richard Kissen & Associates' title ends (~y 110) above the nav bar, not running into it.\"},{\"type\":\"above\",\"elements\":[\"logo\",\"nav\"],\"rationale\":\"Refer…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 16,
+      "label": "draft:p8699_v1:2",
+      "phaseIndex": 1,
+      "phaseTitle": "Draft",
+      "agentId": "a440904b701942709",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978810243,
+      "queuedAt": 1795978810240,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "All visible reference regions mapped to ids: logo (blue box…",
+      "promptPreview": "Repository: <REPO>. Page id: p8699_v1. Reference id: 8699.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference scr…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978841378,
+      "tokens": 30563,
+      "toolCalls": 6,
+      "durationMs": 30045,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"nav\"],\"rationale\":\"Reference: header band (logo + two titles, y~0-120) sits entirely above the black nav bar (y~140-205).\"},{\"type\":\"above\",\"elements\":[\"logo\",\"nav\"],\"rationale\":\"Reference: blue logo box ends at y~120, clear gap before the nav bar starts at y~140.\"},{\"type\":\"above\",\"elements\":[\"title-large\",\"nav\"],\"rationale\":\"Reference: large se…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 17,
+      "label": "review:p8699_v1",
+      "phaseIndex": 2,
+      "phaseTitle": "Review",
+      "agentId": "a04c4d7b4850da924",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978842440,
+      "queuedAt": 1795978842434,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "The two drafters proposed 60 relations, and only 30 of them…",
+      "promptPreview": "Repository: <REPO>. Page id: p8699_v1. Reference id: 8699.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference scr…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978877517,
+      "tokens": 34450,
+      "toolCalls": 6,
+      "durationMs": 35075,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"nav\"],\"rationale\":\"Reference: the logo/title header band (y 0-120) sits fully above the black nav bar (y 140).\"},{\"type\":\"above\",\"elements\":[\"title-large\",\"nav\"],\"rationale\":\"Reference: the large 'Richard Kissen & Associates' title ends (~y 110) above the nav bar, not running into it.\"},{\"type\":\"above\",\"elements\":[\"logo\",\"nav\"],\"rationale\":\"Refer…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 18,
+      "label": "review:p12024_v1",
+      "phaseIndex": 2,
+      "phaseTitle": "Review",
+      "agentId": "aa0db7368fbe644fd",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978844978,
+      "queuedAt": 1795978844974,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Final list for p12024_v1: 40 relations, all taken from the …",
+      "promptPreview": "Repository: <REPO>. Page id: p12024_v1. Reference id: 12024.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978901861,
+      "tokens": 37523,
+      "toolCalls": 5,
+      "durationMs": 56883,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"wrapper\"],\"rationale\":\"Reference: the logo header band, ending at the thin rule at y~354, sits above the whole sidebar+content area.\"},{\"type\":\"in_viewport\",\"elements\":[\"header\"],\"rationale\":\"Reference: the header band and its divider rule span the full 1280 px page width.\"},{\"type\":\"contained\",\"elements\":[\"logo\",\"header\"],\"rationale\":\"Reference:…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 19,
+      "label": "review:p9656_v1",
+      "phaseIndex": 2,
+      "phaseTitle": "Review",
+      "agentId": "a990520dfb8301caa",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978851515,
+      "queuedAt": 1795978851512,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "88 proposals in, 46 relations out. All ids are in dom.json …",
+      "promptPreview": "Repository: <REPO>. Page id: p9656_v1. Reference id: 9656.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference scr…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978909875,
+      "tokens": 39835,
+      "toolCalls": 6,
+      "durationMs": 58360,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header-wrap\",\"nav-wrap\"],\"rationale\":\"Reference: dark header band (title, tagline, Download/Order now) sits directly above the grey nav bar.\"},{\"type\":\"above\",\"elements\":[\"nav-wrap\",\"hero\"],\"rationale\":\"Reference: grey nav bar is followed by the hero area ('Recover Passwords' + blue images).\"},{\"type\":\"above\",\"elements\":[\"hero\",\"content\"],\"rationale\":\"Ref…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 20,
+      "label": "review:p10582_v1",
+      "phaseIndex": 2,
+      "phaseTitle": "Review",
+      "agentId": "a5bafc38a7910a793",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978854052,
+      "queuedAt": 1795978854049,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "The final gold list for p10582_v1 has 49 relations: 46 uniq…",
+      "promptPreview": "Repository: <REPO>. Page id: p10582_v1. Reference id: 10582.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978908654,
+      "tokens": 39274,
+      "toolCalls": 6,
+      "durationMs": 54600,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"nav\"],\"rationale\":\"Reference: white header band with logo and title sits directly above the dark nav bar.\"},{\"type\":\"above\",\"elements\":[\"nav\",\"content\"],\"rationale\":\"Reference: the dark nav bar with its orange bottom border sits above the two-column content area.\"},{\"type\":\"above\",\"elements\":[\"content\",\"footer\"],\"rationale\":\"Reference: the dark f…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 21,
+      "label": "review:p10942_v1",
+      "phaseIndex": 2,
+      "phaseTitle": "Review",
+      "agentId": "afbb124898298b320",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978854198,
+      "queuedAt": 1795978854196,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Proposals: 87 total (drafter 1: 44, drafter 2: 43), 47 uniq…",
+      "promptPreview": "Repository: <REPO>. Page id: p10942_v1. Reference id: 10942.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978912083,
+      "tokens": 40533,
+      "toolCalls": 6,
+      "durationMs": 57884,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"content\"],\"rationale\":\"Reference: white header bar with logo and nav (y 0-88) sits above the two-column content area.\"},{\"type\":\"above\",\"elements\":[\"content\",\"footer\"],\"rationale\":\"Reference: the content columns end around y 1230, before the black footer band starts at y~1284.\"},{\"type\":\"non_overlap\",\"elements\":[\"header\",\"content\"],\"rationale\":\"R…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 22,
+      "label": "review:p11791_v1",
+      "phaseIndex": 2,
+      "phaseTitle": "Review",
+      "agentId": "a8e06dea560b983f6",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978858084,
+      "queuedAt": 1795978858081,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Final list for p11791_v1: 54 relations. 98 proposals came i…",
+      "promptPreview": "Repository: <REPO>. Page id: p11791_v1. Reference id: 11791.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978912347,
+      "tokens": 39270,
+      "toolCalls": 5,
+      "durationMs": 54262,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"page\"],\"rationale\":\"Reference: white header bar (logo + nav, bottom rule at ~108px) sits on top of the two-column content area.\"},{\"type\":\"in_viewport\",\"elements\":[\"header\"],\"rationale\":\"Reference: header is a full-width bar with a full-width bottom border.\"},{\"type\":\"in_viewport\",\"elements\":[\"page\"],\"rationale\":\"Reference: outermost centered con…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 23,
+      "label": "review:p14268_v1",
+      "phaseIndex": 2,
+      "phaseTitle": "Review",
+      "agentId": "a4d2a600ee0bc636b",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978860623,
+      "queuedAt": 1795978860594,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Final gold list for p14268_v1: 60 relations, 58 kept from t…",
+      "promptPreview": "Repository: <REPO>. Page id: p14268_v1. Reference id: 14268.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference s…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978923103,
+      "tokens": 41815,
+      "toolCalls": 6,
+      "durationMs": 62480,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"topbar\",\"header\"],\"rationale\":\"Reference: dark nav bar strip (y 0-48) sits above the dark header band with the logo and social icons.\"},{\"type\":\"above\",\"elements\":[\"header\",\"cta\"],\"rationale\":\"Reference: header band ends at ~389 and the light-grey 'COME WORSHIP CHRIST WITH US' band follows.\"},{\"type\":\"above\",\"elements\":[\"cta\",\"feature\"],\"rationale\":\"Refer…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 24,
+      "label": "review:p7_v1",
+      "phaseIndex": 2,
+      "phaseTitle": "Review",
+      "agentId": "a39bd1ea1e71ffa31",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795978868268,
+      "queuedAt": 1795978868264,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I reviewed 86 proposals: 44 from drafter 1 and 42 from draf…",
+      "promptPreview": "Repository: <REPO>. Page id: p7_v1. Reference id: 7.\nRead these files (use the Read tool; it displays PNG images):\n- <REPO>/configs/gold_guidelines.md  (THE RULES — follow them exactly)\n- <REPO>/configs/interfaces.md  (section 3: the 7 relation kinds, their exact semantics, element order and width ranges)\n- Reference screensho…",
+      "promptFramed": true,
+      "lastProgressAt": 1795978941317,
+      "tokens": 40001,
+      "toolCalls": 6,
+      "durationMs": 73049,
+      "resultPreview": "{\"relations\":[{\"type\":\"above\",\"elements\":[\"header\",\"title\"],\"rationale\":\"Reference: header band (nav columns, buttons, blurb, logo; y<=110) sits above the large 'Bisagra' title (y~170).\"},{\"type\":\"above\",\"elements\":[\"title\",\"main\"],\"rationale\":\"Reference: 'Bisagra' title is above the left body-text column starting at 'Based in Peru' (y~325).\"},{\"type\":\"above\",\"elements\":[\"title\",\"related\"],\"ration…"
+    }
+  ],
+  "totalTokens": 862431,
+  "totalToolCalls": 142
+}

@@ -1,0 +1,14 @@
+[
+ {
+  "page": "p9951_v2",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 2060,
+   "output_tokens": 1765,
+   "seconds": 16.04
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 10.3
+ }
+]

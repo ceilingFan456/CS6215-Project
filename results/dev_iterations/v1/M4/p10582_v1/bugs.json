@@ -1,0 +1,30 @@
+[
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   1066.0,
+   1066.0
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1066.0px; The page box keeps a fixed 1080 px width at a 1066 px window, so it sticks out by 14 px and the search button is clipped at the right edge. The reference's centered page box should shrink to fit the window, for example with max-width, rather than overflow it.",
+  "assertion_id": "p10582_v1:M4:003"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   1077.9242,
+   1077.9242
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1077.9px; In the reference, the nav is a full-width bar inside a centered page container, which implies a max-width layout that shrinks with the window. In the re-implementation at 1078 px, the nav keeps a fixed 1080 px width and pokes 2 px past the window edge, causing horizontal overflow and a scrollbar; it should shrink to the viewport instead.",
+  "assertion_id": "p10582_v1:M4:004"
+ }
+]

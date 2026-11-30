@@ -1,0 +1,44 @@
+[
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   320.0,
+   1205.0
+  ],
+  "method": "M3c",
+  "evidence": "Page wrapper has a fixed ~1108px width starting at x=86, so it sticks out of the window whenever the window is narrower than about 1194px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header-inner"
+  ],
+  "widths": [
+   320.0,
+   1205.0
+  ],
+  "method": "M3c",
+  "evidence": "Header inner container keeps a fixed width (86\u20131194px) and overflows narrow windows, causing horizontal scrolling.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320.0,
+   830.0
+  ],
+  "method": "M3c",
+  "evidence": "Main content column keeps a fixed 728px width at x=86, so its title, image and text are cut off at 320 and 768px.",
+  "assertion_id": null
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   320.0,
+   1279.0
+  ],
+  "method": "M3c",
+  "evidence": "Page wrapper is a fixed 1280px wide and overflows narrower windows horizontally.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   320.0,
+   1279.0
+  ],
+  "method": "M3c",
+  "evidence": "Header keeps its fixed 1280px width; the about text and logo stick out of the window below 1280px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   320.0,
+   1249.0
+  ],
+  "method": "M3c",
+  "evidence": "Logo is positioned at x\u22481158\u20131250 and lies outside narrower windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320.0,
+   609.0
+  ],
+  "method": "M3c",
+  "evidence": "Main text column is fixed at x 100\u2013610 and is cut off at 320px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "related"
+  ],
+  "widths": [
+   320.0,
+   1179.0
+  ],
+  "method": "M3c",
+  "evidence": "Related section is fixed at x 666\u20131180 and overflows the window at 768px and below.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cards"
+  ],
+  "widths": [
+   320.0,
+   1179.0
+  ],
+  "method": "M3c",
+  "evidence": "Cards row is fixed at 1080px wide (x 100\u20131180); cards overflow horizontally on narrower windows.",
+  "assertion_id": null
+ }
+]

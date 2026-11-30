@@ -1,0 +1,4 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+I compared three ways to test LLM-generated web pages across window widths. A symbolic checker with generic rules finds most bugs but buries them in false alarms. An LLM looking at screenshots knows the design but reports vague bugs that cannot be checked. \textbf{Letting the LLM write page-specific rules and the solver check them gives the best precision and recall of the three}, and every report comes with a counterexample width confirmed in Firefox. Checking each counterexample in Firefox removed false alarms, while the LLM judge did not change any result on the test pages. \textbf{On these pages the gain comes from the explicit rules rather than from checking every width.} For testing the output of coding agents, this suggests a simple split: \textbf{the LLM writes precise, checkable rules, and a tool checks them.}

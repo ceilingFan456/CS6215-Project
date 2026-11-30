@@ -1,0 +1,32 @@
+[
+ {
+  "page_id": "p2_v1",
+  "type": "equal_width",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "widths": [
+   1100,
+   1100
+  ],
+  "method": "M4",
+  "evidence": "fake cex at 1100px",
+  "assertion_id": "p2_v1:M4:001"
+ },
+ {
+  "page_id": "p2_v1",
+  "type": "left_of",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "widths": [
+   1500,
+   1500
+  ],
+  "method": "M4",
+  "evidence": "fake cex at 1500px",
+  "assertion_id": "p2_v1:M4:002"
+ }
+]

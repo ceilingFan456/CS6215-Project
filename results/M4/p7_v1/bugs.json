@@ -1,0 +1,86 @@
+[
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   403.12218,
+   403.12218
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 403.1px; The page wrapper should stay within the window at every width, but at 403 px it keeps its fixed 1280 px width and sticks out horizontally, so content is clipped and needs horizontal scrolling. Under policy (1) this is a genuine overflow defect of the re-implementation.",
+  "assertion_id": "p7_v1:M4:000"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   712.6971733333334,
+   712.6971733333334
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 712.7px; The reference header is a full-width bar that should fit within the window. At 712 px the re-implementation keeps a fixed 1280 px header that sticks out of the window and forces horizontal scrolling, with the about text and logo pushed off-screen; under the policy this overflow is a genuine defect.",
+  "assertion_id": "p7_v1:M4:001"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   700.4091733333333,
+   700.4091733333333
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 700.4px; The logo is a top-right header element in the reference and is meant to stay visible. At 700 px it sits at x=1158\u20131250, entirely outside the window. This forces horizontal scrolling, which the policy counts as a defect at any width from 320 px up, so the in_viewport assertion is correct and the re-implementation's fixed-width layout is at fault.",
+  "assertion_id": "p7_v1:M4:002"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   538.80212,
+   538.80212
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 538.8px; The main text column has a fixed position of 100\u2013610 px, so at a 538 px window it extends past the right edge and its text is clipped, forcing horizontal scrolling. Under the defect policy this overflow counts as a genuine defect even though the reference design used a fixed width, and the relation correctly expresses the intent that the text column stays inside the viewport.",
+  "assertion_id": "p7_v1:M4:003"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "related-card"
+  ],
+  "widths": [
+   970.74812,
+   970.74812
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 970.7px; The related card keeps its fixed desktop geometry (right edge at 1180 px), so at a 970 px window it extends past the viewport. Its image is cut off and the page needs horizontal scrolling. Under the policy, horizontal overflow at any width from 320 px up is a genuine defect.",
+  "assertion_id": "p7_v1:M4:004"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cards"
+  ],
+  "widths": [
+   671.7371733333333,
+   671.7371733333333
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 671.7px; The Explore card row keeps its fixed 1080 px width (right edge at 1180 px) in a 671 px window, so it sticks out and forces horizontal scrolling; the third card is cut off. Under the defect policy, horizontal overflow at any width from 320 px up is a genuine defect, and the in_viewport relation correctly states the intent.",
+  "assertion_id": "p7_v1:M4:005"
+ }
+]

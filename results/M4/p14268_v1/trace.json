@@ -1,0 +1,315 @@
+{
+ "page_id": "p14268_v1",
+ "method": "M4",
+ "synthesis": [
+  {
+   "attempt": 0,
+   "cache_key": "f6a7996540c67090094aab5531134fba55d45ae07f0ddc29ba123ff41c944a45",
+   "n_valid": 40,
+   "problems": []
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "verified": 40,
+   "cex": 6,
+   "judgments": [
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "logo"
+      ],
+      "rationale": "Fixed-size logo block must fit within the window",
+      "id": "p14268_v1:M4:007",
+      "page_id": "p14268_v1",
+      "source": "M4"
+     },
+     "cex_width": 342.76821333333334,
+     "cex_boxes": {
+      "b1": [
+       88.0,
+       96.0,
+       508.0,
+       331.0
+      ]
+     },
+     "browser_vw": 342,
+     "browser_boxes": {
+      "logo": [
+       88,
+       96,
+       508,
+       331
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 342,
+     "verdict": "real_bug",
+     "explanation": "The relation correctly states that the logo should stay within the window. At 342 px the logo spans 88 to 508 px, so it extends past the right edge and forces horizontal scrolling, which policy (1) defines as a defect even though the design uses a fixed width.",
+     "revised": null,
+     "cache_key": "c92e767398dd9e0ace9e61a46385239e8b1f9668fdf88194d12d17c8b251df50"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "gatherings-row"
+      ],
+      "rationale": "Row of three gathering columns must fit the window",
+      "id": "p14268_v1:M4:011",
+      "page_id": "p14268_v1",
+      "source": "M4"
+     },
+     "cex_width": 814.45996,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       1220.0,
+       994.0,
+       1330.0
+      ]
+     },
+     "browser_vw": 814,
+     "browser_boxes": {
+      "gatherings-row": [
+       0,
+       1220,
+       994,
+       1330
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 814,
+     "verdict": "real_bug",
+     "explanation": "The reference shows the three-gathering row fitting comfortably inside the window. At 814 px the re-implementation keeps a fixed 994 px row that runs past the right edge (the third column 'Evening Gathering' is cut off), which forces horizontal scrolling and is a defect under the policy.",
+     "revised": null,
+     "cache_key": "312ed6da3c708e0a8cf607d54bac0fcce73f74af2c101fad838ecefb5cbce467"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "nav-item-1",
+       "topbar"
+      ],
+      "rationale": "Nav item drawn inside the top bar",
+      "id": "p14268_v1:M4:019",
+      "page_id": "p14268_v1",
+      "source": "M4"
+     },
+     "cex_width": 1016.99105,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       0.0,
+       1017.0,
+       48.0
+      ],
+      "b1": [
+       288.6,
+       31.6,
+       343.4,
+       49.6
+      ]
+     },
+     "browser_vw": 1016,
+     "browser_boxes": {
+      "nav-item-1": [
+       288.1,
+       16,
+       342.87,
+       34
+      ],
+      "topbar": [
+       0,
+       0,
+       1016,
+       48
+      ]
+     },
+     "holds_in_browser": true,
+     "verdict": "spurious",
+     "explanation": "relation holds in the real browser at the counterexample width"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "nav-item-4",
+       "topbar"
+      ],
+      "rationale": "Nav item drawn inside the top bar",
+      "id": "p14268_v1:M4:020",
+      "page_id": "p14268_v1",
+      "source": "M4"
+     },
+     "cex_width": 849.843925,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       0.0,
+       849.8,
+       48.0
+      ],
+      "b1": [
+       523.5,
+       31.1,
+       644.8,
+       49.0
+      ]
+     },
+     "browser_vw": 849,
+     "browser_boxes": {
+      "nav-item-4": [
+       523.05,
+       16,
+       644.38,
+       34
+      ],
+      "topbar": [
+       0,
+       0,
+       849,
+       48
+      ]
+     },
+     "holds_in_browser": true,
+     "verdict": "spurious",
+     "explanation": "relation holds in the real browser at the counterexample width"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "visit-btn",
+       "cta"
+      ],
+      "rationale": "VISIT button drawn inside the light CTA strip",
+      "id": "p14268_v1:M4:027",
+      "page_id": "p14268_v1",
+      "source": "M4"
+     },
+     "cex_width": 731.966705,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       389.0,
+       732.0,
+       582.0
+      ],
+      "b1": [
+       688.0,
+       451.0,
+       830.0,
+       516.0
+      ]
+     },
+     "browser_vw": 731,
+     "browser_boxes": {
+      "visit-btn": [
+       688,
+       451,
+       830,
+       516
+      ],
+      "cta": [
+       0,
+       389,
+       731,
+       582
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 731,
+     "verdict": "real_bug",
+     "explanation": "In the reference, the VISIT button sits fully inside the light CTA strip. At 731 px the button spans x 688\u2013830 while the strip ends at 731, so the button escapes its container and is cut off at the window edge, which is a genuine containment/overflow defect.",
+     "revised": null,
+     "cache_key": "46e12cadd6547f6c37729bf1c1f04347fed5fc16c1bfee4dcf0a8473e835dfa2"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "links-grid",
+       "links-panel"
+      ],
+      "rationale": "Link icons grid drawn inside the green panel",
+      "id": "p14268_v1:M4:030",
+      "page_id": "p14268_v1",
+      "source": "M4"
+     },
+     "cex_width": 995.3943875,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       582.0,
+       398.2,
+       1014.0
+      ],
+      "b1": [
+       64.0,
+       582.0,
+       448.0,
+       936.0
+      ]
+     },
+     "browser_vw": 995,
+     "browser_boxes": {
+      "links-grid": [
+       64,
+       582,
+       448,
+       936
+      ],
+      "links-panel": [
+       0,
+       582,
+       398,
+       1014
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 995,
+     "verdict": "real_bug",
+     "explanation": "The reference clearly draws the four link icons inside the green panel. At 995 px the panel shrinks to 398 px wide, but the fixed 384 px grid still extends to x=448, so the LIVESTREAM/SERMONS column spills past the panel edge into the blue image. Under the defect policy, items escaping their visible container are a defect at any width.",
+     "revised": null,
+     "cache_key": "be1123ecc77da6fe58f36ff2ed1253fc7a8e0852afbc1d8c075b88d8696868cf"
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "type": "contained",
+   "elements": [
+    "nav-item-1",
+    "topbar"
+   ],
+   "rationale": "Nav item drawn inside the top bar",
+   "id": "p14268_v1:M4:019",
+   "page_id": "p14268_v1",
+   "source": "M4",
+   "verdict": "spurious",
+   "cex_width": 1016.99105,
+   "round": 1,
+   "revised_to": null
+  },
+  {
+   "type": "contained",
+   "elements": [
+    "nav-item-4",
+    "topbar"
+   ],
+   "rationale": "Nav item drawn inside the top bar",
+   "id": "p14268_v1:M4:020",
+   "page_id": "p14268_v1",
+   "source": "M4",
+   "verdict": "spurious",
+   "cex_width": 849.843925,
+   "round": 1,
+   "revised_to": null
+  }
+ ]
+}

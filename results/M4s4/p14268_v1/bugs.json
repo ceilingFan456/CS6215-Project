@@ -1,0 +1,75 @@
+[
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   320,
+   320
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320]",
+  "assertion_id": "p14268_v1:M4:007"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gatherings-row"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p14268_v1:M4:011"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "topbar"
+  ],
+  "widths": [
+   320,
+   320
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320]",
+  "assertion_id": "p14268_v1:M4:020"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "visit-btn",
+   "cta"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p14268_v1:M4:027"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "links-grid",
+   "links-panel"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p14268_v1:M4:030"
+ }
+]

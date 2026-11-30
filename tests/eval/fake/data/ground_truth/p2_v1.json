@@ -1,0 +1,36 @@
+[
+ {
+  "id": "p2_v1:gold:001",
+  "page_id": "p2_v1",
+  "type": "equal_width",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "source": "gold",
+  "drafted_by": "agent",
+  "widths": [
+   [
+    1024,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": "p2_v1:gold:002",
+  "page_id": "p2_v1",
+  "type": "same_row",
+  "elements": [
+   "card-3",
+   "card-2"
+  ],
+  "source": "gold",
+  "drafted_by": "agent",
+  "widths": [
+   [
+    1024,
+    1096
+   ]
+  ]
+ }
+]

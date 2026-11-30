@@ -1,0 +1,93 @@
+[
+ {
+  "id": "p7_v1:gold:038",
+  "page_id": "p7_v1",
+  "type": "equal_width",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Reference: same equal three-column explore grid.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    1024,
+    1920
+   ]
+  ]
+ },
+ {
+  "id": "p7_v1:gold:045",
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Reference: outermost page container spans the 1280 px width with no horizontal overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1272
+   ]
+  ]
+ },
+ {
+  "id": "p7_v1:gold:046",
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Reference: full-width header band from nav columns to the logo at the right edge.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1272
+   ]
+  ]
+ },
+ {
+  "id": "p7_v1:gold:047",
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "rationale": "Reference: fixed-width logo block pinned near the right edge (x 1158-1250) must stay on screen.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1248
+   ]
+  ]
+ },
+ {
+  "id": "p7_v1:gold:048",
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cards"
+  ],
+  "rationale": "Reference: wide three-card row spans x 100-1180 and must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1176
+   ]
+  ]
+ }
+]

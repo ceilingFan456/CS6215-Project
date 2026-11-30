@@ -1,0 +1,179 @@
+{
+ "page_id": "p12024_v1",
+ "method": "M4",
+ "synthesis": [
+  {
+   "attempt": 0,
+   "cache_key": "f81d641f24722f282abb4bdf278f72e00f6669d1b3d1f0122353973a88ef50d1",
+   "n_valid": 40,
+   "problems": []
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "verified": 40,
+   "cex": 4,
+   "judgments": [
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "wrapper"
+      ],
+      "rationale": "Page wrapper holding the sidebar and main must fit in the window",
+      "id": "p12024_v1:M4:002",
+      "page_id": "p12024_v1",
+      "source": "M4"
+     },
+     "cex_width": 862.9428575,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       354.0,
+       1200.0,
+       1614.0
+      ]
+     },
+     "browser_vw": 862,
+     "browser_boxes": {
+      "wrapper": [
+       0,
+       354,
+       1200,
+       1614
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 862,
+     "verdict": "real_bug",
+     "explanation": "The wrapper keeps a fixed 1200 px width at an 862 px window and extends to x=1200, so the slider and product cards are cut off and the page scrolls horizontally. Under the defect policy this overflow is a defect even though the original design used a fixed width.",
+     "revised": null,
+     "cache_key": "be691676a0955c71ba6ab86ca9b7d258b3fafaf9a4962d0f97cc9b4a4d400590"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "main"
+      ],
+      "rationale": "Main content column must fit in the window",
+      "id": "p12024_v1:M4:003",
+      "page_id": "p12024_v1",
+      "source": "M4"
+     },
+     "cex_width": 883.9923175,
+     "cex_boxes": {
+      "b1": [
+       300.0,
+       394.0,
+       1200.0,
+       1584.0
+      ]
+     },
+     "browser_vw": 883,
+     "browser_boxes": {
+      "main": [
+       300,
+       394,
+       1200,
+       1584
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 883,
+     "verdict": "real_bug",
+     "explanation": "At 883 px the main column keeps its fixed 900 px width and extends to x=1200, well past the window edge, which forces horizontal scrolling and clips the slider and product cards. The policy counts this overflow as a defect even though the original design used a fixed width, and the reference clearly intends main to fit inside the window.",
+     "revised": null,
+     "cache_key": "a2f3c382439cf827455979273ff0b68d6d98cb7bf38876e7a89ce022fdbf00fa"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "logo"
+      ],
+      "rationale": "Large fixed-size logo block must not force horizontal scrolling",
+      "id": "p12024_v1:M4:005",
+      "page_id": "p12024_v1",
+      "source": "M4"
+     },
+     "cex_width": 848.975,
+     "cex_boxes": {
+      "b1": [
+       418.0,
+       50.0,
+       862.0,
+       300.0
+      ]
+     },
+     "browser_vw": 848,
+     "browser_boxes": {
+      "logo": [
+       418,
+       50,
+       862,
+       300
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 848,
+     "verdict": "real_bug",
+     "explanation": "At 848 px the logo spans x=418\u2013862, so its right edge sticks 14 px past the window and forces horizontal scrolling. It stays at the same fixed position it had at 1280 px instead of re-centering or shrinking, and the policy treats horizontal overflow from 320 px up as a defect even with fixed-width designs.",
+     "revised": null,
+     "cache_key": "f43b6e94100a8d59d3a68e1d9cafa0845408471bd81de262cbb011181be90abe"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "logo",
+       "header"
+      ],
+      "rationale": "Logo is drawn inside the header band",
+      "id": "p12024_v1:M4:006",
+      "page_id": "p12024_v1",
+      "source": "M4"
+     },
+     "cex_width": 860.975,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       0.0,
+       861.0,
+       354.0
+      ],
+      "b1": [
+       418.0,
+       50.0,
+       862.0,
+       300.0
+      ]
+     },
+     "browser_vw": 860,
+     "browser_boxes": {
+      "logo": [
+       418,
+       50,
+       862,
+       300
+      ],
+      "header": [
+       0,
+       0,
+       860,
+       354
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 860,
+     "verdict": "real_bug",
+     "explanation": "The reference shows the logo centered inside the header band. At 860 px the re-implementation keeps the logo at a fixed left offset of 418 px, so it ends at 862 px. That pushes it past the header's 860 px right edge and out of the window, which is a container escape and horizontal overflow under the defect policy.",
+     "revised": null,
+     "cache_key": "4d0c19283951614c260158874fae1ae11f383f9ba27d31c89f4cf538ae585006"
+    }
+   ]
+  }
+ ],
+ "dropped": []
+}

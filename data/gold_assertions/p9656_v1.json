@@ -1,0 +1,594 @@
+[
+ {
+  "id": "p9656_v1:gold:000",
+  "page_id": "p9656_v1",
+  "type": "above",
+  "elements": [
+   "header-wrap",
+   "nav-wrap"
+  ],
+  "rationale": "Reference: dark header band (title, tagline, Download/Order now) sits directly above the grey nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:001",
+  "page_id": "p9656_v1",
+  "type": "above",
+  "elements": [
+   "nav-wrap",
+   "hero"
+  ],
+  "rationale": "Reference: grey nav bar is followed by the hero area ('Recover Passwords' + blue images).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:002",
+  "page_id": "p9656_v1",
+  "type": "above",
+  "elements": [
+   "hero",
+   "content"
+  ],
+  "rationale": "Reference: hero block ends at the thin horizontal rule (~y 645) that starts the Features / Supported programs section.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:003",
+  "page_id": "p9656_v1",
+  "type": "above",
+  "elements": [
+   "content",
+   "footer-wrap"
+  ],
+  "rationale": "Reference: Features/Supported programs section ends above the grey footer bar (~y 1008).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:004",
+  "page_id": "p9656_v1",
+  "type": "above",
+  "elements": [
+   "footer-bar",
+   "footer-bottom"
+  ],
+  "rationale": "Reference: grey footer link bar (Refund policy ... Top) is above the copyright/credit line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:005",
+  "page_id": "p9656_v1",
+  "type": "above",
+  "elements": [
+   "hero-image",
+   "hero-links"
+  ],
+  "rationale": "Reference: 'Try it out | Buy now | Information' links sit below the left blue image.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:006",
+  "page_id": "p9656_v1",
+  "type": "above",
+  "elements": [
+   "features-head",
+   "features-list"
+  ],
+  "rationale": "Reference: 'Features' heading row with underline is above the bulleted feature list.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:007",
+  "page_id": "p9656_v1",
+  "type": "above",
+  "elements": [
+   "programs-head",
+   "programs-list"
+  ],
+  "rationale": "Reference: 'Supported programs' heading row with underline is above the program bullet list.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:008",
+  "page_id": "p9656_v1",
+  "type": "non_overlap",
+  "elements": [
+   "header-links",
+   "logo"
+  ],
+  "rationale": "Reference: title/tagline block (upper left) and Download/Order now links (lower right) of the header are distinct, separated regions.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:009",
+  "page_id": "p9656_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: 'Home' and 'Features' nav items are separate, side by side.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:010",
+  "page_id": "p9656_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: 'Features' and 'Supported software' nav items are separate.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:011",
+  "page_id": "p9656_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: 'Supported software' and 'Screenshots' nav items are separate.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:012",
+  "page_id": "p9656_v1",
+  "type": "non_overlap",
+  "elements": [
+   "hero-left",
+   "hero-right"
+  ],
+  "rationale": "Reference: hero text/image column and the tall blue screenshot on the right are distinct columns separated by whitespace.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:013",
+  "page_id": "p9656_v1",
+  "type": "non_overlap",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Reference: Features column and Supported programs column are distinct columns separated by a gutter.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:014",
+  "page_id": "p9656_v1",
+  "type": "non_overlap",
+  "elements": [
+   "features-link",
+   "features-title"
+  ],
+  "rationale": "Reference: 'Features' heading and 'All features \u00bb' link sit apart on one line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:015",
+  "page_id": "p9656_v1",
+  "type": "non_overlap",
+  "elements": [
+   "programs-link",
+   "programs-title"
+  ],
+  "rationale": "Reference: 'Supported programs' heading and 'View all \u00bb' link sit apart on one line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:016",
+  "page_id": "p9656_v1",
+  "type": "non_overlap",
+  "elements": [
+   "footer-links",
+   "footer-top"
+  ],
+  "rationale": "Reference: footer links at left and 'Top ^' at right of the footer bar are distinct.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:017",
+  "page_id": "p9656_v1",
+  "type": "non_overlap",
+  "elements": [
+   "copyright",
+   "credit"
+  ],
+  "rationale": "Reference: copyright line at left and 'Website template by Arcsin' at right are distinct.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:018",
+  "page_id": "p9656_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: 'Home' is left of 'Features' in the horizontal nav.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:019",
+  "page_id": "p9656_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: 'Features' is left of 'Supported software'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:020",
+  "page_id": "p9656_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: 'Supported software' is left of 'Screenshots'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:021",
+  "page_id": "p9656_v1",
+  "type": "left_of",
+  "elements": [
+   "hero-left",
+   "hero-right"
+  ],
+  "rationale": "Reference: hero text column on the left, tall blue screenshot on the right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:022",
+  "page_id": "p9656_v1",
+  "type": "left_of",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Reference: Features column is left of Supported programs column.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:023",
+  "page_id": "p9656_v1",
+  "type": "left_of",
+  "elements": [
+   "features-title",
+   "features-link"
+  ],
+  "rationale": "Reference: 'Features' heading at left, 'All features \u00bb' right-aligned on the same line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:024",
+  "page_id": "p9656_v1",
+  "type": "left_of",
+  "elements": [
+   "programs-title",
+   "programs-link"
+  ],
+  "rationale": "Reference: 'Supported programs' heading at left, 'View all \u00bb' at right on the same line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:025",
+  "page_id": "p9656_v1",
+  "type": "left_of",
+  "elements": [
+   "footer-links",
+   "footer-top"
+  ],
+  "rationale": "Reference: footer links at left, 'Top ^' at right of the grey bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:026",
+  "page_id": "p9656_v1",
+  "type": "left_of",
+  "elements": [
+   "copyright",
+   "credit"
+  ],
+  "rationale": "Reference: copyright at left, template credit right-aligned on the bottom line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:027",
+  "page_id": "p9656_v1",
+  "type": "same_row",
+  "elements": [
+   "hero-left",
+   "hero-right"
+  ],
+  "rationale": "Reference: both hero columns start at the same top (~y 212) and sit side by side.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:028",
+  "page_id": "p9656_v1",
+  "type": "same_row",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Reference: Features and Supported programs columns share the same row under the divider.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:029",
+  "page_id": "p9656_v1",
+  "type": "same_row",
+  "elements": [
+   "features-title",
+   "features-link"
+  ],
+  "rationale": "Reference: 'Features' heading and 'All features \u00bb' share one row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:030",
+  "page_id": "p9656_v1",
+  "type": "same_row",
+  "elements": [
+   "programs-title",
+   "programs-link"
+  ],
+  "rationale": "Reference: 'Supported programs' heading and 'View all \u00bb' share one row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:031",
+  "page_id": "p9656_v1",
+  "type": "same_row",
+  "elements": [
+   "footer-links",
+   "footer-top"
+  ],
+  "rationale": "Reference: footer links and 'Top ^' are on the same line within the grey bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:032",
+  "page_id": "p9656_v1",
+  "type": "same_row",
+  "elements": [
+   "copyright",
+   "credit"
+  ],
+  "rationale": "Reference: copyright and template credit share the bottom line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:033",
+  "page_id": "p9656_v1",
+  "type": "equal_width",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Reference: the two content columns are equally wide (~428 px, underlines x 184-612 and 668-1096).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:034",
+  "page_id": "p9656_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Reference: site title and tagline are drawn inside the dark 960-px header box.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:035",
+  "page_id": "p9656_v1",
+  "type": "contained",
+  "elements": [
+   "header-links",
+   "header"
+  ],
+  "rationale": "Reference: 'Download | Order now' links sit inside the dark header box at its lower right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:036",
+  "page_id": "p9656_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-1",
+   "nav"
+  ],
+  "rationale": "Reference: 'Home' (first item) is drawn inside the grey nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:037",
+  "page_id": "p9656_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "nav"
+  ],
+  "rationale": "Reference: 'Screenshots' (last item) is drawn inside the grey nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:038",
+  "page_id": "p9656_v1",
+  "type": "contained",
+  "elements": [
+   "footer-links",
+   "footer-bar"
+  ],
+  "rationale": "Reference: Refund policy / Technical support / Contact us are inside the grey footer box.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:039",
+  "page_id": "p9656_v1",
+  "type": "contained",
+  "elements": [
+   "footer-top",
+   "footer-bar"
+  ],
+  "rationale": "Reference: 'Top ^' is inside the grey footer box.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:040",
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header-wrap"
+  ],
+  "rationale": "Reference: full-width dark header band spans the viewport without overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:041",
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Reference: fixed-width (960 px) centered header box must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:042",
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav-wrap"
+  ],
+  "rationale": "Reference: full-width grey nav band.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:043",
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero"
+  ],
+  "rationale": "Reference: hero is a top-level centered 960-px container.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:044",
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "rationale": "Reference: top-level centered 960-px two-column content container.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p9656_v1:gold:045",
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer-wrap"
+  ],
+  "rationale": "Reference: full-width footer band.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ }
+]

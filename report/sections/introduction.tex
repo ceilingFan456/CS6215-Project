@@ -1,0 +1,33 @@
+\section{Introduction}
+\label{sec:intro}
+
+Coding agents now write a large share of new code, and training or evaluating them needs benchmarks that can tell whether the generated code is correct. While building such a benchmark, I found that writing good tests is often harder than writing the tasks. Web pages are a hard case. A common task is to turn a design screenshot into a page~\cite{si2025design2code}, and the usual check compares one screenshot of the result with the design. But a page is shown in windows of many widths, and its layout changes with the width.
+
+\begin{figure*}[t]
+\centering
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{cccc}
+\fbox{\includegraphics[width=0.235\textwidth]{figs/mot_a.png}} &
+\fbox{\includegraphics[width=0.235\textwidth]{figs/mot_b.png}} &
+\fbox{\includegraphics[width=0.235\textwidth]{figs/mot_c.png}} &
+\fbox{\includegraphics[width=0.235\textwidth]{figs/mot_d.png}} \\
+\small (a) Design (1280\,px) & \small (b) Generated page, 1280\,px: OK & \small (c) Generated page, 712\,px: broken & \small (d) Expected at 712\,px \\
+\end{tabular}
+\caption{The problem. An LLM rebuilt the design (a). The result looks correct at 1280\,px (b). When the window shrinks to 712\,px (c), the button is cut off and the links are covered by the image: the red boxes leave their blue containers. A correct page adapts to the window (d): the same elements (green) stay inside their containers.}
+\Description{Four screenshots of the same width: the design, the generated page at 1280 px, the generated page at 712 px with a cut-off button and covered links, and an expected responsive version at 712 px.}
+\label{fig:motivation}
+\end{figure*}
+
+Figure~\ref{fig:motivation} shows a real example from this project. An LLM rebuilt the design in Figure~\ref{fig:motivation}(a). At 1280\,px, the result in Figure~\ref{fig:motivation}(b) matches the design, so a one-screenshot check would pass it. When the window shrinks to 712\,px, as in Figure~\ref{fig:motivation}(c), the \emph{Visit} button is cut off and the link grid is covered by the image, because the generated CSS uses fixed pixel widths. A correct page would adapt to the window, as in Figure~\ref{fig:motivation}(d). To catch such bugs, a test must look at many widths.
+
+There are two natural ways to write such tests. A \emph{symbolic} checker such as VizAssert~\cite{panchekha2018vizassert} turns the page layout into logic and can prove a rule for every width in a range. But someone has to write the rules, and generic rules (``nothing leaves the window'') do not know what the design wants. An \emph{LLM judge} can look at the design and at screenshots of the page and point out problems. But it only sees the widths it is shown, its answers cannot be checked, and they may change from run to run.
+
+This project compares the two approaches on the same pages, together with a simple combination of them. The symbolic baseline runs VizAssert with generic rules on every element. The LLM baseline gives a vision LLM the design and screenshots of the page at four widths. The hybrid lets the LLM write page-specific rules from the design screenshot, lets VizAssert check them for all widths, and checks every counterexample in a browser and with the LLM before reporting it. I generated pages from real designs of the Design2Code benchmark, built a ground truth of layout bugs by rendering every page at 201 widths and reviewing the bugs by hand, and compared the reports of the three methods with it. I also ran three smaller experiments to explain the differences.
+
+\para{Our key findings.}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{The hybrid works best.} It reaches F1 \numTestMfourF{}, against \numTestMoneF{} for the symbolic baseline and \numTestMthreeF{} for the LLM judge, and every bug it reports comes with a counterexample width that is confirmed in a real browser.
+  \item \textbf{Page-specific rules mainly remove false alarms.} Rules written by the LLM find about as many bugs as generic rules, but generic rules also flag every element inside an overflowing container, which gives \numTestMoneFP{} false alarms against \numTestMfourFP{}.
+  \item \textbf{The LLM is most useful for writing rules, not for filtering them.} Checking counterexamples in the browser removes the solver's false alarms. The LLM judge did not change any result on the test pages.
+  \item \textbf{On these pages, the all-width proof did not add recall.} Every bug is also visible at one of four sampled widths, because fixed-width pages break and stay broken as the window gets narrower. The proof still shows that the other rules hold everywhere.
+\end{itemize}

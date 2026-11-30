@@ -1,0 +1,17 @@
+[
+ {
+  "page_id": "p1_v1",
+  "type": "contained",
+  "elements": [
+   "badge",
+   "header"
+  ],
+  "widths": [
+   950,
+   950
+  ],
+  "method": "M2",
+  "evidence": "fake cex at 950px",
+  "assertion_id": "p1_v1:M2:001"
+ }
+]

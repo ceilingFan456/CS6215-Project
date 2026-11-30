@@ -1,0 +1,128 @@
+[
+ {
+  "id": "p8699_v1:gold:024",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Outermost page container; the reference has no horizontal overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1272
+   ]
+  ]
+ },
+ {
+  "id": "p8699_v1:gold:025",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Full-width header band should not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1272
+   ]
+  ]
+ },
+ {
+  "id": "p8699_v1:gold:026",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-large"
+  ],
+  "rationale": "Very wide (~1040 px) large title spans most of the reference width; must stay within the viewport.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1064
+   ]
+  ]
+ },
+ {
+  "id": "p8699_v1:gold:027",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-small"
+  ],
+  "rationale": "[added by reviewer] Reference: the small serif title is a wide (~810 px, x 266-1078) single-line element; it must not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1032
+   ]
+  ]
+ },
+ {
+  "id": "p8699_v1:gold:028",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "rationale": "Fixed-width (580 px) black nav bar is a wide element that should not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    616
+   ]
+  ]
+ },
+ {
+  "id": "p8699_v1:gold:029",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "rationale": "Fixed-size (450x300 px) blue image block is wide and should stay within the viewport.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1168
+   ]
+  ]
+ },
+ {
+  "id": "p8699_v1:gold:030",
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "rationale": "Wide (~510 px) text column should not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    600
+   ]
+  ]
+ }
+]

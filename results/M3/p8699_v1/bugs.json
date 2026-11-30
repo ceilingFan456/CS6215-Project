@@ -1,0 +1,100 @@
+[
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "widths": [
+   320.0,
+   1169.0
+  ],
+  "method": "M3",
+  "evidence": "Hero image is fixed at x=720\u20131170 and sticks out of narrower windows, forcing horizontal scroll.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-large"
+  ],
+  "widths": [
+   320.0,
+   1068.0
+  ],
+  "method": "M3",
+  "evidence": "Large title text has a fixed extent up to x\u22481069 and overflows narrower windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-small"
+  ],
+  "widths": [
+   320.0,
+   1035.0
+  ],
+  "method": "M3",
+  "evidence": "Small title text extends to x\u22481036 and overflows narrower windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   320.0,
+   620.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed 580px-wide nav bar starting at x=41 overflows narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav-item-4"
+  ],
+  "widths": [
+   320.0,
+   596.0
+  ],
+  "method": "M3",
+  "evidence": "RESOURCES item is cut off past the right window edge on narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav-item-3"
+  ],
+  "widths": [
+   320.0,
+   423.0
+  ],
+  "method": "M3",
+  "evidence": "SERVICES item is cut off past the right window edge on narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320.0,
+   601.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed 512px-wide main text column starting at x=90 overflows narrow windows.",
+  "assertion_id": null
+ }
+]

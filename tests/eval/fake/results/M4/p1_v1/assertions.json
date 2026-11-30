@@ -1,0 +1,51 @@
+[
+ {
+  "id": "p1_v1:M4:001",
+  "page_id": "p1_v1",
+  "type": "non_overlap",
+  "elements": [
+   "sidebar",
+   "main"
+  ],
+  "source": "M4"
+ },
+ {
+  "id": "p1_v1:M4:002",
+  "page_id": "p1_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "source": "M4"
+ },
+ {
+  "id": "p1_v1:M4:003",
+  "page_id": "p1_v1",
+  "type": "contained",
+  "elements": [
+   "badge",
+   "header"
+  ],
+  "source": "M4"
+ },
+ {
+  "id": "p1_v1:M4:h0",
+  "page_id": "p1_v1",
+  "type": "above",
+  "elements": [
+   "x0",
+   "y0"
+  ],
+  "source": "M4"
+ },
+ {
+  "id": "p1_v1:M4:h1",
+  "page_id": "p1_v1",
+  "type": "above",
+  "elements": [
+   "x1",
+   "y1"
+  ],
+  "source": "M4"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   1266.0,
+   1266.0
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1266.0px; The page wrapper keeps a fixed 1280 px width, so at a 1266 px window it sticks out by 14 px and forces horizontal scrolling. The study policy counts this as a defect even when the original design used a fixed width, and the relation correctly states that the page should stay within the viewport.",
+  "assertion_id": "p8699_v1:M4:003"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   1266.0,
+   1266.0
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1266.0px; The header has a fixed 1280 px width, so at a 1266 px window it sticks out 14 px past the right edge and forces horizontal scrolling. The defect policy counts this as a defect even though the reference design also used a fixed width. The relation correctly states the intent that the header stays within the viewport.",
+  "assertion_id": "p8699_v1:M4:004"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   607.0,
+   607.0
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 607.0px; The nav keeps its fixed 580 px width starting at x=41, so at 607 px its right edge (621) sticks out past the window and forces horizontal scrolling. The defect policy counts horizontal overflow as a defect at any width from 320 px, even when the original design used a fixed width, so in_viewport(nav) is a correct assertion and its violation is genuine.",
+  "assertion_id": "p8699_v1:M4:005"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   588.0,
+   588.0
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 588.0px; The relation correctly captures the intent that the main text column must fit the window. At 588 px the main column keeps its fixed 90\u2013602 px box and sticks out 14 px past the right edge, so text is clipped and the page must scroll horizontally. The defect policy counts horizontal overflow from 320 px up as a defect, even when it comes from fixed widths.",
+  "assertion_id": "p8699_v1:M4:006"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "widths": [
+   1156.0,
+   1156.0
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1156.0px; The hero image keeps its fixed position and width (720\u20131170 px), so at a 1156 px window it extends 14 px past the right edge and forces horizontal scrolling. Under the defect policy, horizontal overflow at any width from 320 px up is a defect, and the in_viewport relation correctly captures the intent that the hero image stays inside the window.",
+  "assertion_id": "p8699_v1:M4:007"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-large"
+  ],
+  "widths": [
+   1054.75,
+   1054.75
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1054.8px; In the reference, the large title sits fully inside the window. At 1054 px the implementation keeps it at a fixed right edge of 1068.8 px, so it runs past the window edge and forces horizontal scrolling. The defect policy counts any such overflow from 320 px up as a defect, even when it comes from a fixed width.",
+  "assertion_id": "p8699_v1:M4:009"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-small"
+  ],
+  "widths": [
+   1021.7666666666667,
+   1021.7666666666667
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1021.8px; At 1021 px, title-small keeps its fixed extent [266, 1035.8] and its right edge runs past the 1021 px window, so the text is clipped and forces horizontal scrolling. Under the policy, horizontal overflow at any width from 320 px up is a genuine defect even when it comes from a fixed width.",
+  "assertion_id": "p8699_v1:M4:010"
+ }
+]

@@ -1,0 +1,332 @@
+[
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav-item-4"
+  ],
+  "widths": [
+   311.95713,
+   311.95713
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 312.0px",
+  "assertion_id": "p14268_v1:M1:005"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   342.76821333333334,
+   342.76821333333334
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 342.8px",
+  "assertion_id": "p14268_v1:M1:007"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cta-inner"
+  ],
+  "widths": [
+   728.591035,
+   728.591035
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 728.6px",
+  "assertion_id": "p14268_v1:M1:013"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cta-title"
+  ],
+  "widths": [
+   312.11938,
+   312.11938
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 312.1px",
+  "assertion_id": "p14268_v1:M1:014"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "visit-btn"
+  ],
+  "widths": [
+   742.090305,
+   742.090305
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 742.1px",
+  "assertion_id": "p14268_v1:M1:015"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "links-grid"
+  ],
+  "widths": [
+   329.15041,
+   329.15041
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 329.2px",
+  "assertion_id": "p14268_v1:M1:018"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "link-2"
+  ],
+  "widths": [
+   313.9,
+   313.9
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 313.9px",
+  "assertion_id": "p14268_v1:M1:021"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "link-icon-2"
+  ],
+  "widths": [
+   340.65371,
+   340.65371
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 340.7px",
+  "assertion_id": "p14268_v1:M1:022"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "link-4"
+  ],
+  "widths": [
+   313.9,
+   313.9
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 313.9px",
+  "assertion_id": "p14268_v1:M1:025"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "link-icon-4"
+  ],
+  "widths": [
+   334.39299,
+   334.39299
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 334.4px",
+  "assertion_id": "p14268_v1:M1:026"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gatherings-row"
+  ],
+  "widths": [
+   814.45996,
+   814.45996
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 814.5px",
+  "assertion_id": "p14268_v1:M1:031"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gathering-2"
+  ],
+  "widths": [
+   309.45258,
+   309.45258
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 309.5px",
+  "assertion_id": "p14268_v1:M1:034"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gathering-btn-2"
+  ],
+  "widths": [
+   449.55456,
+   449.55456
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 449.6px",
+  "assertion_id": "p14268_v1:M1:035"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gathering-3"
+  ],
+  "widths": [
+   354.24576,
+   354.24576
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 354.2px",
+  "assertion_id": "p14268_v1:M1:036"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gathering-btn-3"
+  ],
+  "widths": [
+   475.73333333333335,
+   475.73333333333335
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 475.7px",
+  "assertion_id": "p14268_v1:M1:037"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-1",
+   "nav"
+  ],
+  "widths": [
+   310.08683,
+   310.08683
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 310.1px",
+  "assertion_id": "p14268_v1:M1:042"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-2",
+   "nav"
+  ],
+  "widths": [
+   776.4106,
+   776.4106
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 776.4px",
+  "assertion_id": "p14268_v1:M1:043"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-3",
+   "nav"
+  ],
+  "widths": [
+   712.956015,
+   712.956015
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 713.0px",
+  "assertion_id": "p14268_v1:M1:044"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "nav"
+  ],
+  "widths": [
+   702.586005,
+   702.586005
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 702.6px",
+  "assertion_id": "p14268_v1:M1:045"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "widths": [
+   313.55131,
+   313.55131
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 313.6px",
+  "assertion_id": "p14268_v1:M1:046"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "cta-inner",
+   "cta"
+  ],
+  "widths": [
+   309.13221,
+   309.13221
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 309.1px",
+  "assertion_id": "p14268_v1:M1:051"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "links-grid",
+   "links-panel"
+  ],
+  "widths": [
+   995.3943875,
+   995.3943875
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 995.4px",
+  "assertion_id": "p14268_v1:M1:055"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "gatherings-row",
+   "gatherings"
+  ],
+  "widths": [
+   727.692345,
+   727.692345
+  ],
+  "method": "M1",
+  "evidence": "VizAssert counterexample at layout width 727.7px",
+  "assertion_id": "p14268_v1:M1:067"
+ }
+]

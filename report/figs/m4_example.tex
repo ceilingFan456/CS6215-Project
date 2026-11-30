@@ -1,0 +1,18 @@
+\begin{tabular}{@{}lll@{}}
+\toprule
+Rule written by the LLM & VizAssert & Final \\
+\midrule
+\texttt{in\_viewport(logo)} & counterexample at 343\,px & reported as bug \\
+\texttt{in\_viewport(gatherings-row)} & counterexample at 814\,px & reported as bug $\checkmark$ \\
+\texttt{contained(nav-item-1, topbar)} & counterexample at 1017\,px & dropped (not in Firefox) \\
+\texttt{contained(nav-item-4, topbar)} & counterexample at 850\,px & dropped (not in Firefox) $\checkmark$ \\
+\texttt{contained(visit-btn, cta)} & counterexample at 732\,px & reported as bug $\checkmark$ \\
+\texttt{contained(links-grid, links-panel)} & counterexample at 995\,px & reported as bug $\checkmark$ \\
+\texttt{above(topbar, header)} & proved for all widths & -- \\
+\texttt{above(header, cta)} & proved for all widths & -- \\
+\texttt{above(cta, feature)} & proved for all widths & -- \\
+\texttt{above(feature, gatherings)} & proved for all widths & -- \\
+\midrule
+\multicolumn{3}{@{}l}{\dots\ and 30 more rules proved for all widths (40 rules in total)} \\
+\bottomrule
+\end{tabular}

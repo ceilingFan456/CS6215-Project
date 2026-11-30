@@ -1,0 +1,115 @@
+[
+ {
+  "id": "p10942_v1:gold:004",
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "rationale": "Reference: wide centered 80-1200 container holding the text column and contact form is the outermost content wrapper; must fit the viewport.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1112
+   ]
+  ]
+ },
+ {
+  "id": "p10942_v1:gold:007",
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-1",
+   "header"
+  ],
+  "rationale": "Reference: the first nav link 'Home' is inside the header bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    384
+   ]
+  ]
+ },
+ {
+  "id": "p10942_v1:gold:008",
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "header"
+  ],
+  "rationale": "Reference: the last nav link 'IT Asset Disposition' is inside the header bar at its right edge (~1192).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1112
+   ]
+  ]
+ },
+ {
+  "id": "p10942_v1:gold:043",
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "footer-about",
+   "footer"
+  ],
+  "rationale": "Reference: about paragraph is drawn on the black footer background.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    408
+   ]
+  ]
+ },
+ {
+  "id": "p10942_v1:gold:044",
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "footer-links",
+   "footer"
+  ],
+  "rationale": "Reference: LINKS column is drawn on the black footer background.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    792
+   ]
+  ]
+ },
+ {
+  "id": "p10942_v1:gold:045",
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "footer-contact",
+   "footer"
+  ],
+  "rationale": "Reference: CONTACT column is drawn on the black footer background.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1112
+   ]
+  ]
+ }
+]

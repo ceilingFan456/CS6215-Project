@@ -1,0 +1,774 @@
+[
+ {
+  "id": "p14268_v1:gold:000",
+  "page_id": "p14268_v1",
+  "type": "above",
+  "elements": [
+   "topbar",
+   "header"
+  ],
+  "rationale": "Reference: dark nav bar strip (y 0-48) sits above the dark header band with the logo and social icons.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:001",
+  "page_id": "p14268_v1",
+  "type": "above",
+  "elements": [
+   "header",
+   "cta"
+  ],
+  "rationale": "Reference: header band ends at ~389 and the light-grey 'COME WORSHIP CHRIST WITH US' band follows.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:002",
+  "page_id": "p14268_v1",
+  "type": "above",
+  "elements": [
+   "cta",
+   "feature"
+  ],
+  "rationale": "Reference: CTA band (389-582) sits directly above the green links panel / blue image row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:003",
+  "page_id": "p14268_v1",
+  "type": "above",
+  "elements": [
+   "feature",
+   "gatherings"
+  ],
+  "rationale": "Reference: green/blue feature row ends at ~1014, where the navy 'Our Gatherings' section begins.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:004",
+  "page_id": "p14268_v1",
+  "type": "above",
+  "elements": [
+   "gatherings",
+   "resources"
+  ],
+  "rationale": "Reference: 'Our Gatherings' ends at ~1408, followed by the light 'Recommended Resources' section.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:005",
+  "page_id": "p14268_v1",
+  "type": "above",
+  "elements": [
+   "gatherings-title",
+   "gatherings-bar"
+  ],
+  "rationale": "Reference: 'Our Gatherings' heading is stacked above the small blue accent bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:006",
+  "page_id": "p14268_v1",
+  "type": "above",
+  "elements": [
+   "gatherings-bar",
+   "gatherings-row"
+  ],
+  "rationale": "Reference: the accent bar sits above the three-column row of gathering times and buttons.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:007",
+  "page_id": "p14268_v1",
+  "type": "above",
+  "elements": [
+   "resources-title",
+   "resources-bar"
+  ],
+  "rationale": "Reference: 'Recommended Resources' heading is stacked above its blue accent bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:008",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference nav bar: I'M NEW is left of ABOUT US on one line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:009",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference nav bar: ABOUT US is left of MEMBERS.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:010",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference nav bar: MEMBERS is left of GET CONNECTED.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:011",
+  "page_id": "p14268_v1",
+  "type": "same_row",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: all four nav items share one horizontal line in the top bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:012",
+  "page_id": "p14268_v1",
+  "type": "same_row",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: ABOUT US and MEMBERS sit on the same line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:013",
+  "page_id": "p14268_v1",
+  "type": "same_row",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: MEMBERS and GET CONNECTED sit on the same line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:014",
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: adjacent nav labels are clearly separated.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:015",
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: adjacent nav labels are clearly separated.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:016",
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: adjacent nav labels are clearly separated.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:017",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-1",
+   "topbar"
+  ],
+  "rationale": "Reference: I'M NEW is drawn inside the dark top bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:018",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-2",
+   "topbar"
+  ],
+  "rationale": "Reference: ABOUT US is drawn inside the dark top bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:019",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-3",
+   "topbar"
+  ],
+  "rationale": "Reference: MEMBERS is drawn inside the dark top bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:020",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "topbar"
+  ],
+  "rationale": "Reference: GET CONNECTED is drawn inside the dark top bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p14268_v1:gold:021",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "logo",
+   "social"
+  ],
+  "rationale": "Reference header: blue logo block at the left (88-508), social icon cluster at the far right.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:022",
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "social"
+  ],
+  "rationale": "Reference: logo and social icons are separate header items in the same band, so they could collide at narrow widths.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:023",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Reference: logo block sits inside the dark header band with margins on all sides.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p14268_v1:gold:024",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "social",
+   "header"
+  ],
+  "rationale": "Reference: social icons are drawn inside the dark header band (top right).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:025",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "social-1",
+   "social-2"
+  ],
+  "rationale": "Reference: three round social icons in a horizontal row; the first is left of the second.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:026",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "social-2",
+   "social-3"
+  ],
+  "rationale": "Reference: the second social icon is left of the third.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:027",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "cta-title",
+   "visit-btn"
+  ],
+  "rationale": "Reference CTA band: 'COME WORSHIP CHRIST WITH US' is left of the VISIT button.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:028",
+  "page_id": "p14268_v1",
+  "type": "same_row",
+  "elements": [
+   "cta-title",
+   "visit-btn"
+  ],
+  "rationale": "Reference: CTA title and VISIT button are vertically aligned on one line.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:029",
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "cta-title",
+   "visit-btn"
+  ],
+  "rationale": "Reference: a clear gap separates the CTA heading from the VISIT button.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:030",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "cta-title",
+   "cta"
+  ],
+  "rationale": "Reference: CTA title is drawn within the light-grey CTA band.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p14268_v1:gold:031",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "visit-btn",
+   "cta"
+  ],
+  "rationale": "Reference: green VISIT button is drawn within the light-grey CTA band.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p14268_v1:gold:032",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "links-panel",
+   "feature-image"
+  ],
+  "rationale": "Reference: green links panel takes the left ~40% and the blue image the right side of the feature row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:033",
+  "page_id": "p14268_v1",
+  "type": "same_row",
+  "elements": [
+   "links-panel",
+   "feature-image"
+  ],
+  "rationale": "Reference: green panel and blue image share the same vertical band (582-1014).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:034",
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "links-panel",
+   "feature-image"
+  ],
+  "rationale": "Reference: green panel and blue image are adjacent, separate columns meeting at x=512.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:035",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "links-grid",
+   "links-panel"
+  ],
+  "rationale": "Reference: the 2x2 icon-link grid is drawn inside the green panel background.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p14268_v1:gold:036",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "link-1",
+   "link-2"
+  ],
+  "rationale": "Reference: THE GOOD NEWS is left of LIVESTREAM in the first grid row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:037",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "link-3",
+   "link-4"
+  ],
+  "rationale": "Reference: CONNECT is left of SERMONS in the second grid row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:038",
+  "page_id": "p14268_v1",
+  "type": "above",
+  "elements": [
+   "link-1",
+   "link-3"
+  ],
+  "rationale": "Reference: THE GOOD NEWS is stacked above CONNECT in the left grid column.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:039",
+  "page_id": "p14268_v1",
+  "type": "above",
+  "elements": [
+   "link-2",
+   "link-4"
+  ],
+  "rationale": "Reference: LIVESTREAM is stacked above SERMONS in the right grid column.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:040",
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "link-1",
+   "link-2"
+  ],
+  "rationale": "Reference: adjacent icon links in the first grid row are separate.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:041",
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "link-3",
+   "link-4"
+  ],
+  "rationale": "[added by reviewer] Reference: CONNECT and SERMONS are adjacent, separate icon links in the second grid row (the same pattern as link-1/link-2).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:042",
+  "page_id": "p14268_v1",
+  "type": "equal_width",
+  "elements": [
+   "link-1",
+   "link-2"
+  ],
+  "rationale": "Reference: the two grid columns are evenly spaced, equal-width cells (labels centred at ~160 and ~352).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:043",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "gathering-1",
+   "gathering-2"
+  ],
+  "rationale": "Reference: the SUNDAY SCHOOL column is left of the MORNING WORSHIP column.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:044",
+  "page_id": "p14268_v1",
+  "type": "left_of",
+  "elements": [
+   "gathering-2",
+   "gathering-3"
+  ],
+  "rationale": "Reference: the MORNING WORSHIP column is left of the EVENING GATHERING column.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:045",
+  "page_id": "p14268_v1",
+  "type": "same_row",
+  "elements": [
+   "gathering-1",
+   "gathering-2"
+  ],
+  "rationale": "Reference: the gathering columns share one row (times at ~1230, buttons at ~1300).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:046",
+  "page_id": "p14268_v1",
+  "type": "same_row",
+  "elements": [
+   "gathering-2",
+   "gathering-3"
+  ],
+  "rationale": "Reference: the MORNING WORSHIP and EVENING GATHERING columns are on the same row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:047",
+  "page_id": "p14268_v1",
+  "type": "equal_width",
+  "elements": [
+   "gathering-1",
+   "gathering-2"
+  ],
+  "rationale": "Reference: the gathering buttons/columns are the same size (~258 px each).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:048",
+  "page_id": "p14268_v1",
+  "type": "equal_width",
+  "elements": [
+   "gathering-2",
+   "gathering-3"
+  ],
+  "rationale": "Reference: the gathering buttons/columns are the same size (~258 px each).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:049",
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "gathering-1",
+   "gathering-2"
+  ],
+  "rationale": "Reference: consecutive gathering columns are separated by a wide gap.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:050",
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "gathering-2",
+   "gathering-3"
+  ],
+  "rationale": "Reference: consecutive gathering columns are separated by a wide gap.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:051",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "gatherings-row",
+   "gatherings"
+  ],
+  "rationale": "Reference: the three gathering columns are drawn inside the navy 'Our Gatherings' background.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p14268_v1:gold:052",
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "topbar"
+  ],
+  "rationale": "Reference: full-width dark top nav bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:053",
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Reference: full-width dark header band.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:054",
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cta"
+  ],
+  "rationale": "Reference: full-width light-grey CTA band.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:055",
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "feature"
+  ],
+  "rationale": "Reference: full-width feature row (green panel + blue image), edge to edge.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:056",
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "feature-image"
+  ],
+  "rationale": "Reference: wide blue image runs to the right page edge but not past it.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:057",
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gatherings"
+  ],
+  "rationale": "Reference: full-width navy gatherings section.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:058",
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "resources"
+  ],
+  "rationale": "Reference: full-width light 'Recommended Resources' section.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p14268_v1:gold:059",
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gatherings-row"
+  ],
+  "rationale": "[added by reviewer] Reference: the three-column gathering row is a wide container (~1000 px, x 143-1137) that must not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ }
+]

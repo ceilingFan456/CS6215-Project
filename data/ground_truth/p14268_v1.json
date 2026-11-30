@@ -1,0 +1,134 @@
+[
+ {
+  "id": "p14268_v1:gold:020",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "topbar"
+  ],
+  "rationale": "Reference: GET CONNECTED is drawn inside the dark top bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    472
+   ]
+  ]
+ },
+ {
+  "id": "p14268_v1:gold:023",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Reference: logo block sits inside the dark header band with margins on all sides.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    504
+   ]
+  ]
+ },
+ {
+  "id": "p14268_v1:gold:030",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "cta-title",
+   "cta"
+  ],
+  "rationale": "Reference: CTA title is drawn within the light-grey CTA band.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    656
+   ]
+  ]
+ },
+ {
+  "id": "p14268_v1:gold:031",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "visit-btn",
+   "cta"
+  ],
+  "rationale": "Reference: green VISIT button is drawn within the light-grey CTA band.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    824
+   ]
+  ]
+ },
+ {
+  "id": "p14268_v1:gold:035",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "links-grid",
+   "links-panel"
+  ],
+  "rationale": "Reference: the 2x2 icon-link grid is drawn inside the green panel background.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1112
+   ]
+  ]
+ },
+ {
+  "id": "p14268_v1:gold:051",
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "gatherings-row",
+   "gatherings"
+  ],
+  "rationale": "Reference: the three gathering columns are drawn inside the navy 'Our Gatherings' background.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    992
+   ]
+  ]
+ },
+ {
+  "id": "p14268_v1:gold:059",
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gatherings-row"
+  ],
+  "rationale": "[added by reviewer] Reference: the three-column gathering row is a wide container (~1000 px, x 143-1137) that must not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    992
+   ]
+  ]
+ }
+]

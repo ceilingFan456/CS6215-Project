@@ -1,0 +1,157 @@
+[
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   320.0,
+   1279.0
+  ],
+  "method": "M3",
+  "evidence": "The page has a fixed width of about 1280 px, so it forces horizontal scrolling on narrower windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   320.0,
+   1279.0
+  ],
+  "method": "M3",
+  "evidence": "The header is 1280 px wide and sticks out of narrower windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   320.0,
+   1249.0
+  ],
+  "method": "M3",
+  "evidence": "The logo sits at a fixed position (right edge 1250 px) and is cut off on smaller windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "about-text"
+  ],
+  "widths": [
+   320.0,
+   1079.0
+  ],
+  "method": "M3",
+  "evidence": "The about text ends at 1080 px and overflows narrower windows (cut off at 768 px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cards"
+  ],
+  "widths": [
+   320.0,
+   1179.0
+  ],
+  "method": "M3",
+  "evidence": "The three-card row ends at 1180 px and is cut off below that width (card 3 is missing at 768 px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "related"
+  ],
+  "widths": [
+   320.0,
+   1179.0
+  ],
+  "method": "M3",
+  "evidence": "The related column starts at 666 px and spans to 1180 px, so it overflows narrower windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "explore"
+  ],
+  "widths": [
+   320.0,
+   1179.0
+  ],
+  "method": "M3",
+  "evidence": "The EXPLORE heading block ends at 1180 px and is cut off on narrower windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320.0,
+   609.0
+  ],
+  "method": "M3",
+  "evidence": "The main text column ends at 610 px and is cut off at 320 px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "actions"
+  ],
+  "widths": [
+   320.0,
+   643.0
+  ],
+  "method": "M3",
+  "evidence": "The Donate/Newsletter buttons end at 644 px and are pushed off narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav-secondary"
+  ],
+  "widths": [
+   320.0,
+   361.0
+  ],
+  "method": "M3",
+  "evidence": "The secondary nav ends at 362 px and is clipped at 320 px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "contained",
+  "elements": [
+   "related-card",
+   "related"
+  ],
+  "widths": [
+   320.0,
+   1920.0
+  ],
+  "method": "M3",
+  "evidence": "The related section's box ends at 356 px (heading height only), but the card is drawn from 402 to 561 px, outside it.",
+  "assertion_id": null
+ }
+]

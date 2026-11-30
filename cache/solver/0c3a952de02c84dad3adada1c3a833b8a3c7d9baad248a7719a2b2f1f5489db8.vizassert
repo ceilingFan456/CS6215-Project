@@ -1,0 +1,3 @@
+(define-test (t b1 b2)
+  (=> (matches b1 (id hero-left)) (matches b2 (id hero-right))
+      (<= (right b1) (+ (left b2) 1))))

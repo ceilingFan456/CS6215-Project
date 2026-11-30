@@ -1,0 +1,21 @@
+{
+ "method": "M4nr",
+ "page_id": "p12024_v1",
+ "wall_seconds": 1175.2,
+ "measured_wall_seconds": 0.3,
+ "solver_calls": 40,
+ "solver_seconds": 1156.8,
+ "llm_calls": 1,
+ "llm_seconds": 18.4,
+ "input_tokens": 8328,
+ "output_tokens": 2219,
+ "extra": {
+  "assertions_initial": 40,
+  "revised": 0,
+  "dropped": 0,
+  "spurious": 0,
+  "confirmed_bugs": 4,
+  "rounds_used": 1,
+  "verdicts": {}
+ }
+}

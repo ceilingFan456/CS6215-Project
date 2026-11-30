@@ -1,0 +1,60 @@
+[
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   342.76821333333334,
+   342.76821333333334
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 342.8px; The relation correctly states that the logo should stay within the window. At 342 px the logo spans 88 to 508 px, so it extends past the right edge and forces horizontal scrolling, which policy (1) defines as a defect even though the design uses a fixed width.",
+  "assertion_id": "p14268_v1:M4:007"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gatherings-row"
+  ],
+  "widths": [
+   814.45996,
+   814.45996
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 814.5px; The reference shows the three-gathering row fitting comfortably inside the window. At 814 px the re-implementation keeps a fixed 994 px row that runs past the right edge (the third column 'Evening Gathering' is cut off), which forces horizontal scrolling and is a defect under the policy.",
+  "assertion_id": "p14268_v1:M4:011"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "visit-btn",
+   "cta"
+  ],
+  "widths": [
+   731.966705,
+   731.966705
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 732.0px; In the reference, the VISIT button sits fully inside the light CTA strip. At 731 px the button spans x 688\u2013830 while the strip ends at 731, so the button escapes its container and is cut off at the window edge, which is a genuine containment/overflow defect.",
+  "assertion_id": "p14268_v1:M4:027"
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "links-grid",
+   "links-panel"
+  ],
+  "widths": [
+   995.3943875,
+   995.3943875
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 995.4px; The reference clearly draws the four link icons inside the green panel. At 995 px the panel shrinks to 398 px wide, but the fixed 384 px grid still extends to x=448, so the LIVESTREAM/SERMONS column spills past the panel edge into the blue image. Under the defect policy, items escaping their visible container are a defect at any width.",
+  "assertion_id": "p14268_v1:M4:030"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "page_id": "p1_v1",
+  "type": "non_overlap",
+  "elements": [
+   "sidebar",
+   "main"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M3",
+  "evidence": "fake cex at 320px",
+  "assertion_id": "p1_v1:M3:001"
+ },
+ {
+  "page_id": "p1_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   320,
+   320
+  ],
+  "method": "M3",
+  "evidence": "fake cex at 320px",
+  "assertion_id": "p1_v1:M3:002"
+ },
+ {
+  "page_id": "p1_v1",
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "widths": [
+   320,
+   320
+  ],
+  "method": "M3",
+  "evidence": "fake cex at 320px",
+  "assertion_id": "p1_v1:M3:003"
+ }
+]

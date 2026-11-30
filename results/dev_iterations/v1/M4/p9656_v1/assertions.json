@@ -1,0 +1,438 @@
+[
+ {
+  "type": "above",
+  "elements": [
+   "header-wrap",
+   "nav-wrap"
+  ],
+  "rationale": "Dark header bar sits directly above the grey nav bar",
+  "id": "p9656_v1:M4:000",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav-wrap",
+   "hero"
+  ],
+  "rationale": "Nav bar precedes the hero section",
+  "id": "p9656_v1:M4:001",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "hero",
+   "content"
+  ],
+  "rationale": "Hero is above the Features/Supported programs section",
+  "id": "p9656_v1:M4:002",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "content",
+   "footer-wrap"
+  ],
+  "rationale": "Content columns are above the footer",
+  "id": "p9656_v1:M4:003",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "footer-bar",
+   "footer-bottom"
+  ],
+  "rationale": "Footer link bar is above the copyright line",
+  "id": "p9656_v1:M4:004",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "header-wrap"
+  ],
+  "rationale": "Full-width header band must not cause horizontal scroll",
+  "id": "p9656_v1:M4:005",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "nav-wrap"
+  ],
+  "rationale": "Full-width nav band must fit in the window",
+  "id": "p9656_v1:M4:006",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "rationale": "Content container must fit the window",
+  "id": "p9656_v1:M4:007",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "footer-wrap"
+  ],
+  "rationale": "Footer band must fit the window",
+  "id": "p9656_v1:M4:008",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Logo title and tagline are inside the dark header",
+  "id": "p9656_v1:M4:009",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "header-links",
+   "header"
+  ],
+  "rationale": "Download | Order now links sit inside the header",
+  "id": "p9656_v1:M4:010",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "header-links"
+  ],
+  "rationale": "Logo and header links are separate in the header",
+  "id": "p9656_v1:M4:011",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "nav-item-1",
+   "nav"
+  ],
+  "rationale": "Nav items are drawn in the grey nav bar",
+  "id": "p9656_v1:M4:012",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "nav"
+  ],
+  "rationale": "Last nav item stays inside the nav bar",
+  "id": "p9656_v1:M4:013",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Home and Features are distinct nav items",
+  "id": "p9656_v1:M4:014",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Features and Supported software are distinct",
+  "id": "p9656_v1:M4:015",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Supported software and Screenshots are distinct",
+  "id": "p9656_v1:M4:016",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Nav items run left to right on desktop",
+  "id": "p9656_v1:M4:017",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Nav items run left to right",
+  "id": "p9656_v1:M4:018",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Nav items run left to right",
+  "id": "p9656_v1:M4:019",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "nav-item-1",
+   "nav-item-4"
+  ],
+  "rationale": "All nav items on one row",
+  "id": "p9656_v1:M4:020",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "hero-left",
+   "hero-right"
+  ],
+  "rationale": "Hero text column and screenshot do not collide",
+  "id": "p9656_v1:M4:021",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "hero-left",
+   "hero-right"
+  ],
+  "rationale": "Hero text is left of the screenshot on desktop",
+  "id": "p9656_v1:M4:022",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "hero-left",
+   "hero-right"
+  ],
+  "rationale": "Hero columns share a row",
+  "id": "p9656_v1:M4:023",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "hero-text",
+   "hero-image"
+  ],
+  "rationale": "Hero text above the hero image",
+  "id": "p9656_v1:M4:024",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "hero-image",
+   "hero-links"
+  ],
+  "rationale": "Hero image above Try it out links",
+  "id": "p9656_v1:M4:025",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Features and Supported programs columns are separate",
+  "id": "p9656_v1:M4:026",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Features column is left of programs column",
+  "id": "p9656_v1:M4:027",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Two content columns side by side",
+  "id": "p9656_v1:M4:028",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "equal_width",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Two equal content columns",
+  "id": "p9656_v1:M4:029",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "features-title",
+   "features-link"
+  ],
+  "rationale": "Title and All features link don't collide",
+  "id": "p9656_v1:M4:030",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "programs-title",
+   "programs-link"
+  ],
+  "rationale": "Title and View all link don't collide",
+  "id": "p9656_v1:M4:031",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "features-head",
+   "features-list"
+  ],
+  "rationale": "Heading row above feature bullets",
+  "id": "p9656_v1:M4:032",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "programs-head",
+   "programs-list"
+  ],
+  "rationale": "Heading row above program bullets",
+  "id": "p9656_v1:M4:033",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "feature-1",
+   "feature-2"
+  ],
+  "rationale": "Feature bullets stack vertically",
+  "id": "p9656_v1:M4:034",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "program-1",
+   "program-2"
+  ],
+  "rationale": "Program bullets stack vertically",
+  "id": "p9656_v1:M4:035",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "footer-links",
+   "footer-bar"
+  ],
+  "rationale": "Footer links are inside the grey footer bar",
+  "id": "p9656_v1:M4:036",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "footer-top",
+   "footer-bar"
+  ],
+  "rationale": "Top link is inside the footer bar",
+  "id": "p9656_v1:M4:037",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "footer-links",
+   "footer-top"
+  ],
+  "rationale": "Footer links and Top link don't collide",
+  "id": "p9656_v1:M4:038",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "copyright",
+   "credit"
+  ],
+  "rationale": "Copyright and template credit don't collide",
+  "id": "p9656_v1:M4:039",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ }
+]

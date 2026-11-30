@@ -1,0 +1,15 @@
+{
+ "method": "M4s4",
+ "page_id": "p11791_v1",
+ "wall_seconds": 0,
+ "solver_calls": 0,
+ "solver_seconds": 0,
+ "llm_calls": 0,
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "extra": {
+  "assertions": 40,
+  "reported": 6,
+  "note": "reuses M4 synthesis (LLM cost counted under M4)"
+ }
+}

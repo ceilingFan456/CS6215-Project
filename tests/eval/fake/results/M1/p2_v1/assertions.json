@@ -1,0 +1,32 @@
+[
+ {
+  "id": "p2_v1:M1:001",
+  "page_id": "p2_v1",
+  "type": "equal_width",
+  "elements": [
+   "card-2",
+   "card-1"
+  ],
+  "source": "M1"
+ },
+ {
+  "id": "p2_v1:M1:h0",
+  "page_id": "p2_v1",
+  "type": "above",
+  "elements": [
+   "x0",
+   "y0"
+  ],
+  "source": "M1"
+ },
+ {
+  "id": "p2_v1:M1:h1",
+  "page_id": "p2_v1",
+  "type": "above",
+  "elements": [
+   "x1",
+   "y1"
+  ],
+  "source": "M1"
+ }
+]

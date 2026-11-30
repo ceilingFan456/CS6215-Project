@@ -1,0 +1,29 @@
+[
+ {
+  "page": "p16032_v1",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 2322,
+   "output_tokens": 1469,
+   "seconds": 11.71
+  },
+  "stage": "accept",
+  "ok": false,
+  "accept_seconds": 14.6,
+  "errors": [
+   "        ([INLINE :x 678 :y 290 :w 379/3 :h 24 :elt 37]\n         ([TEXT :x 678 :y 290 :w 379/3 :h 24]))\n        ([INLINE :x 2413/3 :y 289 :w 1/60 :h 26 :elt 38]))\n       ([LINE]\n        ([INLINE :x 678 :y 316 :w 4801/30 :h 24 :elt 39]\n         ([TEXT :x 678 :y 316 :w 4801/30 :h 24]))\n        ([INLINE :x 25141/30 :y 315 :w 1/60 :h 26 :elt 40]))\n       ([LINE]\n        ([INLINE :x 678 :y 342 :w 3001/60 :h 24 :elt 41]\n         ([TEXT :x 678 :y 342 :w 3001/60 :h 24]))\n        ([INLINE :x 43681/60 :y 341 :w 1/60 :h 26 :elt 42]))\n       ([LINE]\n        ([INLINE :x 678 :y 368 :w 3667/60 :h 24 :elt 43]\n         ([TEXT :x 678 :y 368 :w 3667/60 :h 24])))))\n     ([BLOCK :x 910 :y 225 :w 232 :h 116 :elt 44]\n      ([BLOCK :x 910 :y 233 :w 232 :h 28 :elt 45]\n       ([LINE]\n        ([TEXT :x 910 :y 469/2 :w 1577/10 :h 25])))\n      ([BLOCK :x 910 :y 289 :w 232 :h 52 :elt 46]\n       ([LINE]\n        ([INLINE :x 910 :y 290 :w 1867/15 :h 24 :elt 47]\n         ([TEXT :x 910 :y 290 :w 1867/15 :h 24]))\n        ([INLINE :x 15517/15 :y 289 :w 1/60 :h 26 :elt 48]))\n       ([LINE]\n        ([INLINE :x 910 :y 316 :w 989/10 :h 24 :elt 49]\n         ([TEXT :x 910 :y 316 :w 989/10 :h 24]))))))\n    ([BLOCK :x 64 :y 785 :w 1152 :h 102 :elt 50]\n     ([LINE]\n      ([TEXT :x 64 :y 788 :w 15311/30 :h 20])\n      ([INLINE :x 17231/30 :y 785 :w 1/60 :h 26 :elt 51]))\n     ([LINE]\n      ([TEXT :x 64 :y 814 :w 4591/20 :h 20])\n      ([INLINE :x 5871/20 :y 814 :w 1828/15 :h 20 :elt 52]\n       ([TEXT :x 5871/20 :y 814 :w 1828/15 :h 20]))\n      ([TEXT :x 4985/12 :y 814 :w 283/30 :h 20])))))))\n[   0.000s] Read 1 documents with 53 elements, 118 boxes, 128 rules, and 8 fonts\n[   0.685s] Produced 5893 constraints of 54931 terms\n[   8.269s] Prepared 19489 constraints of 333615 terms\n[   4.609s] Found core with 5 constraints\nRejected."
+  ]
+ },
+ {
+  "page": "p16032_v1",
+  "attempt": 2,
+  "tokens": {
+   "input_tokens": 5059,
+   "output_tokens": 2123,
+   "seconds": 16.52
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 43.8
+ }
+]

@@ -1,0 +1,14 @@
+[
+ {
+  "page": "p10582_v1",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 3012,
+   "output_tokens": 2454,
+   "seconds": 19.63
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 31.8
+ }
+]

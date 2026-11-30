@@ -1,0 +1,14 @@
+[
+ {
+  "page": "p8699_v2",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 2060,
+   "output_tokens": 1139,
+   "seconds": 9.25
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 7.2
+ }
+]

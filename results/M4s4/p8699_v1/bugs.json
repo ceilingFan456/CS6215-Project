@@ -1,0 +1,100 @@
+[
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p8699_v1:M4:003"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p8699_v1:M4:004"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   320,
+   320
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320]",
+  "assertion_id": "p8699_v1:M4:005"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320,
+   320
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320]",
+  "assertion_id": "p8699_v1:M4:006"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p8699_v1:M4:007"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-large"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p8699_v1:M4:009"
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-small"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p8699_v1:M4:010"
+ }
+]

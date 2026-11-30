@@ -1,0 +1,86 @@
+{
+ "page_id": "p9656_v1",
+ "method": "M4",
+ "synthesis": [
+  {
+   "attempt": 0,
+   "cache_key": "6b33e6daf36f5bbef3626b27d9fa45195421ad6c30f95d0202d20da52ab3f7c6",
+   "n_valid": 40,
+   "problems": []
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "verified": 40,
+   "cex": 1,
+   "judgments": [
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "content"
+      ],
+      "rationale": "Content container must fit the window",
+      "id": "p9656_v1:M4:007",
+      "page_id": "p9656_v1",
+      "source": "M4"
+     },
+     "cex_width": 827.1278,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       646.0,
+       960.0,
+       1008.0
+      ]
+     },
+     "browser_vw": 827,
+     "browser_boxes": {
+      "content": [
+       0,
+       646,
+       960,
+       1008
+      ]
+     },
+     "holds_in_browser": false,
+     "verdict": "wrong_assertion",
+     "explanation": "The reference is a classic fixed-width 960px centered template: content, header and footer are all 960px wide at 1280px. Below 960px such a design naturally scrolls horizontally, and the re-implementation does exactly that, so requiring the content to fit the window from 320px up is stricter than the design intent.",
+     "revised": {
+      "type": "left_of",
+      "elements": [
+       "features",
+       "programs"
+      ],
+      "rationale": "The content area is a fixed two-column layout with Features on the left and Supported programs on the right; this holds at every width for a fixed-width design."
+     },
+     "cache_key": "6877f9a53104f2cfe3b2f03962e13777995a2523f1428c056de8514f2a5009d6"
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "type": "in_viewport",
+   "elements": [
+    "content"
+   ],
+   "rationale": "Content container must fit the window",
+   "id": "p9656_v1:M4:007",
+   "page_id": "p9656_v1",
+   "source": "M4",
+   "verdict": "wrong_assertion",
+   "cex_width": 827.1278,
+   "round": 1,
+   "revised_to": {
+    "type": "left_of",
+    "elements": [
+     "features",
+     "programs"
+    ],
+    "rationale": "The content area is a fixed two-column layout with Features on the left and Supported programs on the right; this holds at every width for a fixed-width design."
+   }
+  }
+ ]
+}

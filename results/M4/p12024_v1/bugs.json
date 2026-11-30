@@ -1,0 +1,59 @@
+[
+ {
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "wrapper"
+  ],
+  "widths": [
+   862.9428575,
+   862.9428575
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 862.9px; The wrapper keeps a fixed 1200 px width at an 862 px window and extends to x=1200, so the slider and product cards are cut off and the page scrolls horizontally. Under the defect policy this overflow is a defect even though the original design used a fixed width.",
+  "assertion_id": "p12024_v1:M4:002"
+ },
+ {
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   883.9923175,
+   883.9923175
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 884.0px; At 883 px the main column keeps its fixed 900 px width and extends to x=1200, well past the window edge, which forces horizontal scrolling and clips the slider and product cards. The policy counts this overflow as a defect even though the original design used a fixed width, and the reference clearly intends main to fit inside the window.",
+  "assertion_id": "p12024_v1:M4:003"
+ },
+ {
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   848.975,
+   848.975
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 849.0px; At 848 px the logo spans x=418\u2013862, so its right edge sticks 14 px past the window and forces horizontal scrolling. It stays at the same fixed position it had at 1280 px instead of re-centering or shrinking, and the policy treats horizontal overflow from 320 px up as a defect even with fixed-width designs.",
+  "assertion_id": "p12024_v1:M4:005"
+ },
+ {
+  "page_id": "p12024_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "widths": [
+   860.975,
+   860.975
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 861.0px; The reference shows the logo centered inside the header band. At 860 px the re-implementation keeps the logo at a fixed left offset of 418 px, so it ends at 862 px. That pushes it past the header's 860 px right edge and out of the window, which is a container escape and horizontal overflow under the defect policy.",
+  "assertion_id": "p12024_v1:M4:006"
+ }
+]

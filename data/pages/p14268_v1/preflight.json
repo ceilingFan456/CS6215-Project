@@ -1,0 +1,29 @@
+[
+ {
+  "page": "p14268_v1",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 3518,
+   "output_tokens": 2173,
+   "seconds": 16.11
+  },
+  "stage": "accept",
+  "ok": false,
+  "accept_seconds": 11.5,
+  "errors": [
+   "      ([ANON]\n       ([LINE]\n        ([TEXT :x 1583/5 :y 872 :w 4247/60 :h 16])))))\n    ([BLOCK :x 512 :y 582 :w 768 :h 432 :elt 29]))\n   ([BLOCK :x 0 :y 1014 :w 1268 :h 394 :elt 30]\n    ([BLOCK :x 0 :y 1108 :w 1280 :h 34 :elt 31]\n     ([LINE]\n      ([TEXT :x 32899/60 :y 2221/2 :w 5501/30 :h 29])))\n    ([BLOCK :x 612 :y 1166 :w 56 :h 14 :elt 32])\n    ([BLOCK :x 143 :y 1220 :w 258 :h 110 :elt 33]\n     ([BLOCK :x 143 :y 1220 :w 258 :h 22 :elt 34]\n      ([LINE]\n       ([TEXT :x 12353/60 :y 1223 :w 3967/30 :h 16])))\n     ([BLOCK :x 143 :y 1272 :w 258 :h 56 :elt 35]\n      ([LINE]\n       ([TEXT :x 4137/20 :y 1291 :w 7817/60 :h 18]))))\n    ([BLOCK :x 511 :y 1220 :w 258 :h 110 :elt 36]\n     ([BLOCK :x 511 :y 1220 :w 258 :h 22 :elt 37]\n      ([LINE]\n       ([TEXT :x 34199/60 :y 1223 :w 8401/60 :h 16])))\n     ([BLOCK :x 511 :y 1272 :w 258 :h 56 :elt 38]\n      ([LINE]\n       ([TEXT :x 3395/6 :y 1291 :w 8899/60 :h 18]))))\n    ([BLOCK :x 879 :y 1220 :w 258 :h 110 :elt 39]\n     ([BLOCK :x 879 :y 1220 :w 258 :h 22 :elt 40]\n      ([LINE]\n       ([TEXT :x 56513/60 :y 1223 :w 3967/30 :h 16])))\n     ([BLOCK :x 879 :y 1272 :w 258 :h 56 :elt 41]\n      ([LINE]\n       ([TEXT :x 55663/60 :y 1291 :w 3211/20 :h 18])))))\n   ([BLOCK :x 0 :y 1408 :w 1268 :h 192 :elt 42]\n    ([BLOCK :x 0 :y 1502 :w 1280 :h 34 :elt 43]\n     ([LINE]\n      ([TEXT :x 28981/60 :y 3009/2 :w 6279/20 :h 29])))\n    ([BLOCK :x 612 :y 1560 :w 56 :h 14 :elt 44])))))\n[   0.000s] Read 1 documents with 45 elements, 90 boxes, 143 rules, and 8 fonts\n[   0.722s] Produced 5521 constraints of 52789 terms\n[   6.584s] Prepared 17128 constraints of 344944 terms\n[   3.204s] Found core with 1 constraints\nRejected."
+  ]
+ },
+ {
+  "page": "p14268_v1",
+  "attempt": 2,
+  "tokens": {
+   "input_tokens": 6927,
+   "output_tokens": 3309,
+   "seconds": 27.13
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 20.6
+ }
+]

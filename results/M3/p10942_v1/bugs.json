@@ -1,0 +1,114 @@
+[
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3",
+  "evidence": "Content container has a fixed width of about 1120px and overflows the window horizontally at narrower widths.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3",
+  "evidence": "Contact form sidebar is pushed partly or fully off the right edge of the window (cut off at 768px, invisible at 320px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header-inner"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed-width header row overflows the viewport, cutting off the nav items.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav-item-4"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3",
+  "evidence": "'IT Asset Disposition' nav item sticks out of the window on the right.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav-item-3"
+  ],
+  "widths": [
+   320.0,
+   1060.0
+  ],
+  "method": "M3",
+  "evidence": "'Buy Used IT Equipment' nav item extends beyond the viewport (cut off at 768px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer-inner"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed-width footer inner container overflows the viewport horizontally.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer-contact"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3",
+  "evidence": "Footer contact column is pushed off-screen to the right at narrow widths.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320.0,
+   700.0
+  ],
+  "method": "M3",
+  "evidence": "Main text column with fixed width of about 680px is clipped at 320px, forcing horizontal scrolling.",
+  "assertion_id": null
+ }
+]

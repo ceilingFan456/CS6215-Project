@@ -1,0 +1,74 @@
+{
+ "pages_generated": 32,
+ "references": 16,
+ "attempts_total": 53,
+ "passed_by_attempt": [
+  [
+   1,
+   16,
+   16,
+   0.5
+  ],
+  [
+   2,
+   11,
+   27,
+   0.844
+  ],
+  [
+   3,
+   4,
+   31,
+   0.969
+  ]
+ ],
+ "failed_attempts_by_stage": {
+  "accept": 18,
+  "css_scan": 1,
+  "capture": 3
+ },
+ "never_passed": 1,
+ "examples": {
+  "accept": [
+   {
+    "page": "p10942_v1",
+    "attempt": 1,
+    "error": "819/2 :w 1441/30 :h 19]))\n        ([INLINE :x 30391/30 :y 1407 :w 1/60 :h 24 :elt 70]))\n       ([LINE]\n        ([TEXT :x 965 :y 2867/2 :w 448/3 :h 19])))))))))\n[   0.000s] Read 1 documents with 71 elements, 207 boxes, 140 rules, and 8 fonts\n[   0.832s] Produced 8310 constraints of 73377 terms\n[  11.939s] Prepared 30835 constraints of 608577 terms\n[  10.844s] Found core with 8 constraints\nRejected."
+   },
+   {
+    "page": "p10942_v2",
+    "attempt": 1,
+    "error": "1/30 :h 19]))\n        ([INLINE :x 30391/30 :y 1393 \u001b[1;31m:w 1/60\u001b[0m :h 24 :elt 69]))\n       ([LINE]\n        ([TEXT :x 965 :y 2839/2 :w 448/3 :h 19])))))))))\n[   0.000s] Read 1 documents with 70 elements, 196 boxes, 144 rules, and 8 fonts\n[   1.123s] Produced 8116 constraints of 71725 terms\n[  13.452s] Prepared 29894 constraints of 605325 terms\n[  16.664s] Found core with 13 constraints\nRejected."
+   },
+   {
+    "page": "p10942_v2",
+    "attempt": 2,
+    "error": "5 :y 2791/2 :w 1441/30 :h 19])))\n       ([BLOCK :x 965 :y 1417 :w 229 :h 24 :elt 68]\n        ([LINE]\n         ([TEXT :x 965 :y 2839/2 :w 448/3 :h 19]))))))))))\n[   0.000s] Read 1 documents with 69 elements, 195 boxes, 145 rules, and 8 fonts\n[   1.796s] Produced 8056 constraints of 71231 terms\n[  14.921s] Prepared 29784 constraints of 609877 terms\n[   8.819s] Found core with 7 constraints\nRejected."
+   }
+  ],
+  "css_scan": [
+   {
+    "page": "p11791_v2",
+    "attempt": 1,
+    "error": "transform/transition/animation are not allowed (found `; color: #000; text-transform: uppercase`)"
+   }
+  ],
+  "capture": [
+   {
+    "page": "p11791_v2",
+    "attempt": 3,
+    "error": ".12/site-packages/urllib3/connectionpool.py\", line 542, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\nurllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=38103): Read timed out. (read timeout=120)\n"
+   },
+   {
+    "page": "p5697_v1",
+    "attempt": 1,
+    "error": ".12/site-packages/urllib3/connectionpool.py\", line 542, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\nurllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=34413): Read timed out. (read timeout=120)\n"
+   },
+   {
+    "page": "p5697_v2",
+    "attempt": 1,
+    "error": ".12/site-packages/urllib3/connectionpool.py\", line 542, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\nurllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=43855): Read timed out. (read timeout=120)\n"
+   }
+  ]
+ }
+}

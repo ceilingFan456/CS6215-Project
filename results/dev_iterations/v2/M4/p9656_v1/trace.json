@@ -1,0 +1,390 @@
+{
+ "page_id": "p9656_v1",
+ "method": "M4",
+ "synthesis": [
+  {
+   "attempt": 0,
+   "cache_key": "0404c61bed4970be71eac928052f9838894e0ee0b8dca6cc124021423cdda5de",
+   "n_valid": 40,
+   "problems": []
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "verified": 40,
+   "cex": 9,
+   "judgments": [
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "header"
+      ],
+      "rationale": "Centered fixed-width header must fit the window",
+      "id": "p9656_v1:M4:006",
+      "page_id": "p9656_v1",
+      "source": "M4"
+     },
+     "cex_width": 781.7801,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       0.0,
+       960.0,
+       124.0
+      ]
+     },
+     "browser_vw": 782,
+     "browser_boxes": {
+      "header": [
+       0,
+       0,
+       960,
+       124
+      ]
+     },
+     "holds_in_browser": false,
+     "verdict": "real_bug",
+     "explanation": "The header keeps a fixed 960 px width at a 782 px window, so it sticks out to the right (the 'Download' link is clipped) and forces horizontal scrolling. Under the study policy this overflow is a defect even though the reference uses a fixed width, and in_viewport(header) correctly captures the intent that the header fit the window.",
+     "revised": null,
+     "cache_key": "6dae7b910f3a3e29b981abc5d26cca2289dbaca7a1108756735bd9ce5f7cafd4"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "nav"
+      ],
+      "rationale": "Centered nav container must fit the window",
+      "id": "p9656_v1:M4:008",
+      "page_id": "p9656_v1",
+      "source": "M4"
+     },
+     "cex_width": 554.91386,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       124.0,
+       960.0,
+       170.0
+      ]
+     },
+     "browser_vw": 555,
+     "browser_boxes": {
+      "nav": [
+       0,
+       124,
+       960,
+       170
+      ]
+     },
+     "holds_in_browser": false,
+     "verdict": "real_bug",
+     "explanation": "The nav keeps its fixed 960 px width at a 555 px window, so it spans [0, 960] and forces horizontal scrolling; the screenshot also shows the page content cut off on the right. Under the policy, horizontal overflow at any width from 320 px is a defect, and the relation correctly captures that the centered nav should fit the window.",
+     "revised": null,
+     "cache_key": "e44fda1313b65556ffa10dd22fb735888cd4fb2349ce00e383052e954b2ecab6"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "hero"
+      ],
+      "rationale": "Hero section must fit the window",
+      "id": "p9656_v1:M4:009",
+      "page_id": "p9656_v1",
+      "source": "M4"
+     },
+     "cex_width": 843.47852,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       170.0,
+       960.0,
+       646.0
+      ]
+     },
+     "browser_vw": 843,
+     "browser_boxes": {
+      "hero": [
+       0,
+       170,
+       960,
+       646
+      ]
+     },
+     "holds_in_browser": false,
+     "verdict": "real_bug",
+     "explanation": "The hero is a fixed 960 px wide block, so at 843 px it sticks out of the window by 117 px and forces horizontal scrolling; the right screenshot is clipped at the edge. The policy counts any horizontal overflow from 320 px up as a defect, even when it comes from a fixed-width design, so the relation correctly captures the intent.",
+     "revised": null,
+     "cache_key": "51e848d8a3c0e908898d16e7d2ccf4d488009de04722d915b01b97f2384a1e8e"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "content"
+      ],
+      "rationale": "Main content must fit the window",
+      "id": "p9656_v1:M4:010",
+      "page_id": "p9656_v1",
+      "source": "M4"
+     },
+     "cex_width": 827.1278,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       646.0,
+       960.0,
+       1008.0
+      ]
+     },
+     "browser_vw": 827,
+     "browser_boxes": {
+      "content": [
+       0,
+       646,
+       960,
+       1008
+      ]
+     },
+     "holds_in_browser": false,
+     "verdict": "real_bug",
+     "explanation": "The content section keeps a fixed 960 px width at an 827 px window, so it runs past the right edge (960 > 827) and forces horizontal scrolling; the 'Supported programs' column is visibly cut off. The study's policy counts any horizontal overflow at widths of 320 px and above as a defect, and the relation correctly states that the main content must fit the window.",
+     "revised": null,
+     "cache_key": "bcfed1ea05921307c2213eceb023ade4e20868261dfb34091c4e90adddb8dc76"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "hero-screenshot"
+      ],
+      "rationale": "Fixed-size screenshot box must not cause horizontal scroll",
+      "id": "p9656_v1:M4:012",
+      "page_id": "p9656_v1",
+      "source": "M4"
+     },
+     "cex_width": 382.70912,
+     "cex_boxes": {
+      "b1": [
+       585.0,
+       212.0,
+       837.0,
+       544.0
+      ]
+     },
+     "browser_vw": 383,
+     "browser_boxes": {
+      "hero-screenshot": [
+       585,
+       212,
+       837,
+       544
+      ]
+     },
+     "holds_in_browser": false,
+     "verdict": "real_bug",
+     "explanation": "At 383 px the hero-screenshot box sits at x=585\u2013837, entirely past the 383 px window edge, so it forces horizontal scrolling. The relation correctly captures the requirement that the screenshot stay inside the viewport, and the defect policy counts horizontal overflow as a defect at any width from 320 px up, even when caused by a fixed-width design.",
+     "revised": null,
+     "cache_key": "6d11fe698549170e7bc9032ee3215f5319862e6b555bf79272d4f7f42ba19866"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "hero-image"
+      ],
+      "rationale": "Fixed-size hero image must not cause horizontal scroll",
+      "id": "p9656_v1:M4:013",
+      "page_id": "p9656_v1",
+      "source": "M4"
+     },
+     "cex_width": 316.35227,
+     "cex_boxes": {
+      "b1": [
+       48.0,
+       376.0,
+       369.0,
+       557.0
+      ]
+     },
+     "browser_vw": 316,
+     "browser_boxes": {
+      "hero-image": [
+       48,
+       376,
+       369,
+       557
+      ]
+     },
+     "holds_in_browser": false,
+     "verdict": "real_bug",
+     "explanation": "The hero image has a fixed width of about 321 px and starts at x=48, so its right edge (369 px) passes the window edge. This forces horizontal scrolling, and the same overflow occurs at 320 px and above, which the defect policy treats as a defect even though the fixed width comes from the original design.",
+     "revised": null,
+     "cache_key": "d5f021d4eba6ed04b0365588bf3368abedbeb61028da067ac7951a115733cea7"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "logo",
+       "header-wrap"
+      ],
+      "rationale": "Logo is drawn inside the dark header band",
+      "id": "p9656_v1:M4:015",
+      "page_id": "p9656_v1",
+      "source": "M4"
+     },
+     "cex_width": 444.7,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       0.0,
+       444.7,
+       124.0
+      ],
+      "b1": [
+       46.0,
+       28.0,
+       446.0,
+       92.0
+      ]
+     },
+     "browser_vw": 445,
+     "browser_boxes": {
+      "logo": [
+       46,
+       28,
+       446,
+       92
+      ],
+      "header-wrap": [
+       0,
+       0,
+       445,
+       124
+      ]
+     },
+     "holds_in_browser": true,
+     "verdict": "spurious",
+     "explanation": "relation holds in the real browser at the counterexample width"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "header-links",
+       "header-wrap"
+      ],
+      "rationale": "Header links are drawn inside the dark header band",
+      "id": "p9656_v1:M4:016",
+      "page_id": "p9656_v1",
+      "source": "M4"
+     },
+     "cex_width": 453.55874,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       0.0,
+       453.6,
+       124.0
+      ],
+      "b1": [
+       622.0,
+       96.0,
+       882.0,
+       114.0
+      ]
+     },
+     "browser_vw": 454,
+     "browser_boxes": {
+      "header-links": [
+       622,
+       96,
+       882,
+       114
+      ],
+      "header-wrap": [
+       0,
+       0,
+       454,
+       124
+      ]
+     },
+     "holds_in_browser": false,
+     "verdict": "real_bug",
+     "explanation": "In the reference, the Download/Order now links sit inside the dark header band. At 454 px the re-implementation places them at x=622\u2013882, entirely outside the 454 px-wide header-wrap and off-screen. The links escape their container and force horizontal overflow, which is a genuine defect under the policy.",
+     "revised": null,
+     "cache_key": "151225e9e697878e740b583ea4accf293fb49a4960dbedff8348507204700ae1"
+    },
+    {
+     "assertion": {
+      "type": "contained",
+      "elements": [
+       "nav-item-4",
+       "nav-wrap"
+      ],
+      "rationale": "Last nav item drawn inside the grey nav bar",
+      "id": "p9656_v1:M4:021",
+      "page_id": "p9656_v1",
+      "source": "M4"
+     },
+     "cex_width": 420.47436,
+     "cex_boxes": {
+      "b2": [
+       0.0,
+       124.0,
+       420.5,
+       170.0
+      ],
+      "b1": [
+       398.0,
+       124.0,
+       518.0,
+       170.0
+      ]
+     },
+     "browser_vw": 420,
+     "browser_boxes": {
+      "nav-item-4": [
+       398,
+       124,
+       518,
+       170
+      ],
+      "nav-wrap": [
+       0,
+       124,
+       420,
+       170
+      ]
+     },
+     "holds_in_browser": false,
+     "verdict": "real_bug",
+     "explanation": "In the reference, the 'Screenshots' item sits inside the grey nav bar. At 420 px the nav items do not wrap, so nav-item-4 runs from x=398 to 518 and sticks out past both the nav bar and the window. This is an escape from its container plus horizontal overflow, which the defect policy counts as a defect at any width.",
+     "revised": null,
+     "cache_key": "cb18e76001b1e5689d7971e754e5fcd4830514124c50cecb7c573acea432525b"
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "type": "contained",
+   "elements": [
+    "logo",
+    "header-wrap"
+   ],
+   "rationale": "Logo is drawn inside the dark header band",
+   "id": "p9656_v1:M4:015",
+   "page_id": "p9656_v1",
+   "source": "M4",
+   "verdict": "spurious",
+   "cex_width": 444.7,
+   "round": 1,
+   "revised_to": null
+  }
+ ]
+}

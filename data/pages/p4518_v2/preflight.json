@@ -1,0 +1,14 @@
+[
+ {
+  "page": "p4518_v2",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 3164,
+   "output_tokens": 1473,
+   "seconds": 11.13
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 30.4
+ }
+]

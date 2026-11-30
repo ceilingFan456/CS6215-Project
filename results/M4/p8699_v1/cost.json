@@ -1,0 +1,25 @@
+{
+ "method": "M4",
+ "page_id": "p8699_v1",
+ "wall_seconds": 363.7,
+ "measured_wall_seconds": 24.6,
+ "solver_calls": 32,
+ "solver_seconds": 322.1,
+ "llm_calls": 8,
+ "llm_seconds": 41.6,
+ "input_tokens": 25925,
+ "output_tokens": 3294,
+ "extra": {
+  "assertions_initial": 32,
+  "revised": 0,
+  "dropped": 0,
+  "spurious": 0,
+  "confirmed_bugs": 7,
+  "rounds_used": 1,
+  "verdicts": {
+   "round1": {
+    "real_bug": 7
+   }
+  }
+ }
+}

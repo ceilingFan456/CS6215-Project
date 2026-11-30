@@ -1,0 +1,86 @@
+[
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   403.12218,
+   403.12218
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 403.1px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p7_v1:M4nr:000"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   712.6971733333334,
+   712.6971733333334
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 712.7px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p7_v1:M4nr:001"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   700.4091733333333,
+   700.4091733333333
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 700.4px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p7_v1:M4nr:002"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   538.80212,
+   538.80212
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 538.8px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p7_v1:M4nr:003"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "related-card"
+  ],
+  "widths": [
+   970.74812,
+   970.74812
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 970.7px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p7_v1:M4nr:004"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cards"
+  ],
+  "widths": [
+   671.7371733333333,
+   671.7371733333333
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 671.7px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p7_v1:M4nr:005"
+ }
+]

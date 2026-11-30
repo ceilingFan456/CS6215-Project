@@ -1,0 +1,72 @@
+[
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "widths": [
+   320.0,
+   1169.0
+  ],
+  "method": "M3c",
+  "evidence": "The hero image keeps a fixed position ending at x\u22481170, so it overflows narrower windows (cut off at 768 and invisible at 320).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-large"
+  ],
+  "widths": [
+   320.0,
+   1068.0
+  ],
+  "method": "M3c",
+  "evidence": "The large title has a fixed width ending at x\u22481069 and is cut off at the right edge on narrower windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "title-small"
+  ],
+  "widths": [
+   320.0,
+   1035.0
+  ],
+  "method": "M3c",
+  "evidence": "The small title ends at x\u22481036 and sticks out of narrower windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   320.0,
+   620.0
+  ],
+  "method": "M3c",
+  "evidence": "The fixed 580px nav bar ends at x=621, so it overflows windows narrower than that (cut at 320).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p8699_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320.0,
+   601.0
+  ],
+  "method": "M3c",
+  "evidence": "The main text column has a fixed width ending at x=602 and is clipped at 320px.",
+  "assertion_id": null
+ }
+]

@@ -1,0 +1,8 @@
+# Extra packages for scripts/eval.py and scripts/make_figures.py (installed into env/venv)
+matplotlib==3.11.2
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+pyparsing==3.3.3
+python-dateutil==4.0.0

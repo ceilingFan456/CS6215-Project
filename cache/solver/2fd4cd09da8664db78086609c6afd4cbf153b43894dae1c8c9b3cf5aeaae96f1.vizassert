@@ -1,0 +1,3 @@
+(define-test (t b1 b2)
+  (=> (matches b1 (id post-title-4)) (matches b2 (id post-4))
+      (and (>= (left b1) (- (left b2) 1)) (>= (top b1) (- (top b2) 1)) (<= (right b1) (+ (right b2) 1)) (<= (bottom b1) (+ (bottom b2) 1)))))

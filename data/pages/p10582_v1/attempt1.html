@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body { margin: 0; padding: 0; background: #f7f7f7; font-family: Arial, sans-serif; color: #000; }
+#page { width: 1080px; margin: 25px auto 25px auto; background: #fff; }
+#header { height: 138px; position: relative; }
+#logo { position: absolute; left: 25px; top: 33px; width: 128px; height: 72px; background-color: #0000ff; }
+#site-title { position: absolute; left: 174px; top: 50px; margin: 0; font-size: 32px; line-height: 38px; font-weight: bold; }
+#nav { height: 45px; background: #2a2a2a; border-bottom: 5px solid #ff8c00; position: relative; }
+.nav-item { float: left; height: 45px; line-height: 43px; padding: 0 15px; color: #fff; font-size: 14px; font-weight: bold; border-right: 1px solid #3a3a3a; }
+#search { position: absolute; right: 37px; top: 8px; width: 238px; height: 28px; background: #f3f3f3; color: #777; font-size: 14px; line-height: 28px; padding-left: 3px; }
+#search-btn { position: absolute; right: 8px; top: 8px; width: 29px; height: 29px; background: #ff8c00; }
+#content { padding: 0 25px; }
+#main { float: left; width: 678px; padding-top: 25px; }
+#archive-title { margin: 0; font-size: 28px; line-height: 36px; padding-bottom: 22px; border-bottom: 5px solid #2a2a2a; }
+#post-1 { margin-top: 30px; background: #f4f4f4; padding: 0 0 20px 8px; border-bottom: 5px solid #2a2a2a; }
+#post-1 h2 { margin: 0; font-size: 34px; line-height: 40px; }
+.date { font-size: 13px; color: #666; margin: 9px 0 10px 0; }
+.excerpt { font-size: 14px; line-height: 22px; margin: 0 8px 10px 0; }
+#read-more { margin-left: 546px; width: 124px; height: 55px; background: #2a2a2a; color: #fff; font-size: 14px; font-weight: bold; line-height: 20px; }
+#read-more span { display: block; padding: 28px 0 0 10px; }
+#sidebar { float: right; width: 326px; padding-top: 24px; }
+.widget-title { margin: 0 0 16px 0; font-size: 16px; line-height: 20px; font-weight: bold; padding-bottom: 7px; border-bottom: 3px solid #ff8c00; }
+.widget { margin-bottom: 24px; }
+.link { font-size: 14px; line-height: 20px; padding: 6px 0 7px 0; border-bottom: 1px solid #eee; }
+#events-img { width: 326px; height: 91px; background-color: #0000ff; }
+.cap { float: left; width: 163px; text-align: center; font-size: 14px; line-height: 22px; }
+.clear { clear: both; }
+#footer { margin-top: 45px; background: #2a2a2a; border-top: 3px solid #888; height: 38px; text-align: right; padding-right: 25px; color: #fff; font-size: 12px; line-height: 38px; }
+</style>
+</head>
+<body>
+<div id="page">
+  <div id="header">
+    <div id="logo"></div>
+    <h1 id="site-title">CCC EVENT BLOG</h1>
+  </div>
+  <div id="nav">
+    <div class="nav-item" id="nav-item-1">ABOUT</div>
+    <div class="nav-item" id="nav-item-2">CCC</div>
+    <div class="nav-item" id="nav-item-3">ORGA-TEAMS</div>
+    <div class="nav-item" id="nav-item-4" style="border-right:none">RECORDINGS</div>
+    <div id="search">Search Blog...</div>
+    <div id="search-btn"></div>
+  </div>
+  <div id="content">
+    <div id="main">
+      <h1 id="archive-title">interpretation English</h1>
+      <div id="post-1">
+        <h2>Lost in Interpretation …</h2>
+        <p class="date">December 27, 2008</p>
+        <p class="excerpt">This year, we will continue a tradition started last year with the “spontaneous simultaneous” interpretation of the Hacker Jeopardy. As of tomorrow, we will interpret one event in Saal 1 each day.</p>
+        <div id="read-more"><span>Read more …</span></div>
+      </div>
+    </div>
+    <div id="sidebar">
+      <div class="widget" id="widget-upcoming">
+        <h3 class="widget-title">UPCOMING EVENTS</h3>
+        <div id="events-img" style="margin-top:20px"></div>
+        <div class="cap" id="cap-1">37C3: Unlocked</div>
+        <div class="cap" id="cap-2">Fireshonks</div>
+        <div class="clear"></div>
+      </div>
+      <div class="widget" id="widget-congress">
+        <h3 class="widget-title">CONGRESS</h3>
+        <div class="link" id="congress-1">37C3: Unlocked (2023)</div>
+        <div class="link" id="congress-2">36C3: Resource Exhaustion (2019)</div>
+        <div class="link" id="congress-3">35C3: Refreshing Memories (2018)</div>
+        <div class="link" id="congress-4">34C3: tuwat (2017)</div>
+      </div>
+      <div class="widget" id="widget-camp">
+        <h3 class="widget-title">CAMP</h3>
+        <div class="link" id="camp-1">Chaos Communication Camp 2023</div>
+        <div class="link" id="camp-2">Chaos Communication Camp 2019</div>
+        <div class="link" id="camp-3">Chaos Communication Camp 2015</div>
+        <div class="link" id="camp-4">Chaos Communication Camp 2011</div>
+      </div>
+      <div class="widget" id="widget-remote">
+        <h3 class="widget-title">REMOTE CHAOS EXPERIENCE</h3>
+        <div class="link" id="remote-1">rC3: NOWHERE (2021)</div>
+        <div class="link" id="remote-2">rC3 (2020)</div>
+      </div>
+      <div class="widget" id="widget-other">
+        <h3 class="widget-title">OTHER EVENTS</h3>
+        <div class="link" id="other-1">Datenspuren</div>
+        <div class="link" id="other-2">DiVOC</div>
+        <div class="link" id="other-3">Easterhegg</div>
+        <div class="link" id="other-4">GPN</div>
+      </div>
+      <div class="widget" id="widget-subscribe" style="margin-bottom:0">
+        <h3 class="widget-title">SUBSCRIBE</h3>
+      </div>
+    </div>
+    <div class="clear"></div>
+  </div>
+  <div id="footer">Impressum und Datenschutzerklärung</div>
+</div>
+</body>
+</html>

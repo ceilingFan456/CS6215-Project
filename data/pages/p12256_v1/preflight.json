@@ -1,0 +1,29 @@
+[
+ {
+  "page": "p12256_v1",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 2690,
+   "output_tokens": 1553,
+   "seconds": 14.79
+  },
+  "stage": "accept",
+  "ok": false,
+  "accept_seconds": 5.8,
+  "errors": [
+   "     ([BLOCK :x 51 :y 88 :w 6577/30 :h 24 :elt 8]\n      ([LINE]\n       ([INLINE :x 51 :y 88 :w 943/20 :h 24 :elt 9]\n        ([LINE]\n         ([TEXT :x 51 :y 177/2 :w 943/20 :h 23]))))\n      ([LINE]\n       ([TEXT :x 2403/20 \u001b[1;31m:y 183/2\u001b[0m \u001b[1;31m:w 89/20\u001b[0m :h 19]))\n      ([LINE]\n       ([INLINE :x 623/5 \u001b[1;31m:y 88\u001b[0m :w 317/10 :h 24 :elt 10]\n        ([LINE]\n         ([TEXT :x 623/5 :y 177/2 :w 317/10 :h 23]))))\n      ([LINE]\n       ([TEXT :x 1783/10 \u001b[1;31m:y 183/2\u001b[0m \u001b[1;31m:w 89/20\u001b[0m :h 19]))\n      ([LINE]\n       ([INLINE :x 731/4 :y 88 :w 3929/60 :h 24 :elt 11]\n        ([LINE]\n         ([TEXT :x 731/4 :y 177/2 :w 3929/60 :h 23])))))\n     ([BLOCK :x 555 :y 25 :w 270 :h 140 :elt 12]\n      ([BLOCK :x 555 :y 25 :w 270 :h 70 :elt 13]\n       ([LINE]\n        ([TEXT :x 633 :y 12 :w 1339/6 :h 96])))\n      ([BLOCK :x 555 :y 95 :w 270 :h 70 :elt 14]\n       ([LINE]\n        ([TEXT :x 555 :y 82 :w 1357/6 :h 96])))))\n    ([BLOCK :x 0 :y 200 :w 1280 :h 686 :elt 15]\n     ([BLOCK :x 51 :y 200 :w 1178 :h 319 :elt 16]\n      ([BLOCK :x 51 :y 200 :w 566 :h 319 :elt 17])\n      ([BLOCK :x 662 :y 200 :w 567 :h 319 :elt 18]))\n     ([BLOCK :x 51 :y 567 :w 1178 :h 319 :elt 19]\n      ([BLOCK :x 51 :y 567 :w 566 :h 319 :elt 20])\n      ([BLOCK :x 662 :y 567 :w 567 :h 319 :elt 21])))\n    ([BLOCK :x 0 :y 886 :w 1280 :h 228 :elt 22]\n     ([LINE]\n      ([TEXT :x 1604/3 :y 993 :w 632/3 :h 20])))\n    ([BLOCK :x 1180 :y 620 :w 60 :h 60 :elt 23])))))\n[   0.000s] Read 1 documents with 24 elements, 40 boxes, 128 rules, and 6 fonts\n[   0.452s] Produced 3229 constraints of 34511 terms\n[   2.750s] Prepared 8723 constraints of 169078 terms\n[   1.628s] Found core with 5 constraints\nRejected."
+  ]
+ },
+ {
+  "page": "p12256_v1",
+  "attempt": 2,
+  "tokens": {
+   "input_tokens": 4864,
+   "output_tokens": 1155,
+   "seconds": 9.41
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 7.1
+ }
+]

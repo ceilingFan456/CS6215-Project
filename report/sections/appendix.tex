@@ -1,0 +1,52 @@
+\appendix
+
+\section{Related Work}
+\label{sec:related}
+Related work falls into three groups. The first group checks web page layout: VizAssert and Cassius prove layout properties with a solver, while ReFLAIR uses a multimodal LLM on rendered pages. The second group, like this project, combines an LLM with a formal or static tool: the LLM writes a specification and the tool checks it, as in IRIS for security bugs and in recent work on hardware assertions. The third group generates the code that is tested here, such as screenshot-to-code benchmarks. Table~\ref{tab:related} lists the closest works and how this project differs.
+
+\begin{table*}[t]
+\centering
+\caption{Closest related work and how this project differs.}
+\label{tab:related}
+\small
+\begin{tabular}{@{}p{3.3cm}p{5.9cm}p{7.3cm}@{}}
+\toprule
+Work & What it does & Difference to this project \\
+\midrule
+VizAssert / Cassius~\cite{panchekha2018vizassert,panchekha2016cassius} & Formal model of CSS layout that proves layout assertions for all window widths with an SMT solver. & Our symbolic baseline. It needs hand-written, usually generic, assertions. Here an LLM writes page-specific ones from the design screenshot. \\
+ReFLAIR (FSE 2026)~\cite{reflair} & Uses a multimodal LLM to find responsive-layout problems: compares widgets before and after the page reflows, and scrolls or expands hidden widgets. & Closest work. It renders a few sizes and lets the LLM judge (a dynamic method), and it looks for \emph{lost widgets}. We prove rules over \emph{all} widths and look for layout relations that differ from the design screenshot. \\
+IRIS (ICLR 2025)~\cite{li2025iris} & An LLM writes taint specifications, the static analyzer CodeQL checks the code, and an LLM filters the alarms. & Same pattern: the LLM writes the specification, a symbolic tool checks it, an LLM filters. Different domain (security bugs vs.\ visual layout). Our filter uses solver counterexamples confirmed in a browser and can fix the rule. \\
+\emph{Closing the Loop on LLM-Generated RTL Assertions} (arXiv 2026)~\cite{rtlloop} & In hardware design, an LLM writes assertions for a circuit description (RTL), a formal verifier checks them, and weak assertions are filtered out. & Same pattern in a different domain. Our rules come from a design screenshot and describe page layout. \\
+Design2Code (NAACL 2025)~\cite{si2025design2code} & Benchmark for turning screenshots into web pages. It scores a generated page by visual similarity at one window size. & We use its screenshots as designs and test the generated pages across all widths instead of at one size. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Additional Tables}
+
+\begin{table}[H]
+\centering
+\caption{Strengths and weaknesses of the three methods on the test pages.}
+\label{tab:compare}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & \Mone{} symbolic & \Mthree{} LLM only & \Mfour{} hybrid \\
+\midrule
+Knows the design & no & yes & yes \\
+Checks all widths & yes (proof) & no (4 widths) & yes (proof) \\
+Report can be checked & yes & no & yes \\
+Precision & \numTestMoneP & \numTestMthreeP & \numTestMfourP \\
+Recall & \numTestMoneR & \numTestMthreeR & \numTestMfourR \\
+Main weakness & false alarms & wrong rule & missing rules \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{The six test pages.}
+\label{tab:subjects}
+\small
+\input{../results/tables/subjects.tex}
+\end{table}

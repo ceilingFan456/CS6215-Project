@@ -1,0 +1,89 @@
+[
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "widths": [
+   1083.73243,
+   1083.73243
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 1083.7px; The content area keeps a fixed 1120px width, so in a 1083px window it extends to x=1120 and forces horizontal scrolling. The contact form fields, nav and footer text are visibly clipped at the right edge. Under the defect policy, horizontal overflow at any width from 320px up is a genuine defect, and the reference intends the content to fit inside the window.",
+  "assertion_id": "p10942_v1:M4:003"
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "widths": [
+   947.48437,
+   947.48437
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 947.5px; In the reference design the contact form sidebar sits fully inside the window. At 947 px the re-implementation's sidebar extends to x=1120, past the right edge of the window, which clips the form and forces horizontal scrolling. Under the defect policy this horizontal overflow is a genuine defect.",
+  "assertion_id": "p10942_v1:M4:005"
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   308.0,
+   308.0
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 308.0px; The nav keeps a fixed width of about 930 px (190 to 1120) and sticks far past the 308 px window. The screenshot shows it cut off after \"Home\", and with that fixed width it would equally overflow at 320 px and above, so the re-implementation forces horizontal scrolling. The reference intends the navigation to stay within the window, so the relation is correct and its violation is a genuine overflow defect.",
+  "assertion_id": "p10942_v1:M4:006"
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "nav",
+   "header"
+  ],
+  "widths": [
+   567.0429,
+   567.0429
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 567.0px; The reference draws the nav inside the header bar, so the relation is correct. At 567 px the re-implemented nav keeps a fixed width and runs to x=1120, escaping both the 567 px header and the window. That forces horizontal scrolling, which the defect policy counts as a genuine defect.",
+  "assertion_id": "p10942_v1:M4:016"
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "footer-contact",
+   "footer"
+  ],
+  "widths": [
+   723.65,
+   723.65
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 723.6px; The reference shows the Contact column inside the black footer. At 723 px the footer-contact column sits at x=880\u20131120, entirely outside the 723 px-wide footer and off-screen. It escapes its container and forces horizontal overflow, which is a genuine defect.",
+  "assertion_id": "p10942_v1:M4:038"
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "contained",
+  "elements": [
+   "footer-about",
+   "footer"
+  ],
+  "widths": [
+   408.35,
+   408.35
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 408.4px; In the reference, the About column clearly sits inside the black footer. At 408 px the re-implementation keeps it at a fixed 410 px width, so it spills past the 408 px footer and the window edge. The rest of the page is also visibly cut off, so this is genuine horizontal overflow and container escape, which the policy counts as a defect.",
+  "assertion_id": "p10942_v1:M4:039"
+ }
+]

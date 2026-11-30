@@ -1,0 +1,238 @@
+{
+ "page_id": "p7_v1",
+ "method": "M4",
+ "synthesis": [
+  {
+   "attempt": 0,
+   "cache_key": "7821f91391cacdf6e210152bab7f9f9b330ce89428e8975439dcda60b3d96e5f",
+   "n_valid": 40,
+   "problems": []
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "verified": 40,
+   "cex": 6,
+   "judgments": [
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "page"
+      ],
+      "rationale": "Page wrapper spans the full window width.",
+      "id": "p7_v1:M4:000",
+      "page_id": "p7_v1",
+      "source": "M4"
+     },
+     "cex_width": 403.12218,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       0.0,
+       1280.0,
+       1600.0
+      ]
+     },
+     "browser_vw": 403,
+     "browser_boxes": {
+      "page": [
+       0,
+       0,
+       1280,
+       1600
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 403,
+     "verdict": "real_bug",
+     "explanation": "The page wrapper should stay within the window at every width, but at 403 px it keeps its fixed 1280 px width and sticks out horizontally, so content is clipped and needs horizontal scrolling. Under policy (1) this is a genuine overflow defect of the re-implementation.",
+     "revised": null,
+     "cache_key": "61e2e0513dfb9483c382a6768fab651fe0a3fcd231f2cd0b74bce496b822052f"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "header"
+      ],
+      "rationale": "Header bar spans the window width.",
+      "id": "p7_v1:M4:001",
+      "page_id": "p7_v1",
+      "source": "M4"
+     },
+     "cex_width": 712.6971733333334,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       0.0,
+       1280.0,
+       130.0
+      ]
+     },
+     "browser_vw": 712,
+     "browser_boxes": {
+      "header": [
+       0,
+       0,
+       1280,
+       130
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 712,
+     "verdict": "real_bug",
+     "explanation": "The reference header is a full-width bar that should fit within the window. At 712 px the re-implementation keeps a fixed 1280 px header that sticks out of the window and forces horizontal scrolling, with the about text and logo pushed off-screen; under the policy this overflow is a genuine defect.",
+     "revised": null,
+     "cache_key": "f7449ee04560ff67c7446f418df84f72c8d1757f3bb7e8d767baf7e847f61f8a"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "logo"
+      ],
+      "rationale": "Blue logo block sits at the top-right edge and must stay on screen.",
+      "id": "p7_v1:M4:002",
+      "page_id": "p7_v1",
+      "source": "M4"
+     },
+     "cex_width": 700.4091733333333,
+     "cex_boxes": {
+      "b1": [
+       1158.0,
+       20.0,
+       1250.0,
+       72.0
+      ]
+     },
+     "browser_vw": 700,
+     "browser_boxes": {
+      "logo": [
+       1158,
+       20,
+       1250,
+       72
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 700,
+     "verdict": "real_bug",
+     "explanation": "The logo is a top-right header element in the reference and is meant to stay visible. At 700 px it sits at x=1158\u20131250, entirely outside the window. This forces horizontal scrolling, which the policy counts as a defect at any width from 320 px up, so the in_viewport assertion is correct and the re-implementation's fixed-width layout is at fault.",
+     "revised": null,
+     "cache_key": "8ba0409d53e3e362a02b681268ce410db5e10e5bd1dee2b484b57605a0fa5274"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "main"
+      ],
+      "rationale": "Main text column must not force horizontal scrolling.",
+      "id": "p7_v1:M4:003",
+      "page_id": "p7_v1",
+      "source": "M4"
+     },
+     "cex_width": 538.80212,
+     "cex_boxes": {
+      "b1": [
+       100.0,
+       322.0,
+       610.0,
+       775.0
+      ]
+     },
+     "browser_vw": 538,
+     "browser_boxes": {
+      "main": [
+       100,
+       322,
+       610,
+       775
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 538,
+     "verdict": "real_bug",
+     "explanation": "The main text column has a fixed position of 100\u2013610 px, so at a 538 px window it extends past the right edge and its text is clipped, forcing horizontal scrolling. Under the defect policy this overflow counts as a genuine defect even though the reference design used a fixed width, and the relation correctly expresses the intent that the text column stays inside the viewport.",
+     "revised": null,
+     "cache_key": "daa7ad1f87300c46d0127e4e7271348bab08b2b18defa119f66a54f61aa45bcb"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "related-card"
+      ],
+      "rationale": "Related card in the right column must stay within the window.",
+      "id": "p7_v1:M4:004",
+      "page_id": "p7_v1",
+      "source": "M4"
+     },
+     "cex_width": 970.74812,
+     "cex_boxes": {
+      "b1": [
+       666.0,
+       402.0,
+       1180.0,
+       561.0
+      ]
+     },
+     "browser_vw": 970,
+     "browser_boxes": {
+      "related-card": [
+       666,
+       402,
+       1180,
+       561
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 970,
+     "verdict": "real_bug",
+     "explanation": "The related card keeps its fixed desktop geometry (right edge at 1180 px), so at a 970 px window it extends past the viewport. Its image is cut off and the page needs horizontal scrolling. Under the policy, horizontal overflow at any width from 320 px up is a genuine defect.",
+     "revised": null,
+     "cache_key": "f3af9af60c8ea47b67cee8b390b0a5633e7366c711409cf05e54905a4485367d"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "cards"
+      ],
+      "rationale": "Explore card row must not overflow the window.",
+      "id": "p7_v1:M4:005",
+      "page_id": "p7_v1",
+      "source": "M4"
+     },
+     "cex_width": 671.7371733333333,
+     "cex_boxes": {
+      "b1": [
+       100.0,
+       965.0,
+       1180.0,
+       1385.0
+      ]
+     },
+     "browser_vw": 671,
+     "browser_boxes": {
+      "cards": [
+       100,
+       965,
+       1180,
+       1385
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 671,
+     "verdict": "real_bug",
+     "explanation": "The Explore card row keeps its fixed 1080 px width (right edge at 1180 px) in a 671 px window, so it sticks out and forces horizontal scrolling; the third card is cut off. Under the defect policy, horizontal overflow at any width from 320 px up is a genuine defect, and the in_viewport relation correctly states the intent.",
+     "revised": null,
+     "cache_key": "8f52e611e8a0f71d224270a2764688a4d3c9fd88e053548e843b63c38433ad1d"
+    }
+   ]
+  }
+ ],
+ "dropped": []
+}

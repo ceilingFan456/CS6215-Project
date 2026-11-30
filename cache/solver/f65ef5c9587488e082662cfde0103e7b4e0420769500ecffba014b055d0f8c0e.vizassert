@@ -1,0 +1,3 @@
+(define-test (t b1 b2)
+  (=> (matches b1 (id nav-secondary)) (matches b2 (id nav-primary))
+      (<= (right b1) (+ (left b2) 1))))

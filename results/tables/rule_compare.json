@@ -1,0 +1,40 @@
+[
+ {
+  "set": "M1 generic rules",
+  "rules": 753,
+  "kinds": {
+   "in_viewport": 220,
+   "contained": 205,
+   "non_overlap": 328
+  },
+  "match_ground_truth": 95
+ },
+ {
+  "set": "M3 LLM-written rules",
+  "rules": 232,
+  "kinds": {
+   "above": 54,
+   "in_viewport": 38,
+   "contained": 31,
+   "left_of": 38,
+   "same_row": 16,
+   "non_overlap": 50,
+   "equal_width": 5
+  },
+  "match_ground_truth": 196
+ },
+ {
+  "set": "ground-truth rules",
+  "rules": 280,
+  "kinds": {
+   "above": 63,
+   "in_viewport": 30,
+   "contained": 32,
+   "left_of": 60,
+   "same_row": 34,
+   "non_overlap": 48,
+   "equal_width": 13
+  },
+  "match_ground_truth": 280
+ }
+]

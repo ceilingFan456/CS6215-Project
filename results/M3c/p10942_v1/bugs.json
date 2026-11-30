@@ -1,0 +1,86 @@
+[
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header-inner"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed 1120px header container sticks out of the window on narrower viewports (nav cut off at 320/768).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3c",
+  "evidence": "Navigation bar extends past the right edge of the window; items beyond 'Home'/'Buy' are cut off.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed-width main content wrapper (1120px) overflows the viewport horizontally.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3c",
+  "evidence": "Contact form sidebar is pushed off-screen to the right on narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer-inner"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed-width footer container overflows; links/contact columns are cut off.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10942_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer-contact"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3c",
+  "evidence": "Footer contact column lies outside the visible window at 320/768.",
+  "assertion_id": null
+ }
+]

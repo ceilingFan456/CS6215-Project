@@ -1,0 +1,156 @@
+[
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed 960px header box exceeds the viewport on narrow windows, causing horizontal scroll.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed 960px nav bar sticks out of the window; nav items are cut off at 320px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed-width hero section overflows the viewport horizontally.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-right"
+  ],
+  "widths": [
+   320.0,
+   848.0
+  ],
+  "method": "M3",
+  "evidence": "Hero screenshot column is pushed beyond the right window edge (clipped at 768px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed 960px content area overflows narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "programs"
+  ],
+  "widths": [
+   320.0,
+   947.0
+  ],
+  "method": "M3",
+  "evidence": "Supported programs column is cut off at the right edge at 768px and invisible at 320px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header-links"
+  ],
+  "widths": [
+   320.0,
+   893.0
+  ],
+  "method": "M3",
+  "evidence": "Download/Order links sit beyond the viewport ('Down' clipped at 768px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer-bar"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed-width footer bar overflows; the Top link is off-screen.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer-top"
+  ],
+  "widths": [
+   320.0,
+   955.0
+  ],
+  "method": "M3",
+  "evidence": "'Top ^' link is positioned outside the window on narrow widths.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer-bottom"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed-width footer bottom overflows the viewport.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "credit"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3",
+  "evidence": "Template credit text lies beyond the right window edge.",
+  "assertion_id": null
+ }
+]

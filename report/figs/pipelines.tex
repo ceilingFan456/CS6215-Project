@@ -1,0 +1,66 @@
+% Three pipelines, aligned by module type (columns): rules | solver | LLM judge.
+\begin{figure*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\footnotesize, >={Stealth[length=2.2mm]},
+  inbox/.style={draw, fill=gray!8, align=center, inner sep=3pt, minimum height=1.35cm, text width=2.7cm},
+  rulebox/.style={draw, fill=yellow!20, rounded corners=2pt, align=center, inner sep=3pt, minimum height=1.35cm, text width=2.5cm},
+  sym/.style={draw, fill=blue!12, rounded corners=2pt, align=center, inner sep=3pt, minimum height=1.35cm, text width=2.5cm},
+  llm/.style={draw, fill=orange!22, rounded corners=2pt, align=center, inner sep=3pt, minimum height=1.35cm, text width=2.5cm},
+  brw/.style={draw, fill=green!14, rounded corners=2pt, align=center, inner sep=2pt, minimum height=1.35cm, text width=1.35cm},
+  outbox/.style={draw, thick, align=center, inner sep=3pt, minimum height=1.35cm, text width=2.5cm},
+  rowlab/.style={font=\small\bfseries, align=left, anchor=east},
+  colhead/.style={font=\footnotesize\bfseries, align=center, text width=2.7cm, text=black!70},
+]
+% column x positions
+\def\xin{1.4} \def\xrule{5.0} \def\xsolver{8.6} \def\xbrw{10.95} \def\xjudge{13.3} \def\xout{16.9}
+% column headers
+\node[colhead] at (\xin,1.3) {Input};
+\node[colhead] at (\xrule,1.3) {Rules};
+\node[colhead] at (\xsolver,1.3) {Solver\\[-1pt]\textmd{(all widths)}};
+\node[colhead] at (\xjudge,1.3) {LLM judge};
+\node[colhead] at (\xout,1.3) {Output};
+% ---------------- Row 1: symbolic ----------------
+\node[rowlab] at (-0.3,0) {\Mone\\[-1pt]\textmd{symbolic}};
+\node[inbox] (i1) at (\xin,0) {generated page\\ (HTML/CSS)};
+\node[rulebox] (r1) at (\xrule,0) {\textbf{generic rules}\\ (fixed templates for every element)};
+\node[sym] (s1) at (\xsolver,0) {\textbf{VizAssert + Z3}\\ prove each rule, or find a width where it breaks};
+\node[outbox, draw=black!60] (o1) at (\xout,0) {detected bugs,\\ each with one width};
+\draw[->] (i1) -- (r1); \draw[->] (r1) -- (s1); \draw[->] (s1) -- (o1);
+% ---------------- Row 2: LLM judge only ----------------
+\node[rowlab] at (-0.3,-2.3) {\Mthree\\[-1pt]\textmd{LLM only}};
+\node[inbox] (i2) at (\xin,-2.3) {design screenshot\\ + page screenshots at 320, 768, 1280, 1920\,px};
+\node[llm] (j2) at (\xjudge,-2.3) {\textbf{LLM looks at the screenshots} and lists the bugs it sees};
+\node[outbox, draw=black!60] (o2) at (\xout,-2.3) {detected bugs,\\ with guessed widths};
+\draw[->] (i2) -- (j2); \draw[->] (j2) -- (o2);
+% ---------------- Row 3: hybrid ----------------
+\node[rowlab] at (-0.3,-4.6) {\Mfour\\[-1pt]\textmd{hybrid (ours)}};
+\node[inbox] (i3) at (\xin,-4.6) {design screenshot\\ + generated page\\ (HTML/CSS)};
+\node[llm] (r3) at (\xrule,-4.6) {\textbf{LLM writes page-specific rules} from the design};
+\node[sym] (s3) at (\xsolver,-4.6) {\textbf{VizAssert + Z3}\\ prove each rule, or find a width where it breaks};
+\node[brw] (b3) at (\xbrw,-4.6) {\textbf{Firefox}\\ checks that width};
+\node[llm] (j3) at (\xjudge,-4.6) {\textbf{LLM judge:} real bug, or wrong rule?};
+\node[outbox, draw=green!40!black] (o3) at (\xout,-4.6) {detected bugs, each with a width confirmed in Firefox};
+\draw[->] (i3) -- (r3); \draw[->] (r3) -- (s3); \draw[->] (s3) -- (b3); \draw[->] (b3) -- (j3); \draw[->] (j3) -- (o3);
+\draw[->, dashed] (j3.south) -- ++(0,-0.45) -| node[pos=0.25, below, font=\scriptsize] {wrong rule: fix it and check again} (r3.south);
+\draw[->, dashed] (b3.north) -- ++(0,0.4) node[above, font=\scriptsize] {not real: drop};
+% ---------------- Example row: one rule of M3 ----------------
+\node[rowlab] at (-0.3,-7.2) {Example\\[-1pt]\textmd{\Mfour, one rule}};
+\node[draw=black!40, inner sep=0pt] (ei) at (\xin,-7.2) {\includegraphics[width=2.6cm]{figs/walk_1.png}};
+\node[font=\scriptsize, below=1pt of ei] {design};
+\node[draw, dashed, fill=orange!10, rounded corners=2pt, align=center, text width=2.5cm, inner sep=3pt] (er) at (\xrule,-7.2) {\scriptsize\texttt{contained(}\\\texttt{visit-btn, cta)}\\[1pt]``button stays in the banner''};
+\node[draw=black!40, inner sep=0pt] (es) at (\xsolver,-7.2) {\includegraphics[width=1.95cm]{figs/walk_2.png}};
+\node[font=\scriptsize, below=1pt of es] {breaks at $w=732$\,px};
+\node[draw=black!40, inner sep=0pt] (ef) at (\xbrw,-7.2) {\includegraphics[width=1.95cm]{figs/walk_3.png}};
+\node[font=\scriptsize, below=1pt of ef] {real rendering in Firefox};
+\node[draw, dashed, fill=orange!10, rounded corners=2pt, align=center, text width=1.9cm, inner sep=3pt] (ej) at (\xjudge+0.15,-7.2) {\scriptsize real bug,\\ no need to check again};
+\node[draw, dashed, draw=green!40!black, rounded corners=2pt, align=center, text width=2.5cm, inner sep=3pt] (eo) at (\xout,-7.2) {\scriptsize\texttt{visit-btn} leaves \texttt{cta} at 732\,px};
+\draw[->, black!60] (ei) -- (er); \draw[->, black!60] (er) -- (es); \draw[->, black!60] (es) -- (ef); \draw[->, black!60] (ef) -- (ej); \draw[->, black!60] (ej) -- (eo);
+\draw[black!75, dashed, thick] (-1.9,-6.3) -- (18.3,-6.3);
+
+\end{tikzpicture}}
+\caption{The three methods as pipelines, with one worked example of the hybrid in the bottom row. Boxes in the same column do the same kind of work. \Mone uses the solver with generic rules, and \Mthree uses an LLM that looks at screenshots. Our hybrid \Mfour lets the LLM write the rules, uses the same solver to check them for all widths, and lets the LLM judge each counterexample after Firefox has confirmed it.}
+\Description{Three rows of boxes aligned in columns: input, rules, solver, LLM judge, output. Row 1 uses generic rules and the solver. Row 2 uses only the LLM judge on screenshots. Row 3 uses LLM-written rules, the solver, a Firefox check and the LLM judge.}
+\label{fig:pipelines}
+\end{figure*}

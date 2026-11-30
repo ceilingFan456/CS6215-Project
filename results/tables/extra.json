@@ -1,0 +1,111 @@
+{
+ "solver": {
+  "queries": 1357,
+  "median_s": 47.2,
+  "p90_s": 121.5,
+  "max_s": 261.4,
+  "over_120": 140,
+  "status": {
+   "verified": 1022,
+   "counterexample": 335
+  },
+  "timeouts": 0,
+  "errors": 0
+ },
+ "m4_fn": {
+  "coverage": 5,
+  "granularity": 3,
+  "masked": 1,
+  "width_mismatch": 0
+ },
+ "m4_fn_items": {
+  "coverage": [
+   {
+    "page": "p14268_v1",
+    "type": "contained",
+    "elements": [
+     "logo",
+     "header"
+    ]
+   },
+   {
+    "page": "p14268_v1",
+    "type": "contained",
+    "elements": [
+     "cta-title",
+     "cta"
+    ]
+   },
+   {
+    "page": "p14268_v1",
+    "type": "contained",
+    "elements": [
+     "gatherings-row",
+     "gatherings"
+    ]
+   },
+   {
+    "page": "p7_v1",
+    "type": "equal_width",
+    "elements": [
+     "card-2",
+     "card-3"
+    ]
+   },
+   {
+    "page": "p10942_v1",
+    "type": "contained",
+    "elements": [
+     "footer-links",
+     "footer"
+    ]
+   }
+  ],
+  "granularity": [
+   {
+    "page": "p12024_v1",
+    "type": "in_viewport",
+    "elements": [
+     "slider"
+    ]
+   },
+   {
+    "page": "p10942_v1",
+    "type": "contained",
+    "elements": [
+     "nav-item-1",
+     "header"
+    ]
+   },
+   {
+    "page": "p10942_v1",
+    "type": "contained",
+    "elements": [
+     "nav-item-4",
+     "header"
+    ]
+   }
+  ],
+  "masked": [
+   {
+    "page": "p14268_v1",
+    "type": "contained",
+    "elements": [
+     "nav-item-4",
+     "topbar"
+    ]
+   }
+  ],
+  "width_mismatch": []
+ },
+ "m4_synthesis_saturated_pages": {
+  "test": 5,
+  "test_pages": 6
+ },
+ "all_relations": {
+  "distinct_checked": 1303,
+  "violated": 284,
+  "off_sample": 0,
+  "off_sample_items": []
+ }
+}

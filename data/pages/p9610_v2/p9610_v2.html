@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+* { margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; color: #34434f; background: #ffffff; }
+#header { position: relative; height: 79px; border-bottom: 1px solid #e8e8e8; }
+#nav { position: absolute; right: 70px; top: 16px; width: 450px; height: 48px; }
+.nav-item { position: absolute; top: 0; display: block; font-size: 14px; font-weight: bold; line-height: 48px; height: 48px; color: #34434f; }
+#nav-item-1 { left: 0; width: 60px; }
+#nav-item-2 { left: 79px; width: 100px; }
+#nav-item-3 { left: 197px; width: 40px; }
+#nav-cta { right: 0; width: 175px; height: 44px; line-height: 44px; border: 2px solid #888888; border-radius: 6px; text-align: center; }
+#content { position: relative; width: 940px; margin: 0 auto; padding-top: 60px; height: 576px; }
+#photo { float: left; width: 235px; height: 132px; background-color: #0000ff; border-radius: 6px; }
+#bio { float: left; margin-left: 60px; width: 645px; }
+#bio h1 { font-family: Georgia, serif; font-size: 42px; line-height: 50px; margin-bottom: 32px; }
+#bio p { font-size: 16px; line-height: 24px; }
+#bio h3 { font-family: Georgia, serif; font-size: 16px; line-height: 20px; margin-top: 26px; margin-bottom: 12px; }
+#bio p.fact { color: #8a9099; font-style: italic; }
+#pager { position: absolute; left: 0; top: 388px; width: 940px; height: 70px; border-top: 1px solid #ececec; }
+.pager-btn { position: absolute; top: 30px; height: 32px; line-height: 32px; border: 2px solid #888888; border-radius: 5px; font-size: 12px; font-weight: bold; text-align: center; }
+#pager-prev { right: 94px; width: 98px; }
+#pager-next { right: 0; width: 70px; }
+#cta-bar { position: relative; height: 160px; background: #3ea8f5; }
+#cta-text { position: absolute; right: 289px; top: 56px; width: 220px; text-align: right; font-family: Georgia, serif; font-size: 18px; line-height: 24px; color: #ffffff; }
+.cta-line { display: block; height: 24px; }
+#cta-btn { position: absolute; right: 70px; top: 56px; width: 175px; height: 44px; line-height: 44px; border: 2px solid #ffffff; border-radius: 6px; color: #ffffff; font-size: 14px; font-weight: bold; text-align: center; }
+#footer { position: relative; height: 150px; background: #2f4558; color: #ffffff; }
+#footer-left { position: absolute; left: 200px; top: 52px; width: 300px; height: 50px; }
+.small-label { font-size: 12px; color: #a8b3bd; line-height: 16px; height: 16px; }
+.social { position: absolute; top: 26px; display: block; font-size: 14px; line-height: 20px; height: 20px; }
+#social-facebook { left: 30px; width: 80px; }
+#social-instagram { left: 145px; width: 80px; }
+#footer-right { position: absolute; right: 70px; top: 54px; width: 400px; height: 50px; text-align: right; }
+#footer-note { font-size: 14px; line-height: 20px; height: 20px; color: #a8b3bd; margin-top: 10px; }
+#footer-note span { color: #ffffff; }
+</style>
+</head>
+<body>
+<div id="header">
+  <div id="nav">
+    <div class="nav-item" id="nav-item-1">ABOUT</div>
+    <div class="nav-item" id="nav-item-2">ARCHITECTS</div>
+    <div class="nav-item" id="nav-item-3">FAQ</div>
+    <div class="nav-item" id="nav-cta">GET MY FLOORPLAN</div>
+  </div>
+</div>
+<div id="content">
+  <div id="photo"></div>
+  <div id="bio">
+    <h1>Ivan Postolov</h1>
+    <p>My career started in computer science, where I discovered and started tinkering with architectural software. I've been hooked ever since, and have become a freelance architectural designer.</p>
+    <h3>Architecture fun fact:</h3>
+    <p class="fact">My favourite building is Burj Khalifa In Dubai, because of its unique build. The combination of steel, aluminium and glass is amazing for this wonderful tall building.</p>
+  </div>
+  <div id="pager">
+    <div class="pager-btn" id="pager-prev">PREVIOUS</div>
+    <div class="pager-btn" id="pager-next">NEXT</div>
+  </div>
+</div>
+<div id="cta-bar">
+  <div id="cta-text">
+    <div class="cta-line" id="cta-line-1">Get your own</div>
+    <div class="cta-line" id="cta-line-2">interactive floorplan:</div>
+  </div>
+  <div id="cta-btn">GET MY FLOORPLAN</div>
+</div>
+<div id="footer">
+  <div id="footer-left">
+    <div class="small-label" id="find-us-label">FIND US ON</div>
+    <div class="social" id="social-facebook">Facebook</div>
+    <div class="social" id="social-instagram">Instagram</div>
+  </div>
+  <div id="footer-right">
+    <div class="small-label" id="questions-label">QUESTIONS OR COMMENTS?</div>
+    <div id="footer-note">See our <span>FAQ</span> or email us at <span>[EMAIL REDACTED]</span></div>
+  </div>
+</div>
+</body>
+</html>

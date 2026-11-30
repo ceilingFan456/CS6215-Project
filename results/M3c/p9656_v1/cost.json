@@ -1,0 +1,14 @@
+{
+ "method": "M3c",
+ "page_id": "p9656_v1",
+ "wall_seconds": 12.3,
+ "solver_calls": 0,
+ "solver_seconds": 0,
+ "llm_calls": 1,
+ "llm_seconds": 12.3,
+ "input_tokens": 11912,
+ "output_tokens": 1079,
+ "extra": {
+  "reported": 6
+ }
+}

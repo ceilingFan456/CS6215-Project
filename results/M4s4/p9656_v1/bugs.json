@@ -1,0 +1,131 @@
+[
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p9656_v1:M4:006"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p9656_v1:M4:008"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p9656_v1:M4:009"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p9656_v1:M4:010"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-screenshot"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p9656_v1:M4:012"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "widths": [
+   320,
+   320
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320]",
+  "assertion_id": "p9656_v1:M4:013"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header-wrap"
+  ],
+  "widths": [
+   320,
+   320
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320]",
+  "assertion_id": "p9656_v1:M4:015"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "contained",
+  "elements": [
+   "header-links",
+   "header-wrap"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p9656_v1:M4:016"
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "nav-wrap"
+  ],
+  "widths": [
+   320,
+   320
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320]",
+  "assertion_id": "p9656_v1:M4:021"
+ }
+]

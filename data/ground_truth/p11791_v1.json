@@ -1,0 +1,75 @@
+[
+ {
+  "id": "p11791_v1:gold:002",
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Reference: outermost centered content container (86-1194px) holding article column and sidebar must not overflow horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1192
+   ]
+  ]
+ },
+ {
+  "id": "p11791_v1:gold:004",
+  "page_id": "p11791_v1",
+  "type": "contained",
+  "elements": [
+   "nav",
+   "header"
+  ],
+  "rationale": "Reference: nav links Home/Fitness/Nutrition/Weight Loss sit inside the header bar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    704
+   ]
+  ]
+ },
+ {
+  "id": "p11791_v1:gold:031",
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "rationale": "Reference: wide (~728px) image filling the article column must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    808
+   ]
+  ]
+ },
+ {
+  "id": "p11791_v1:gold:032",
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "rationale": "Reference: fixed-width right sidebar ends at ~1194px inside the viewport; must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1192
+   ]
+  ]
+ }
+]

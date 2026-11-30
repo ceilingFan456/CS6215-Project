@@ -1,0 +1,19 @@
+;; -*- mode: scheme -*-
+;; P5 validation: separating-axis non-overlap on border boxes vs built-in overlaps
+(define-test (sat-ab b1 b2)
+  (=> (matches b1 (id a)) (matches b2 (id b))
+      (or (<= (right b1) (left b2)) (<= (right b2) (left b1))
+          (<= (bottom b1) (top b2)) (<= (bottom b2) (top b1)))))
+
+(define-test (builtin-ab b1 b2)
+  (=> (matches b1 (id a)) (matches b2 (id b))
+      (not (overlaps b1 b2))))
+
+(define-test (sat-side-main b1 b2)
+  (=> (matches b1 (id side)) (matches b2 (id main))
+      (or (<= (right b1) (left b2)) (<= (right b2) (left b1))
+          (<= (bottom b1) (top b2)) (<= (bottom b2) (top b1)))))
+
+(define-test (builtin-side-main b1 b2)
+  (=> (matches b1 (id side)) (matches b2 (id main))
+      (not (overlaps b1 b2))))

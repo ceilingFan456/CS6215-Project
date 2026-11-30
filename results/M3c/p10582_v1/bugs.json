@@ -1,0 +1,16 @@
+[
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   320.0,
+   1079.0
+  ],
+  "method": "M3c",
+  "evidence": "Page wrapper has a fixed 1080px width and sticks out of the window horizontally on narrower windows (header, nav, content and footer are clipped at 320 and 768 px).",
+  "assertion_id": null
+ }
+]

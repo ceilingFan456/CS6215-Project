@@ -1,0 +1,29 @@
+[
+ {
+  "page": "p7853_v2",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 3532,
+   "output_tokens": 2720,
+   "seconds": 19.51
+  },
+  "stage": "accept",
+  "ok": false,
+  "accept_seconds": 22.9,
+  "errors": [
+   "    ([BLOCK :x 188 :y 937 :w 892 :h 36 :elt 58]\n     ([LINE]\n      ([TEXT :x 188 :y 1891/2 :w 2423/12 :h 19])))\n    ([BLOCK :x 188 \u001b[1;31m:y 997\u001b[0m :w 892 :h 36 :elt 59]\n     ([LINE]\n      ([TEXT :x 188 :y 994 :w 3782/15 :h 42])))\n    ([BLOCK :x 188 \u001b[1;31m:y 1047\u001b[0m :w 892 \u001b[1;31m:h 146\u001b[0m :elt 60]\n     ([BLOCK :x 204 :y 1047 :w 876 :h 73/2 :elt 61]\n      ([LINE]\n       ([TEXT :x 204 :y 1056 :w 667/6 :h 19])))\n     ([BLOCK :x 204 :y 2167/2 :w 876 :h 73/2 :elt 62]\n      ([LINE]\n       ([TEXT :x 204 :y 2185/2 :w 1418/15 :h 19])))\n     ([BLOCK :x 204 \u001b[1;31m:y 1120\u001b[0m :w 876 \u001b[1;31m:h 73/2\u001b[0m :elt 63]\n      ([LINE]\n       ([TEXT :x 204 :y 1129 :w 232/3 :h 19])))\n     ([BLOCK :x 204 \u001b[1;31m:y 2313/2\u001b[0m :w 876 \u001b[1;31m:h 73/2\u001b[0m :elt 64]\n      ([LINE]\n       ([TEXT :x 204 \u001b[1;31m:y 2331/2\u001b[0m \u001b[1;31m:w 1232/15\u001b[0m :h 19]))))\n    ([BLOCK :x 188 \u001b[1;31m:y 1213\u001b[0m :w 892 \u001b[1;31m:h 26\u001b[0m :elt 65]\n     ([LINE]\n      ([TEXT :x 188 \u001b[1;31m:y 2433/2\u001b[0m \u001b[1;31m:w 2391/10\u001b[0m :h 19])))\n    ([BLOCK :x 188 :y 1263 :w 892 :h 36 :elt 66]\n     ([LINE]\n      ([TEXT :x 188 :y 1260 :w 8281/60 :h 42])))\n    ([BLOCK :x 188 :y 1313 :w 892 :h 78 :elt 67]\n     ([LINE]\n      ([TEXT :x 188 :y 2633/2 :w 26701/30 :h 19]))\n     ([LINE]\n      ([TEXT :x 188 :y 2685/2 :w 8851/10 :h 19]))\n     ([LINE]\n      ([TEXT :x 188 :y 2737/2 :w 33677/60 :h 19])))\n    ([BLOCK :x 188 :y 1415 :w 892 :h 36 :elt 68]\n     ([LINE]\n      ([TEXT :x 188 :y 1412 :w 8647/60 :h 42])))))))\n[   0.000s] Read 1 documents with 69 elements, 176 boxes, 138 rules, and 11 fonts\n[   0.819s] Produced 7922 constraints of 70855 terms\n[   9.950s] Prepared 28103 constraints of 633179 terms\n[  11.092s] Found core with 29 constraints\nRejected."
+  ]
+ },
+ {
+  "page": "p7853_v2",
+  "attempt": 2,
+  "tokens": {
+   "input_tokens": 7498,
+   "output_tokens": 3556,
+   "seconds": 26.43
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 35.2
+ }
+]

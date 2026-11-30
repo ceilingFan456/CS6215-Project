@@ -1,0 +1,12 @@
+{
+ "status": "verified",
+ "seconds": 21.21,
+ "cex_boxes": {},
+ "view_width": null,
+ "layout_width": null,
+ "output": "[   0.000s] Read 1 documents with 54 elements, 142 boxes, 147 rules, and 11 fonts\n[   0.827s] Produced 6279 constraints of 56443 terms\n[  10.996s] Prepared 22399 constraints of 426259 terms\n[   7.597s] Found core with 0 constraints\nVerified.\n",
+ "range": [
+  1024,
+  1920
+ ]
+}

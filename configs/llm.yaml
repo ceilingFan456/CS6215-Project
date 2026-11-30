@@ -1,0 +1,12 @@
+# LLM configuration (public). NO keys, endpoints or deployment names here.
+# Credentials/endpoints come from environment variables or the git-ignored configs/llm.local.yaml:
+#   provider "anthropic": ANTHROPIC_BASE_URL (optional), ANTHROPIC_API_KEY or ANTHROPIC_AUTH_TOKEN
+#   provider "openai":    LLM_BASE_URL, LLM_API_KEY   (any OpenAI-compatible endpoint, e.g. SoCLaaS)
+# The values actually used for every reported number:
+provider: anthropic          # Anthropic Messages API (reached through the human's Copilot subscription bridge)
+model: claude-opus-5-5       # strongest available vision model; identical for generation, M3 and M4
+temperature: null      # Claude 5.x via the Messages API does not accept sampling parameters; default sampling.
+                       # Reproducibility of reported numbers comes from the committed response cache (cache/llm/).
+max_tokens: 16000
+# Per-role overrides (none used: M3 and M4 MUST share model and settings for a fair comparison)
+roles: {}

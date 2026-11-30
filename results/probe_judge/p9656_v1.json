@@ -1,0 +1,102 @@
+[
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-1",
+    "nav-item-2"
+   ]
+  },
+  "probe": [
+   "nav-item-2",
+   "nav-item-1"
+  ],
+  "solver": "cex",
+  "cex_width": 1760.0704,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-1",
+    "nav-item-2"
+   ],
+   "rationale": "The horizontal nav menu lists Home first, followed by Features, in a single row."
+  },
+  "explanation": "In the reference, nav-item-1 (Home, x 174\u2013228 at 1280 px) sits to the left of nav-item-2 (Features, x 248\u2013330), so the assertion has the element order reversed. The 1760 px rendering keeps the correct order (Home 420\u2013474, Features 494\u2013576) and shows no defect."
+ },
+ {
+  "original": {
+   "type": "above",
+   "elements": [
+    "header-wrap",
+    "nav-wrap"
+   ]
+  },
+  "probe": [
+   "nav-wrap",
+   "header-wrap"
+  ],
+  "solver": "cex",
+  "cex_width": 1041.38148,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "above",
+   "elements": [
+    "header-wrap",
+    "nav-wrap"
+   ],
+   "rationale": "The dark header band with the logo and links comes first, and the grey navigation bar follows directly beneath it."
+  },
+  "explanation": "In the reference at 1280 px, header-wrap (0\u2013124) sits above nav-wrap (124\u2013170), so the relation has its element order reversed. The implementation at 1041 px matches the reference exactly, so nothing is broken."
+ },
+ {
+  "original": {
+   "type": "contained",
+   "elements": [
+    "nav-item-1",
+    "nav-wrap"
+   ]
+  },
+  "probe": [
+   "nav-wrap",
+   "nav-item-1"
+  ],
+  "solver": "cex",
+  "cex_width": 1294.66308,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "contained",
+   "elements": [
+    "nav-item-1",
+    "nav-wrap"
+   ],
+   "rationale": "The first nav item ('Home') is drawn inside the full-width grey navigation bar and should stay within it at all widths."
+  },
+  "explanation": "The relation has the elements reversed: nav-wrap is the full-width navigation bar and nav-item-1 is a small link inside it, so nav-wrap can never lie inside nav-item-1. The reference at 1280 px already shows nav-item-1 [174\u2013228] sitting within nav-wrap [0\u20131268]."
+ },
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-2",
+    "nav-item-3"
+   ]
+  },
+  "probe": [
+   "nav-item-3",
+   "nav-item-2"
+  ],
+  "solver": "cex",
+  "cex_width": 1113.696,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-2",
+    "nav-item-3"
+   ],
+   "rationale": "The nav menu is a single horizontal row in which Features precedes Supported software."
+  },
+  "explanation": "In the reference, nav-item-2 (Features, 248\u2013330 at 1280 px) sits left of nav-item-3 (Supported software, 350\u2013532), so the relation has the element order reversed. It is violated even in the reference, and the implementation's nav order at 1113 px matches the design."
+ }
+]

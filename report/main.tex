@@ -1,0 +1,91 @@
+\documentclass[sigconf]{acmart}
+
+%% ---- Front-matter settings: no ACM copyright / reference blocks ----
+\settopmatter{printacmref=false}
+\setcopyright{none}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\acmConference[CS6215 Course Project]{CS6215 Course Project}{Fall 2026}{National University of Singapore}
+\acmYear{2026}
+\acmDOI{}
+\acmISBN{}
+
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc,fit,backgrounds}
+\usepackage{listings}
+\usepackage{xspace}
+\usepackage{enumitem}
+\setlength{\emergencystretch}{2em}
+
+%% ---- Draft macros ----
+\newcommand{\TODO}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\tbd}{\textcolor{red}{??}}   % placeholder for a single table cell
+
+%% ---- Result numbers (auto-generated; regenerate with scripts/make_macros.py) ----
+\input{../results/tables/numbers.tex}
+% Gold-review switch: set to \goldreviewedtrue after the student has reviewed the test-page gold relations
+% (review/*.md -> scripts/regen_after_review.sh). Default = honest "not yet reviewed" wording.
+\newif\ifgoldreviewed
+\goldreviewedtrue
+\newcommand{\goldstatus}{\ifgoldreviewed drafted by agents; the student reviewed every gold relation that enters the metrics, i.e.\ all \numReviewGtTotal{} ground-truth bugs, in a review interface showing the reference, the element ids and screenshots at a violating width, and kept \numReviewKept{} of them unchanged (\numReviewDeleted{} deleted, \numReviewCorrected{} corrected, \numReviewAdded{} added); non-violated gold relations and possible omissions were not reviewed individually (Section~\ref{sec:limitations})\else drafted by agents and not yet reviewed by a human (Section~\ref{sec:limitations})\fi}
+\newcommand{\missingnum}[1]{\textcolor{red}{\textbf{[#1?]}}}
+
+%% ---- Run-in paragraph heading without indentation (used everywhere for consistency) ----
+\newcommand{\para}[1]{\par\smallskip\noindent\textbf{#1}\ }
+
+%% ---- Notation ----
+% Report names differ from the code names: report M1=code M1 (symbolic), M2=code M3 (LLM only),
+% M3=code M4 (hybrid), M4=code M2 (solver + ground-truth rules), M3-nr=code M4nr, M2+=code M3c, M3-4w=code M4s4.
+\newcommand{\vizassert}{VizAssert\xspace}
+\newcommand{\cassius}{Cassius\xspace}
+\newcommand{\Mone}{M1\xspace}
+\newcommand{\Mtwo}{M4\xspace}
+\newcommand{\Mthree}{M2\xspace}
+\newcommand{\Mfour}{M3\xspace}
+\newcommand{\Mfournr}{M3-nr\xspace}
+\newcommand{\Mthreec}{M2+\xspace}
+\newcommand{\Mfoursfour}{M3-4w\xspace}
+\newcommand{\llm}{\mbox{\texttt{claude-opus-5-5}}\xspace}
+\newcommand{\rel}[1]{\texttt{#1}}
+\newcommand{\eid}[1]{\texttt{\##1}}
+\newcommand{\TOL}{\tau}
+
+\lstdefinelanguage{vizassert}{
+  morekeywords={define-test,matches,id,or,and,not,=>,let},
+  sensitive=true,
+  morecomment=[l]{;},
+}
+\lstset{basicstyle=\ttfamily\small,columns=fullflexible,keepspaces=true,
+  keywordstyle=\bfseries,commentstyle=\itshape\color{gray},
+  frame=tb,framesep=2pt,xleftmargin=2pt,aboveskip=4pt,belowskip=4pt,
+  showstringspaces=false}
+
+\AtBeginDocument{\hypersetup{urlcolor=blue}}
+
+\begin{document}
+
+\title[CS6215 Project: Testing Coding-Agent-Generated Web Pages]{CS6215 Course Project Report}
+\subtitle{Testing Coding-Agent-Generated Web Pages with a Symbolic Baseline and an LLM-Based Hybrid Approach}
+
+\author{Huang Qiming}
+\affiliation{%
+  \department{Student ID: A0180073M}
+  \institution{National University of Singapore}
+  \country{Singapore}}
+
+\input{sections/abstract}
+
+\maketitle
+
+\input{sections/introduction}
+\input{sections/preliminaries}
+\input{sections/approach}
+\input{sections/evaluation}
+\input{sections/conclusion}
+\input{sections/ai_usage}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\input{sections/appendix}
+
+\end{document}

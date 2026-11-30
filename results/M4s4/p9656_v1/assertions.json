@@ -1,0 +1,433 @@
+[
+ {
+  "type": "above",
+  "elements": [
+   "header-wrap",
+   "nav-wrap"
+  ],
+  "rationale": "Dark header band sits directly above the grey nav bar",
+  "id": "p9656_v1:M4:000",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav-wrap",
+   "hero"
+  ],
+  "rationale": "Nav bar precedes the hero section",
+  "id": "p9656_v1:M4:001",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "hero",
+   "content"
+  ],
+  "rationale": "Hero is above the Features/Supported programs section",
+  "id": "p9656_v1:M4:002",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "content",
+   "footer-wrap"
+  ],
+  "rationale": "Content columns sit above the footer",
+  "id": "p9656_v1:M4:003",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "footer-bar",
+   "footer-bottom"
+  ],
+  "rationale": "Footer link bar is above the copyright line",
+  "id": "p9656_v1:M4:004",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "header-wrap"
+  ],
+  "rationale": "Full-width header band must not overflow the window",
+  "id": "p9656_v1:M4:005",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Centered fixed-width header must fit the window",
+  "id": "p9656_v1:M4:006",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "nav-wrap"
+  ],
+  "rationale": "Full-width nav bar must not overflow",
+  "id": "p9656_v1:M4:007",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "rationale": "Centered nav container must fit the window",
+  "id": "p9656_v1:M4:008",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "hero"
+  ],
+  "rationale": "Hero section must fit the window",
+  "id": "p9656_v1:M4:009",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "rationale": "Main content must fit the window",
+  "id": "p9656_v1:M4:010",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "footer-wrap"
+  ],
+  "rationale": "Footer must fit the window",
+  "id": "p9656_v1:M4:011",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "hero-screenshot"
+  ],
+  "rationale": "Fixed-size screenshot box must not cause horizontal scroll",
+  "id": "p9656_v1:M4:012",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "rationale": "Fixed-size hero image must not cause horizontal scroll",
+  "id": "p9656_v1:M4:013",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "header-links"
+  ],
+  "rationale": "Logo at left and Download/Order links at bottom right do not collide",
+  "id": "p9656_v1:M4:014",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header-wrap"
+  ],
+  "rationale": "Logo is drawn inside the dark header band",
+  "id": "p9656_v1:M4:015",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "header-links",
+   "header-wrap"
+  ],
+  "rationale": "Header links are drawn inside the dark header band",
+  "id": "p9656_v1:M4:016",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Home and Features are separate nav items",
+  "id": "p9656_v1:M4:017",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Features and Supported software are separate nav items",
+  "id": "p9656_v1:M4:018",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Supported software and Screenshots are separate nav items",
+  "id": "p9656_v1:M4:019",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "nav-item-1",
+   "nav-wrap"
+  ],
+  "rationale": "Nav items drawn inside the grey nav bar",
+  "id": "p9656_v1:M4:020",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "nav-wrap"
+  ],
+  "rationale": "Last nav item drawn inside the grey nav bar",
+  "id": "p9656_v1:M4:021",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Nav items laid out horizontally on desktop",
+  "id": "p9656_v1:M4:022",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Nav items laid out horizontally on desktop",
+  "id": "p9656_v1:M4:023",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Nav items laid out horizontally on desktop",
+  "id": "p9656_v1:M4:024",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "hero-left",
+   "hero-right"
+  ],
+  "rationale": "Hero text column and screenshot do not overlap",
+  "id": "p9656_v1:M4:025",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "hero-left",
+   "hero-right"
+  ],
+  "rationale": "Hero text on left, screenshot on right on desktop",
+  "id": "p9656_v1:M4:026",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "hero-left",
+   "hero-right"
+  ],
+  "rationale": "Hero columns share the same row",
+  "id": "p9656_v1:M4:027",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "hero-text",
+   "hero-image"
+  ],
+  "rationale": "Intro text above the image",
+  "id": "p9656_v1:M4:028",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "hero-image",
+   "hero-links"
+  ],
+  "rationale": "Image above Try it out/Buy now links",
+  "id": "p9656_v1:M4:029",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Features and Supported programs columns do not overlap",
+  "id": "p9656_v1:M4:030",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Two side-by-side columns on desktop",
+  "id": "p9656_v1:M4:031",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Columns start on the same row",
+  "id": "p9656_v1:M4:032",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "equal_width",
+  "elements": [
+   "features",
+   "programs"
+  ],
+  "rationale": "Both columns have equal width",
+  "id": "p9656_v1:M4:033",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "features-title",
+   "features-link"
+  ],
+  "rationale": "Title and All features link sit side by side",
+  "id": "p9656_v1:M4:034",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "programs-title",
+   "programs-link"
+  ],
+  "rationale": "Title and View all link sit side by side",
+  "id": "p9656_v1:M4:035",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "features-head",
+   "features-list"
+  ],
+  "rationale": "Header with divider above the feature list",
+  "id": "p9656_v1:M4:036",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "programs-head",
+   "programs-list"
+  ],
+  "rationale": "Header with divider above the program list",
+  "id": "p9656_v1:M4:037",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "footer-links",
+   "footer-top"
+  ],
+  "rationale": "Footer links and Top link do not collide",
+  "id": "p9656_v1:M4:038",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "footer-top",
+   "footer-bar"
+  ],
+  "rationale": "Top link drawn inside the footer bar",
+  "id": "p9656_v1:M4:039",
+  "page_id": "p9656_v1",
+  "source": "M4"
+ }
+]

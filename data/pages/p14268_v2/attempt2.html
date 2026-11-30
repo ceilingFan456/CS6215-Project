@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body { margin: 0; padding: 0; font-family: Arial, sans-serif; background: #f1f1f1; }
+#topbar { position: relative; height: 48px; background: #003366; text-align: center; }
+#nav { padding-top: 15px; height: 33px; }
+.nav-item { display: inline-block; color: #d6dfe9; font-size: 14px; margin: 0 16px; line-height: 18px; }
+#header { position: relative; height: 341px; background: #003366; }
+#logo { position: absolute; left: 88px; top: 47px; width: 420px; height: 235px; background-color: #0000ff; }
+#social { position: absolute; left: 1068px; top: 59px; width: 120px; height: 28px; }
+.social-icon { position: absolute; top: 0; width: 28px; height: 28px; background: #76ad5b; }
+#social-1 { left: 0; }
+#social-2 { left: 41px; }
+#social-3 { left: 83px; }
+#cta { position: relative; height: 193px; background: #f1f1f1; }
+#cta-heading { position: absolute; left: 224px; top: 63px; width: 660px; height: 60px; font-family: Georgia, serif; font-weight: normal; font-size: 40px; line-height: 60px; color: #444444; margin: 0; }
+#visit-btn { position: absolute; left: 913px; top: 64px; width: 142px; height: 65px; background: #76ad5b; color: #ffffff; font-weight: bold; font-size: 24px; line-height: 65px; text-align: center; }
+#features { position: relative; height: 432px; }
+#feature-panel { position: absolute; left: 0; top: 0; width: 512px; height: 432px; background: #76ad5b; }
+#feature-image { position: absolute; left: 512px; top: 0; width: 768px; height: 432px; background-color: #0000ff; }
+.feature { position: absolute; width: 160px; height: 90px; text-align: center; color: #ffffff; font-weight: bold; font-size: 14px; }
+.feature-icon { width: 24px; height: 38px; margin: 0 auto 14px auto; border: 2px solid #c8dcbc; }
+.feature-label { line-height: 18px; height: 18px; }
+#feature-1 { left: 80px; top: 120px; }
+#feature-2 { left: 272px; top: 120px; }
+#feature-3 { left: 80px; top: 238px; }
+#feature-4 { left: 272px; top: 238px; }
+#gatherings { position: relative; height: 394px; background: #0a2c5e; text-align: center; color: #ffffff; }
+#gatherings-title { position: absolute; left: 0; top: 92px; width: 100%; height: 36px; font-size: 26px; font-weight: bold; line-height: 36px; margin: 0; }
+.divider { position: absolute; left: 612px; width: 56px; height: 14px; background: #4d88bf; }
+#divider-1 { top: 152px; }
+.gathering { position: absolute; top: 205px; width: 258px; height: 110px; }
+#gathering-1 { left: 143px; }
+#gathering-2 { left: 511px; }
+#gathering-3 { left: 879px; }
+.g-time { margin: 0; font-size: 14px; line-height: 22px; height: 54px; }
+.g-btn { width: 256px; height: 54px; border: 1px solid #ffffff; background: #2e4d76; font-weight: bold; font-size: 15px; line-height: 54px; }
+#resources { position: relative; height: 200px; background: #f1f1f1; text-align: center; }
+#resources-title { position: absolute; left: 0; top: 92px; width: 100%; height: 36px; font-size: 26px; font-weight: bold; line-height: 36px; margin: 0; color: #111111; }
+#divider-2 { top: 152px; }
+</style>
+</head>
+<body>
+<div id="topbar">
+  <div id="nav">
+    <div class="nav-item" id="nav-item-1">I'M NEW</div>
+    <div class="nav-item" id="nav-item-2">ABOUT US</div>
+    <div class="nav-item" id="nav-item-3">MEMBERS</div>
+    <div class="nav-item" id="nav-item-4">GET CONNECTED</div>
+  </div>
+</div>
+<div id="header">
+  <div id="logo"></div>
+  <div id="social">
+    <div class="social-icon" id="social-1"></div>
+    <div class="social-icon" id="social-2"></div>
+    <div class="social-icon" id="social-3"></div>
+  </div>
+</div>
+<div id="cta">
+  <h2 id="cta-heading">COME WORSHIP CHRIST WITH US</h2>
+  <div id="visit-btn">VISIT</div>
+</div>
+<div id="features">
+  <div id="feature-panel">
+    <div class="feature" id="feature-1"><div class="feature-icon" id="feature-icon-1"></div><div class="feature-label">THE GOOD NEWS</div></div>
+    <div class="feature" id="feature-2"><div class="feature-icon" id="feature-icon-2"></div><div class="feature-label">LIVESTREAM</div></div>
+    <div class="feature" id="feature-3"><div class="feature-icon" id="feature-icon-3"></div><div class="feature-label">CONNECT</div></div>
+    <div class="feature" id="feature-4"><div class="feature-icon" id="feature-icon-4"></div><div class="feature-label">SERMONS</div></div>
+  </div>
+  <div id="feature-image"></div>
+</div>
+<div id="gatherings">
+  <h2 id="gatherings-title">Our Gatherings</h2>
+  <div class="divider" id="divider-1"></div>
+  <div class="gathering" id="gathering-1"><div class="g-time">Sundays at 9:30 a.m.</div><div class="g-btn" id="btn-sunday-school">SUNDAY SCHOOL</div></div>
+  <div class="gathering" id="gathering-2"><div class="g-time">Sundays at 10:30 a.m.</div><div class="g-btn" id="btn-morning-worship">MORNING WORSHIP</div></div>
+  <div class="gathering" id="gathering-3"><div class="g-time">Sundays at 5:30 p.m.</div><div class="g-btn" id="btn-evening-gathering">EVENING GATHERING</div></div>
+</div>
+<div id="resources">
+  <h2 id="resources-title">Recommended Resources</h2>
+  <div class="divider" id="divider-2"></div>
+</div>
+</body>
+</html>

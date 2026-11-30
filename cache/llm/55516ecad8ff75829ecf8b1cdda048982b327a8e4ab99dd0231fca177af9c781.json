@@ -1,0 +1,29 @@
+{
+ "tag": "generate:p9951_v1:1",
+ "provider": "anthropic",
+ "model": "claude-opus-5-5",
+ "temperature": null,
+ "max_tokens": 16000,
+ "system": null,
+ "request": [
+  {
+   "content": [
+    {
+     "text": "You are a front-end developer. Re-create the web page shown in the screenshot as a single, self-contained HTML file.\nThe screenshot was taken in a browser window 1280 px wide. Blue rectangles in the screenshot are image placeholders.\n\nHard technical constraints (the page will be analysed by a formal CSS 2.1 layout verifier that supports only this fragment):\n- One HTML file with a single `<style>` element in `<head>`. No JavaScript, no external resources, no web fonts (use `font-family: Arial, sans-serif` or `Georgia, serif`).\n- Units: only `px` and `%`. No `em`, `rem`, `vh`, `vw`, `calc()`, `min()/max()/clamp()`, CSS variables or `@media`/`@import`/`@font-face`.\n- `display` may only be `block`, `inline`, `inline-block` or `none`. No flexbox, grid, tables or CSS columns.\n- Layout tools you may use: normal flow, `float`/`clear`, `position: static | relative | absolute`, margins (incl. `auto`), padding, borders, `width`/`height`/`min-width`/`max-width` in px or %, `text-align`, `line-height`, `font-size` in px, colors.\n- No `transform`, `transition`, `animation`, `position: fixed/sticky`.\n- Do not use `<img>`, `<svg>`, `<table>`, `<input>`, `<button>`, `<textarea>`, `<select>`, `<iframe>`. Draw images as `<div>`s with a solid `background-color: #0000ff` and an explicit width and height; draw form fields and buttons as styled `<div>`s.\n\nStructure requirements:\n- Give every layout element a unique, meaningful `id` (lower-case, letters/digits/hyphens, e.g. `header`, `logo`, `nav`, `nav-item-2`, `sidebar`, `main`, `card-3`, `footer`). \"Layout element\" = any container, column, bar, card, image placeholder, button, or navigation item, i.e. every block or inline-block box that participates in the page layout. Plain text tags inside them (p, h1\u2013h6, span, a inside a paragraph) do not need ids.\n- Keep the visible text short but representative (you may shorten long paragraphs to 1\u20133 sentences), and reproduce at most the first ~1600 px of the page height.\n\nReproduce the layout of the screenshot as faithfully as you can at 1280 px. Return only the HTML in one ```html fenced block.\n",
+     "type": "text"
+    },
+    {
+     "sha256": "adb5cff04c761875a9e2d5bc9cd42a1d875a16aa0329e4609adca0c0aec8198e",
+     "type": "image"
+    }
+   ],
+   "role": "user"
+  }
+ ],
+ "text": "```html\n<!DOCTYPE html>\n<html>\n<head>\n<style>\nbody { margin: 0; padding: 0; font-family: Arial, sans-serif; color: #333333; background: #ffffff; }\n#page { position: relative; width: 800px; margin: 0 auto; padding-top: 20px; height: 690px; }\n#sidebar { float: left; width: 200px; margin-left: 0; text-align: center; }\n#site-title { font-size: 32px; font-weight: bold; line-height: 40px; margin: 0; }\n#site-sub { font-size: 25px; line-height: 30px; margin: 0; }\n#site-type { font-size: 25px; line-height: 30px; margin: 28px 0 0 0; }\n#main { float: left; width: 554px; margin-left: 40px; }\n#intro { font-size: 20px; line-height: 35px; margin: 4px 0 0 0; }\n#map-frame { width: 552px; height: 276px; margin-top: 19px; border: 1px solid #77775f; background: #e3e2de; position: relative; }\n#map-image { position: absolute; left: 69px; top: 35px; width: 414px; height: 207px; background-color: #0000ff; }\n#contact { margin-top: 128px; font-size: 16px; line-height: 28px; }\n#contact p { margin: 0; }\n#notes { margin-top: 16px; font-size: 12px; line-height: 21px; color: #888888; }\n#notes p { margin: 0; }\n#copyright { position: absolute; left: 4px; top: 674px; font-size: 14px; line-height: 20px; }\n</style>\n</head>\n<body>\n<div id=\"page\">\n  <div id=\"sidebar\">\n    <h1 id=\"site-title\">Stream Farm</h1>\n    <p id=\"site-sub\">Dallington</p>\n    <p id=\"site-type\">Bed &amp; Breakfast</p>\n  </div>\n  <div id=\"main\">\n    <p id=\"intro\">Stream Farm is situated near the village of Dallington, mid way between Heathfield and Battle off the B2096. Detailed directions are available when booking.</p>\n    <div id=\"map-frame\">\n      <div id=\"map-image\"></div>\n    </div>\n    <div id=\"contact\">\n      <p>Stream Farm, Dallington, Near Heathfield</p>\n      <p>[PHONE REDACTED] &nbsp;&middot;&nbsp; [EMAIL REDACTED]</p>\n    </div>\n    <div id=\"notes\">\n      <p>Our site uses cookies. Find out how to manage your cookies at AllAboutCookies.co.uk .</p>\n      <p>https://www.streamfarmdallington.co.uk/location/</p>\n      <p>Last updated: Tuesday, 15th February 2022</p>\n    </div>\n  </div>\n  <div id=\"copyright\">&copy; 2013-2023 Stream Farm</div>\n</div>\n</body>\n</html>\n```",
+ "usage": {
+  "input_tokens": 2046,
+  "output_tokens": 989,
+  "seconds": 8.14
+ }
+}

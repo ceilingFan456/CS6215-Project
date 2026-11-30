@@ -1,0 +1,11 @@
+{
+ "status": "counterexample",
+ "seconds": 2.79,
+ "view_width": 436.01638333333335,
+ "layout_width": 424.01638333333335,
+ "output": "([VIEW :x 0 :y 0 :w 436.01638333333335 :h 800]\n ([BLOCK :elt 0 :x 0 :y 0 :w 424.01638333333335 :h 200]\n  ([BLOCK :elt 3 :x 0 :y 0 :w 424.01638333333335 :h 200]\n   ([BLOCK :elt 4 :x 0 :y 0 :w 300 :h 200 \u001b[1;31m:cex b1\u001b[0m]\n    ([LINE :x 0 :y 0 :w 300 :h 23]\n     ([TEXT :w 58.55 :x 0 :y 0 :h 23])))\n   ([BLOCK :elt 5 :x 169.60655333333332 :y 0 :w 254.40983 :h 200 \u001b[1;31m:cex b2\u001b[0m]\n    ([LINE :x 300 :y 0 :w 124.01638333333334 :h 23]\n     ([TEXT :w 101.16666666666667 :x 300 :y 0 :h 23]))))))\n\n\nConfiguration:\n\t:matched:\ttrue\n\t:w:\t436.01638333333335\n\t:h:\t800\n\t:fs:\t16\n\t:fsm:\t12\n\t:scrollw:\t12\n[   0.000s] Read 1 documents with 6 elements, 9 boxes, 112 rules, and 1 fonts\n[   0.321s] Produced 1568 constraints of 21407 terms\n[   0.722s] Prepared 2814 constraints of 53048 terms\n[   0.741s] Found model with 20 variables\nCounterexample found to (forall (b1 b2) (=> (matches b1 (id side)) (matches b2 (id main)) (<= (bottom b1) (+ (top b2) 1))))!\n",
+ "range": [
+  320,
+  1920
+ ]
+}

@@ -1,0 +1,14 @@
+[
+ {
+  "page": "p7_v2",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 3532,
+   "output_tokens": 2657,
+   "seconds": 19.27
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 23.4
+ }
+]

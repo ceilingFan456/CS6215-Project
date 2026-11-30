@@ -1,0 +1,44 @@
+[
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   320.0,
+   1079.0
+  ],
+  "method": "M3",
+  "evidence": "Page has a fixed ~1080px width and forces horizontal scrolling on narrower windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "widths": [
+   320.0,
+   1055.0
+  ],
+  "method": "M3",
+  "evidence": "Sidebar stays at a fixed position to the right of main and sticks out of the window on narrow viewports.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "search"
+  ],
+  "widths": [
+   320.0,
+   1072.0
+  ],
+  "method": "M3",
+  "evidence": "Search box at the right end of the fixed-width nav is pushed outside the window on narrow viewports.",
+  "assertion_id": null
+ }
+]

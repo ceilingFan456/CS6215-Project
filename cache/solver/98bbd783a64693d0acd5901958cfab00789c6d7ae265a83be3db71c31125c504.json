@@ -1,0 +1,11 @@
+{
+ "status": "verified",
+ "seconds": 29.15,
+ "view_width": null,
+ "layout_width": null,
+ "output": "[   0.000s] Read 1 documents with 57 elements, 126 boxes, 138 rules, and 10 fonts\n[   0.822s] Produced 6327 constraints of 58141 terms\n[  11.779s] Prepared 21994 constraints of 467663 terms\n[  15.506s] Found core with 4 constraints\nVerified.\n",
+ "range": [
+  320,
+  1920
+ ]
+}

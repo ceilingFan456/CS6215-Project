@@ -1,0 +1,73 @@
+[
+ {
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   320.0,
+   873.0
+  ],
+  "method": "M3",
+  "evidence": "Logo keeps a fixed 418px left offset with 444px width, so its right edge (862px) sticks out of narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p12024_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "widths": [
+   320.0,
+   873.0
+  ],
+  "method": "M3",
+  "evidence": "The header shrinks to the window width but the fixed-position logo extends past its right edge.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "wrapper"
+  ],
+  "widths": [
+   320.0,
+   1211.0
+  ],
+  "method": "M3",
+  "evidence": "Wrapper has a fixed 1200px width and overflows the window horizontally below about 1212px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320.0,
+   1211.0
+  ],
+  "method": "M3",
+  "evidence": "Main column (900px wide, starting 300px right of the wrapper's left edge) extends beyond the window on narrower widths.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "slider"
+  ],
+  "widths": [
+   320.0,
+   1211.0
+  ],
+  "method": "M3",
+  "evidence": "The 900px slider is cut off at the right edge of the window at 768 and 320 px.",
+  "assertion_id": null
+ }
+]

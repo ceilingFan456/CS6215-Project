@@ -1,0 +1,142 @@
+[
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   320.0,
+   1079.0
+  ],
+  "method": "M3",
+  "evidence": "Page is fixed at 1080px wide and overflows the window on narrower viewports instead of shrinking.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   320.0,
+   1079.0
+  ],
+  "method": "M3",
+  "evidence": "Header keeps the full 1080px width and sticks out of narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   320.0,
+   1079.0
+  ],
+  "method": "M3",
+  "evidence": "Nav bar is 1080px wide and overflows narrow windows; the search box is cut off at 768/320.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "search"
+  ],
+  "widths": [
+   320.0,
+   1071.0
+  ],
+  "method": "M3",
+  "evidence": "Search box sits at the right end of the fixed-width nav and lies outside the window below ~1072px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "widths": [
+   320.0,
+   1079.0
+  ],
+  "method": "M3",
+  "evidence": "Content area is fixed-width and overflows the window.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "widths": [
+   320.0,
+   1054.0
+  ],
+  "method": "M3",
+  "evidence": "Sidebar stays to the right of a fixed-width main column and is pushed off-screen (cut off at 768).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320.0,
+   702.0
+  ],
+  "method": "M3",
+  "evidence": "Main column keeps its 678px width and is cut off at 320px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "post-1"
+  ],
+  "widths": [
+   320.0,
+   702.0
+  ],
+  "method": "M3",
+  "evidence": "Post box keeps its fixed width and overflows small windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "site-title"
+  ],
+  "widths": [
+   320.0,
+   459.0
+  ],
+  "method": "M3",
+  "evidence": "Site title is cut off at the right edge of narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer"
+  ],
+  "widths": [
+   320.0,
+   1079.0
+  ],
+  "method": "M3",
+  "evidence": "Footer is 1080px wide and overflows narrow windows; its text is not visible at 768/320.",
+  "assertion_id": null
+ }
+]

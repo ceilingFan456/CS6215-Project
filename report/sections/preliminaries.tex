@@ -1,0 +1,31 @@
+\section{Preliminaries}
+\label{sec:prelim}
+
+This section explains the two existing approaches that this project compares and why neither is enough on its own.
+
+\subsection{Symbolic Baseline: VizAssert}
+\label{sec:vizassert}
+
+\para{How it works.} VizAssert~\cite{panchekha2018vizassert} is built on Cassius~\cite{panchekha2016cassius}, a formal model of CSS~2.1 page layout~\cite{css21}. Cassius takes a page as captured from a browser (the DOM tree, the CSS rules and the boxes the browser drew) and turns the browser's layout algorithm into logical constraints for the Z3 solver~\cite{demoura2008z3}. The window width is a \emph{variable}, so one formula describes the page at every width at once. A VizAssert \emph{assertion} is a formula over boxes, for example ``every box ends before the right edge of the window''. VizAssert asks Z3 one question: is there a width in the range where the layout is valid but the assertion is false? If not, the assertion is proved for all widths. If yes, Z3 returns a \emph{counterexample}: one concrete width and the box positions at that width. Listing~\ref{lst:sat} shows a rule in VizAssert's language.
+
+\begin{lstlisting}[language=vizassert,float=t,caption={A VizAssert test: boxes \texttt{a} and \texttt{b} must not overlap (they must be separated left/right or top/bottom).},label=lst:sat]
+(define-test (no-overlap b1 b2)
+  (=> (matches b1 (id a))
+      (matches b2 (id b))
+      (or (<= (right b1) (left b2))
+          (<= (right b2) (left b1))
+          (<= (bottom b1) (top b2))
+          (<= (bottom b2) (top b1)))))
+\end{lstlisting}
+
+\para{Making it run.} The tool is from 2018. I pinned an old Z3 version (4.8.8) and wrote three small compatibility patches that do not change the analysis. I also hit two problems. First, on tiny test pages, the built-in \texttt{overlaps} predicate missed a 50\,px overlap of two boxes, so I wrote non-overlap myself as in Listing~\ref{lst:sat}. Second, in an earlier exploratory session, Cassius reported ``verified'' for wrong layouts on flexbox pages, because it does not model flexbox or grid. So all pages in this study use only CSS~2.1.
+
+\para{Limits.} VizAssert does not know the design. Someone must write the rules, and generic rules flag every element that overflows, including many that the design does not care about. It only covers old CSS, while real pages use flexbox and grid. Its formal model can differ from the browser, so a counterexample may not happen in a real browser. Finally, it is slow: a query takes about a minute and returns at most one counterexample.
+
+\subsection{LLM-Only Baseline}
+
+\para{How it works.} A vision LLM gets the design screenshot, screenshots of the generated page at four widths (320, 768, 1280 and 1920\,px) and a list of the page's elements (id, parent, position). It is asked to list broken layout rules and the widths where they break. This is how an LLM is commonly used as a judge of generated pages. Here it is the same model as in the hybrid method, so both methods see the same design.
+
+\para{Limits.} The LLM only sees the sampled widths, so a bug that appears between two screenshots is invisible to it. Its answers come with no proof, cannot be checked, and may change for the same input. They are also often vague: the LLM sees the problem but names the wrong element or the wrong kind of rule, which makes its reports hard to act on.
+
+The two baselines fail in opposite ways: VizAssert gives proofs but has no design knowledge, and the LLM has design knowledge but gives no proofs. The approach in Section~\ref{sec:approach} combines them.

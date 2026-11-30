@@ -1,0 +1,69 @@
+\section{Evaluation}
+\label{sec:eval}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/results.pdf}
+\caption{Main results on the 6 test pages (\numTestGT{} ground-truth bugs). (a) Precision, recall and F1. (b) For each method: correct reports (green), false alarms (red) and missed bugs (gray, to the left of 0). \Mtwo uses the ground-truth rules and is only a reference.}
+\Description{Left: grouped bars of precision, recall and F1 for M1, M2, M3 and M4. Right: horizontal stacked bars with correct reports, false alarms and missed bugs per method. M1 has 160 false alarms.}
+\label{fig:results}
+\end{figure*}
+
+Figure~\ref{fig:results} shows the main results. The hybrid \Mfour has the best precision, recall and F1 of the three methods. The rest of this section explains the setup and where the differences come from.
+
+\subsection{Setup}
+
+\para{Designs.} The designs are reference screenshots from Design2Code~\cite{si2025design2code}, a public screenshot-to-code benchmark of real web pages. It is a natural choice because turning a screenshot into a page is a standard coding-agent task. I picked 16 designs in three layout types that often break when the window gets narrower: a sidebar next to the content, a grid of cards, and a navigation bar above several columns of content.
+
+\para{Generated pages.} \llm{} rebuilt each design twice, as an agent would. Because VizAssert only supports CSS~2.1, the prompt allows only that subset (no flexbox, grid or media queries). A page is kept only if Cassius accepts it, that is, its formal model reproduces Firefox's layout. \numPrePassThree{} of \numPreGen{} pages passed within three attempts (\numPrePassOne{} at the first attempt). Before looking at any results, I took the first two passing pages of each layout type: 2 pages for developing the method and 6 for testing, each from a different design (Table~\ref{tab:subjects} in the appendix).
+
+\para{Ground truth.} For each page, AI agents listed the rules the \emph{design} intends (31--60 per page), using the vocabulary of Table~\ref{tab:dsl}. Firefox then rendered every page at 201 widths (320 to 1920\,px, step 8\,px). A ground-truth rule that Firefox shows broken at some width is a \emph{ground-truth bug}. I reviewed all \numReviewGtTotal{} ground-truth bugs of the test pages with a small review tool (design, element ids, screenshot at the broken width) and kept all of them.
+
+\para{Metric.} A reported bug is correct if it names the same page, rule and elements as a ground-truth bug and its width (or width range) overlaps the broken range ($\pm$16\,px). A report that matches no ground-truth bug is a false alarm, and a ground-truth bug that no report matches is a missed bug. I report precision, recall and F1.
+
+\para{Methods.} \Mone, \Mthree and \Mfour are as in Figure~\ref{fig:pipelines}. \Mone checks every element with an id: it stays in the window, stays inside its nearest ancestor with an id, and does not overlap its siblings. As a reference point, \Mtwo runs the same solver with the ground-truth rules themselves. It shows how well the solver does when the rules are perfect. \Mthree and \Mfour use the same LLM.
+
+\subsection{Results}
+
+\para{The hybrid is the best of the three, and each method fails in a different way.} The symbolic baseline finds most bugs but buries them in false alarms. The LLM judge knows the design but often names the wrong rule and gives no proof. The hybrid has the best precision and recall, and each of its reports comes with a counterexample width confirmed in Firefox. Its main weakness is that it misses bugs for which it wrote no rule. Table~\ref{tab:compare} in the appendix summarizes these trade-offs.
+
+\para{Page-specific rules give the same recall as generic rules, with far fewer false alarms.} \Mfour finds \numTestMfourTP{} of the \numTestGT{} bugs and \Mone finds \numTestMoneTP{}, but \Mone also raises \numTestMoneFP{} false alarms against \Mfour's \numTestMfourFP{} (Figure~\ref{fig:results}b). \Mone's alarms are mostly real overflows (\numTestMonePorcPct{} of them happen in Firefox). The problem is that one fixed-width wrapper makes all of its children overflow too: on one page, two wrappers made 43 elements overflow, \Mone reported all 43, and only 3 of them were ground-truth bugs. With perfect rules (\Mtwo), the solver reaches F1 \numTestMtwoF{}, so the choice of rules matters most.
+
+\para{Why page-specific rules work better.} Figure~\ref{fig:rules} compares the two rule sets. The generic rules of \Mone are many (753 on the six test pages) and use only three kinds, and only 13\% of them are rules that the design actually intends. The LLM writes fewer rules (232) but uses all seven kinds in roughly the same mix as the ground truth, and 84\% of them match a ground-truth rule. In other words, the LLM spends the solver's time on the relations the design cares about. (The ground-truth rules were drafted by agents of the same model family, which may make this overlap look higher.)
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/rules.pdf}
+\caption{Generic rules (\Mone) vs.\ rules written by the LLM (\Mfour) on the 6 test pages, grouped by kind. The labels give the share of rules that match a ground-truth rule.}
+\Description{Horizontal stacked bars: 753 generic rules of three kinds, 13 percent matching. 232 LLM-written rules of seven kinds, 84 percent matching. 280 ground-truth rules.}
+\label{fig:rules}
+\end{figure}
+
+\para{The hybrid beats the LLM judge, but not because it checks all widths.} \Mfour reaches F1 \numTestMfourF{} against \numTestMthreeF{} for \Mthree. \Mthree usually sees the problem but reports the wrong rule. For example, on the page of Figure~\ref{fig:motivation} it reported ``the \emph{Visit} button leaves the window'' instead of ``the button leaves its banner''. Its recall on \rel{contained} bugs is \numTestMthreeRContained{}, against \numTestMfourRContained{} for \Mfour. The extensions in Section~\ref{sec:ext} show that checking all widths is not what makes the difference here.
+
+\para{The solver is precise.} Over all \numFidRel{} rules that any solver-based method checked, VizAssert and Firefox agree on \numFidAgreeN{} (\numFidAgreePct). All \numFidFalseAlarm{} disagreements are solver false alarms, where the formal model puts inline-block elements of one text line at different heights. VizAssert never missed a break that Firefox shows.
+
+\para{Successes and failures.} Of \Mfour's \numTestMfourFN{} missed bugs, \numTestMfourFNCoverage{} were never written as rules, and \numTestMfourFNGranularity{} were written for a parent or child element instead: for example, the ground truth says two navigation links leave the header, while \Mfour wrote its rule for the whole navigation bar, which is the same defect but counts as a miss. The last miss was hidden by a solver false alarm: the only counterexample for one rule (at 850\,px) did not happen in Firefox and was dropped, and the real break at 320--472\,px was never reported. All \numTestMfourFP{} false alarms of \Mfour happen in Firefox. They are real overflows that the ground truth does not list.
+
+\subsection{Extensions and Ablation}
+\label{sec:ext}
+
+The first results raised three follow-up questions, so I ran three small experiments. Each was run once, and \Mfour was not changed. Figure~\ref{fig:ext} shows the results.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/extensions.pdf}
+\caption{Extensions and ablation: \Mthree with \Mfour's checklist (\Mthreec), \Mfour's rules checked only at four widths without the solver (\Mfoursfour), and \Mfour without the double-check (\Mfournr).}
+\Description{Grouped bars of precision, recall and F1 for M2, M2+, M3, M3-4w and M3-nr.}
+\label{fig:ext}
+\end{figure}
+
+\para{Is the LLM baseline at a disadvantage?} \Mfour's prompt contains a checklist of what to look for (for example, ``every top-level section stays in the window''), while \Mthree's prompt does not. \Mthreec{} gives \Mthree the same checklist. It reaches F1 \numTestMthreecF{}, still far below \Mfour, so the checklist does not explain the gap.
+
+\para{Does the all-width proof add recall?} \Mfoursfour{} takes \Mfour's own rules and checks them in Firefox only at the four widths that \Mthree sees, with no solver. It reaches F1 \numTestMfoursfourF{}, as good as \Mfour. Of the \numAllRelViolated{} checked rules that Firefox shows broken (all 8 pages), \numAllRelOffSample{} are invisible at those four widths. The reason is that the generated pages use fixed widths: once something breaks, it stays broken for all smaller widths, so the 320\,px screenshot already shows it (the one equal-width bug, checked only from 1024\,px, is broken over that whole range). On these pages, the value of \Mfour comes from the explicit rules. The solver adds a proof that the other rules hold at every width, but no extra recall.
+
+\para{Ablation: is the double-check needed?} \Mfournr{} is \Mfour without Steps~3--4: every counterexample is reported. Its precision drops from \numTestMfourP{} to \numTestMfournrP{} with the same recall. The whole difference comes from Firefox, which removed \numTestMfourSpurious{} counterexamples that do not happen in a real browser. The LLM judge did not reject any rule on the test pages, so removing only the judge would not change the result.
+
+\para{Can the LLM judge say no?} Since the judge never rejected a rule, I tested it on rules that are clearly wrong. I reversed \numProbeN{} rules that hold (for example, \rel{left\_of(A,B)} became \rel{left\_of(B,A)}), which gives real counterexamples for rules the design does not want. The judge rejected \numProbeRejected{} of \numProbeN{}, and its fix restored the original rule in \numProbeRestored{} cases. Harder cases were not tested.
+
+\para{Next steps.} (1)~Pages with bugs that appear only in a narrow width band, where the all-width proof should matter, (2)~more rule kinds, such as equal heights, aligned edges and image aspect ratio, which the vocabulary cannot express today, and (3)~after a dropped counterexample, split the width range and ask the solver again, which could find the hidden bug above.

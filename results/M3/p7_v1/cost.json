@@ -1,0 +1,14 @@
+{
+ "method": "M3",
+ "page_id": "p7_v1",
+ "wall_seconds": 16.4,
+ "solver_calls": 0,
+ "solver_seconds": 0,
+ "llm_calls": 1,
+ "llm_seconds": 16.4,
+ "input_tokens": 14139,
+ "output_tokens": 1536,
+ "extra": {
+  "reported": 11
+ }
+}

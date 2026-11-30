@@ -1,0 +1,86 @@
+[
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p7_v1:M4:000"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p7_v1:M4:001"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p7_v1:M4:002"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320,
+   320
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320]",
+  "assertion_id": "p7_v1:M4:003"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "related-card"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p7_v1:M4:004"
+ },
+ {
+  "page_id": "p7_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cards"
+  ],
+  "widths": [
+   320,
+   768
+  ],
+  "method": "M4s4",
+  "evidence": "violated in Firefox at sampled widths [320, 768]",
+  "assertion_id": "p7_v1:M4:005"
+ }
+]

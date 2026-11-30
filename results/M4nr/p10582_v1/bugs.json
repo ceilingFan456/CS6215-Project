@@ -1,0 +1,100 @@
+[
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   1066.0,
+   1066.0
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 1066.0px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p10582_v1:M4nr:000"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   1067.6004,
+   1067.6004
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 1067.6px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p10582_v1:M4nr:001"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   1077.9242,
+   1077.9242
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 1077.9px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p10582_v1:M4nr:002"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "widths": [
+   1066.0,
+   1066.0
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 1066.0px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p10582_v1:M4nr:003"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer"
+  ],
+  "widths": [
+   1066.5,
+   1066.5
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 1066.5px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p10582_v1:M4nr:004"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "search"
+  ],
+  "widths": [
+   1040.9279,
+   1040.9279
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 1040.9px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p10582_v1:M4nr:005"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "widths": [
+   380.4725,
+   380.4725
+  ],
+  "method": "M4nr",
+  "evidence": "VizAssert cex at 380.5px; VizAssert counterexample (no refinement)",
+  "assertion_id": "p10582_v1:M4nr:006"
+ }
+]

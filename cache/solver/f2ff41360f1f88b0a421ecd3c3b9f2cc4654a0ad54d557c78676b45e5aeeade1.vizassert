@@ -1,0 +1,3 @@
+(define-test (t b1 b2)
+  (=> (matches b1 (id btn-donate)) (matches b2 (id search-line))
+      (<= (bottom b1) (+ (top b2) 1))))

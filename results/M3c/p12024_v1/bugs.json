@@ -1,0 +1,73 @@
+[
+ {
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   320.0,
+   873.0
+  ],
+  "method": "M3c",
+  "evidence": "Logo has a fixed left offset (~418px) and 444px width, so it sticks out past the right edge on narrow windows (entirely off-screen at 320px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p12024_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "widths": [
+   320.0,
+   873.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed-positioned logo extends beyond the full-width header box when the window is narrower than ~862px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "wrapper"
+  ],
+  "widths": [
+   320.0,
+   1211.0
+  ],
+  "method": "M3c",
+  "evidence": "Wrapper has a fixed 1200px width, causing horizontal overflow on windows narrower than ~1212px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320.0,
+   1211.0
+  ],
+  "method": "M3c",
+  "evidence": "Main column (900px wide at a fixed 300px offset inside the fixed-width wrapper) runs off the right edge; slider and cards are cut off at 768px and 320px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "slider"
+  ],
+  "widths": [
+   320.0,
+   1211.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed 900px slider overflows the window horizontally at narrow widths.",
+  "assertion_id": null
+ }
+]

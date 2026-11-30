@@ -1,0 +1,3 @@
+(define-test (t b1 b2)
+  (=> (matches b1 (id search)) (matches b2 (id search-btn))
+      (and (< (top b1) (- (bottom b2) 1)) (< (top b2) (- (bottom b1) 1)))))

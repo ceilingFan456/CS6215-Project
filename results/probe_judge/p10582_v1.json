@@ -1,0 +1,102 @@
+[
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "logo",
+    "site-title"
+   ]
+  },
+  "probe": [
+   "site-title",
+   "logo"
+  ],
+  "solver": "cex",
+  "cex_width": 1525.695,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "logo",
+    "site-title"
+   ],
+   "rationale": "In the header, the logo box sits to the left of the site title on desktop widths."
+  },
+  "explanation": "The reference shows the logo to the left of the site title (logo ends at 247, title starts at 268), so the relation has the elements reversed; the implementation matches the reference arrangement at 1525 px."
+ },
+ {
+  "original": {
+   "type": "above",
+   "elements": [
+    "header",
+    "nav"
+   ]
+  },
+  "probe": [
+   "nav",
+   "header"
+  ],
+  "solver": "cex",
+  "cex_width": 1079.5,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "above",
+   "elements": [
+    "header",
+    "nav"
+   ],
+   "rationale": "The site header with logo and title is stacked directly above the navigation bar in the reference design, and that vertical order must hold at all widths."
+  },
+  "explanation": "The reference shows the header (logo and site title, y 25\u2013163) sitting above the nav bar (y 163\u2013213), so the relation has its elements in the wrong order. The implementation keeps the reference order at 1079 px, so no layout defect is shown."
+ },
+ {
+  "original": {
+   "type": "contained",
+   "elements": [
+    "search",
+    "nav"
+   ]
+  },
+  "probe": [
+   "nav",
+   "search"
+  ],
+  "solver": "cex",
+  "cex_width": 1844.2448,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "contained",
+   "elements": [
+    "search",
+    "nav"
+   ],
+   "rationale": "The search field is drawn inside the dark navigation bar at the right end of the menu row."
+  },
+  "explanation": "The element order is reversed. In the reference, the search box sits inside the nav bar, not the nav inside the search box. The geometry at both 1280 px and 1844 px shows search fully within nav, so the layout is correct."
+ },
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-1",
+    "nav-item-2"
+   ]
+  },
+  "probe": [
+   "nav-item-2",
+   "nav-item-1"
+  ],
+  "solver": "cex",
+  "cex_width": 1525.695,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-1",
+    "nav-item-2"
+   ],
+   "rationale": "The horizontal nav menu lists ABOUT before CCC from left to right at desktop widths."
+  },
+  "explanation": "In the reference at 1280 px, nav-item-1 (ABOUT, 94\u2013174.8) sits to the left of nav-item-2 (CCC, 174.8\u2013236.1), so the relation has the element order reversed. It is already violated in the reference itself, and the 1525 px render keeps the same correct order."
+ }
+]

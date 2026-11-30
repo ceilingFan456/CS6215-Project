@@ -1,0 +1,75 @@
+[
+ {
+  "id": "p12024_v1:gold:002",
+  "page_id": "p12024_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Reference: the centered blue logo block is drawn inside the header band, above the separator rule.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    856
+   ]
+  ]
+ },
+ {
+  "id": "p12024_v1:gold:003",
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "wrapper"
+  ],
+  "rationale": "Reference: the outermost content container (40 px margins, x 40-1240) below the header must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1192
+   ]
+  ]
+ },
+ {
+  "id": "p12024_v1:gold:007",
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "rationale": "Reference: the wide main column extends to the right margin (x 1240) and must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1192
+   ]
+  ]
+ },
+ {
+  "id": "p12024_v1:gold:022",
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "slider"
+  ],
+  "rationale": "Reference: the wide 900 px hero slider must stay inside the page horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true,
+  "widths": [
+   [
+    320,
+    1192
+   ]
+  ]
+ }
+]

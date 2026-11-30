@@ -1,0 +1,11 @@
+{
+ "dev": [],
+ "test": [
+  "p1_v1",
+  "p2_v1"
+ ],
+ "categories": {
+  "p1_v1": "sidebar",
+  "p2_v1": "grid"
+ }
+}

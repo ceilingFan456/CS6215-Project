@@ -1,0 +1,15 @@
+{
+ "calls": [],
+ "dropped": [
+  {
+   "page_id": "p2_v1",
+   "type": "same_row",
+   "elements": [
+    "card-3",
+    "card-2"
+   ],
+   "verdict": "intended_reflow",
+   "cex_width": 1050.0
+  }
+ ]
+}

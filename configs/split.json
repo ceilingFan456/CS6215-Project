@@ -1,0 +1,11 @@
+{
+  "dev": ["p10582_v1", "p9656_v1"],
+  "test": ["p12024_v1", "p11791_v1", "p14268_v1", "p7_v1", "p10942_v1", "p8699_v1"],
+  "categories": {
+    "p10582_v1": "sidebar", "p9656_v1": "nav-columns",
+    "p12024_v1": "sidebar", "p11791_v1": "sidebar",
+    "p14268_v1": "grid", "p7_v1": "grid",
+    "p10942_v1": "nav-columns", "p8699_v1": "nav-columns"
+  },
+  "rule": "Categories assigned by visual inspection of the reference screenshots before generation. Dev = references 10582 and 9656 (fixed before any results). Test = first two references per category, in the fixed order of the reference list, whose variant v1 passed preflight (all did). Other generated pages are spares, unused."
+}

@@ -1,0 +1,26 @@
+{
+ "method": "M4",
+ "page_id": "p9656_v1",
+ "wall_seconds": 2629.0,
+ "measured_wall_seconds": 179.2,
+ "solver_calls": 40,
+ "solver_seconds": 2589.1,
+ "llm_calls": 9,
+ "llm_seconds": 39.9,
+ "input_tokens": 38977,
+ "output_tokens": 3474,
+ "extra": {
+  "assertions_initial": 40,
+  "revised": 0,
+  "dropped": 0,
+  "spurious": 1,
+  "confirmed_bugs": 8,
+  "rounds_used": 1,
+  "verdicts": {
+   "round1": {
+    "real_bug": 8,
+    "spurious": 1
+   }
+  }
+ }
+}

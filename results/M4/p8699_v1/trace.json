@@ -1,0 +1,274 @@
+{
+ "page_id": "p8699_v1",
+ "method": "M4",
+ "synthesis": [
+  {
+   "attempt": 0,
+   "cache_key": "15cf22245f9a2bff8c240cec43238b02afdd10a5b3bac7791d40531444744629",
+   "n_valid": 32,
+   "problems": []
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "verified": 32,
+   "cex": 7,
+   "judgments": [
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "page"
+      ],
+      "rationale": "Page wrapper must not force horizontal scrolling",
+      "id": "p8699_v1:M4:003",
+      "page_id": "p8699_v1",
+      "source": "M4"
+     },
+     "cex_width": 1266.0,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       0.0,
+       1280.0,
+       720.0
+      ]
+     },
+     "browser_vw": 1266,
+     "browser_boxes": {
+      "page": [
+       0,
+       0,
+       1280,
+       720
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1266,
+     "verdict": "real_bug",
+     "explanation": "The page wrapper keeps a fixed 1280 px width, so at a 1266 px window it sticks out by 14 px and forces horizontal scrolling. The study policy counts this as a defect even when the original design used a fixed width, and the relation correctly states that the page should stay within the viewport.",
+     "revised": null,
+     "cache_key": "e58b35046b6a7cc01b31fd7335b7bcdc8daf2454a4b9039fe324ee2ddfcac372"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "header"
+      ],
+      "rationale": "Header spans the page width",
+      "id": "p8699_v1:M4:004",
+      "page_id": "p8699_v1",
+      "source": "M4"
+     },
+     "cex_width": 1266.0,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       0.0,
+       1280.0,
+       130.0
+      ]
+     },
+     "browser_vw": 1266,
+     "browser_boxes": {
+      "header": [
+       0,
+       0,
+       1280,
+       130
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1266,
+     "verdict": "real_bug",
+     "explanation": "The header has a fixed 1280 px width, so at a 1266 px window it sticks out 14 px past the right edge and forces horizontal scrolling. The defect policy counts this as a defect even though the reference design also used a fixed width. The relation correctly states the intent that the header stays within the viewport.",
+     "revised": null,
+     "cache_key": "a0828abab24e5286b98985441d9c24d7a3277cd3c1df5d8f8ee12d8be270c997"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "nav"
+      ],
+      "rationale": "Nav bar has a fixed-looking width and must fit the window",
+      "id": "p8699_v1:M4:005",
+      "page_id": "p8699_v1",
+      "source": "M4"
+     },
+     "cex_width": 607.0,
+     "cex_boxes": {
+      "b1": [
+       41.0,
+       140.0,
+       621.0,
+       205.0
+      ]
+     },
+     "browser_vw": 607,
+     "browser_boxes": {
+      "nav": [
+       41,
+       140,
+       621,
+       205
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 607,
+     "verdict": "real_bug",
+     "explanation": "The nav keeps its fixed 580 px width starting at x=41, so at 607 px its right edge (621) sticks out past the window and forces horizontal scrolling. The defect policy counts horizontal overflow as a defect at any width from 320 px, even when the original design used a fixed width, so in_viewport(nav) is a correct assertion and its violation is genuine.",
+     "revised": null,
+     "cache_key": "bd41a96710b241e5eecb185aadd019a6957c905e713b46077e5726d72f2a9e22"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "main"
+      ],
+      "rationale": "Main text column must fit the window",
+      "id": "p8699_v1:M4:006",
+      "page_id": "p8699_v1",
+      "source": "M4"
+     },
+     "cex_width": 588.0,
+     "cex_boxes": {
+      "b1": [
+       90.0,
+       270.0,
+       602.0,
+       613.5
+      ]
+     },
+     "browser_vw": 588,
+     "browser_boxes": {
+      "main": [
+       90,
+       270,
+       602,
+       613.5
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 588,
+     "verdict": "real_bug",
+     "explanation": "The relation correctly captures the intent that the main text column must fit the window. At 588 px the main column keeps its fixed 90\u2013602 px box and sticks out 14 px past the right edge, so text is clipped and the page must scroll horizontally. The defect policy counts horizontal overflow from 320 px up as a defect, even when it comes from fixed widths.",
+     "revised": null,
+     "cache_key": "b23cc81a747b024ed497c473d41deead9de357f7649bb4a98b28ddac41435901"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "hero-image"
+      ],
+      "rationale": "Fixed-size hero image must not overflow the window",
+      "id": "p8699_v1:M4:007",
+      "page_id": "p8699_v1",
+      "source": "M4"
+     },
+     "cex_width": 1156.0,
+     "cex_boxes": {
+      "b1": [
+       720.0,
+       305.0,
+       1170.0,
+       605.0
+      ]
+     },
+     "browser_vw": 1156,
+     "browser_boxes": {
+      "hero-image": [
+       720,
+       305,
+       1170,
+       605
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1156,
+     "verdict": "real_bug",
+     "explanation": "The hero image keeps its fixed position and width (720\u20131170 px), so at a 1156 px window it extends 14 px past the right edge and forces horizontal scrolling. Under the defect policy, horizontal overflow at any width from 320 px up is a defect, and the in_viewport relation correctly captures the intent that the hero image stays inside the window.",
+     "revised": null,
+     "cache_key": "2106c7b606957163d2dc9235bdd3ee3a8672612e36c8042746a23d56aef3f068"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "title-large"
+      ],
+      "rationale": "Large title text must not stick out of the window",
+      "id": "p8699_v1:M4:009",
+      "page_id": "p8699_v1",
+      "source": "M4"
+     },
+     "cex_width": 1054.75,
+     "cex_boxes": {
+      "b1": [
+       60.0,
+       36.0,
+       1068.8,
+       116.0
+      ]
+     },
+     "browser_vw": 1054,
+     "browser_boxes": {
+      "title-large": [
+       60,
+       36,
+       1068.75,
+       116
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1054,
+     "verdict": "real_bug",
+     "explanation": "In the reference, the large title sits fully inside the window. At 1054 px the implementation keeps it at a fixed right edge of 1068.8 px, so it runs past the window edge and forces horizontal scrolling. The defect policy counts any such overflow from 320 px up as a defect, even when it comes from a fixed width.",
+     "revised": null,
+     "cache_key": "53723dede6576f1d4786a610551bb05af6a2f48a7ab1c0546e07d250b5bb37ec"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "title-small"
+      ],
+      "rationale": "Small title text must not stick out of the window",
+      "id": "p8699_v1:M4:010",
+      "page_id": "p8699_v1",
+      "source": "M4"
+     },
+     "cex_width": 1021.7666666666667,
+     "cex_boxes": {
+      "b1": [
+       266.0,
+       0.0,
+       1035.8,
+       64.0
+      ]
+     },
+     "browser_vw": 1021,
+     "browser_boxes": {
+      "title-small": [
+       266,
+       0,
+       1035.77,
+       64
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1021,
+     "verdict": "real_bug",
+     "explanation": "At 1021 px, title-small keeps its fixed extent [266, 1035.8] and its right edge runs past the 1021 px window, so the text is clipped and forces horizontal scrolling. Under the policy, horizontal overflow at any width from 320 px up is a genuine defect even when it comes from a fixed width.",
+     "revised": null,
+     "cache_key": "a16e9f31958b00a27ecc201ec9c7e11b2b0e55bb0c9f9902bfc63080bad24e7b"
+    }
+   ]
+  }
+ ],
+ "dropped": []
+}

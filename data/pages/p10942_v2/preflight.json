@@ -1,0 +1,44 @@
+[
+ {
+  "page": "p10942_v2",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 3532,
+   "output_tokens": 3859,
+   "seconds": 31.21
+  },
+  "stage": "accept",
+  "ok": false,
+  "accept_seconds": 32.4,
+  "errors": [
+   "      ([BLOCK :x 623 :y 1289 :w 300 :h 24 :elt 56]\n       ([LINE]\n        ([TEXT :x 623 :y 2583/2 :w 2561/60 :h 19])))\n      ([BLOCK :x 623 :y 1329 :w 300 :h 24 :elt 57]\n       ([LINE]\n        ([TEXT :x 623 :y 2663/2 :w 1823/10 :h 19])))\n      ([BLOCK :x 623 :y 1369 :w 300 :h 24 :elt 58]\n       ([LINE]\n        ([TEXT :x 623 :y 2743/2 :w 10139/60 :h 19])))\n      ([BLOCK :x 623 :y 1409 :w 300 :h 24 :elt 59]\n       ([LINE]\n        ([TEXT :x 623 :y 2823/2 :w 8483/60 :h 19]))))\n     ([BLOCK :x 965 :y 1219 :w 229 :h 238 :elt 60]\n      ([BLOCK :x 965 :y 1219 :w 229 :h 30 :elt 61]\n       ([LINE]\n        ([TEXT :x 965 :y 1220 :w 2311/20 :h 28])))\n      ([BLOCK :x 965 :y 1289 :w 229 :h 48 :elt 62]\n       ([LINE]\n        ([INLINE :x 965 :y 2583/2 :w 1387/20 :h 19 :elt 63]\n         ([TEXT :x 965 :y 2583/2 :w 1387/20 :h 19]))\n        ([INLINE :x 20687/20 :y 1289 \u001b[1;31m:w 1/60\u001b[0m :h 24 :elt 64]))\n       ([LINE]\n        ([TEXT :x 965 :y 2631/2 :w 2419/30 :h 19])))\n      ([BLOCK :x 965 :y 1353 :w 229 :h 24 :elt 65]\n       ([LINE]\n        ([INLINE :x 965 :y 2711/2 :w 271/5 :h 19 :elt 66]\n         ([TEXT :x 965 :y 2711/2 :w 271/5 :h 19]))\n        ([TEXT :x 5096/5 :y 2711/2 :w 3253/20 :h 19])))\n      ([BLOCK :x 965 :y 1393 :w 229 :h 48 :elt 67]\n       ([LINE]\n        ([INLINE :x 965 :y 2791/2 :w 1441/30 :h 19 :elt 68]\n         ([TEXT :x 965 :y 2791/2 :w 1441/30 :h 19]))\n        ([INLINE :x 30391/30 :y 1393 \u001b[1;31m:w 1/60\u001b[0m :h 24 :elt 69]))\n       ([LINE]\n        ([TEXT :x 965 :y 2839/2 :w 448/3 :h 19])))))))))\n[   0.000s] Read 1 documents with 70 elements, 196 boxes, 144 rules, and 8 fonts\n[   1.123s] Produced 8116 constraints of 71725 terms\n[  13.452s] Prepared 29894 constraints of 605325 terms\n[  16.664s] Found core with 13 constraints\nRejected."
+  ]
+ },
+ {
+  "page": "p10942_v2",
+  "attempt": 2,
+  "tokens": {
+   "input_tokens": 7950,
+   "output_tokens": 3560,
+   "seconds": 26.3
+  },
+  "stage": "accept",
+  "ok": false,
+  "accept_seconds": 27.0,
+  "errors": [
+   "      ([BLOCK :x 623 :y 1289 :w 300 :h 24 :elt 55]\n       ([LINE]\n        ([TEXT :x 623 :y 2583/2 :w 2561/60 :h 19])))\n      ([BLOCK :x 623 :y 1329 :w 300 :h 24 :elt 56]\n       ([LINE]\n        ([TEXT :x 623 :y 2663/2 :w 1823/10 :h 19])))\n      ([BLOCK :x 623 :y 1369 :w 300 :h 24 :elt 57]\n       ([LINE]\n        ([TEXT :x 623 :y 2743/2 :w 10139/60 :h 19])))\n      ([BLOCK :x 623 :y 1409 :w 300 :h 24 :elt 58]\n       ([LINE]\n        ([TEXT :x 623 :y 2823/2 :w 8483/60 :h 19]))))\n     ([BLOCK :x 965 :y 1219 :w 229 :h 238 :elt 59]\n      ([BLOCK :x 965 :y 1219 :w 229 :h 30 :elt 60]\n       ([LINE]\n        ([TEXT :x 965 :y 1220 :w 2311/20 :h 28])))\n      ([BLOCK :x 965 :y 1289 :w 229 :h 48 :elt 61]\n       ([BLOCK :x 965 :y 1289 :w 229 :h 24 :elt 62]\n        ([LINE]\n         ([TEXT :x 965 :y 2583/2 :w 1387/20 :h 19])))\n       ([BLOCK :x 965 :y 1313 :w 229 :h 24 :elt 63]\n        ([LINE]\n         ([TEXT :x 965 :y 2631/2 :w 2419/30 :h 19]))))\n      ([BLOCK :x 965 :y 1353 :w 229 :h 24 :elt 64]\n       ([LINE]\n        ([INLINE :x 965 :y 2711/2 :w 271/5 :h 19 :elt 65]\n         ([TEXT :x 965 :y 2711/2 :w 271/5 :h 19]))\n        ([TEXT :x 5096/5 :y 2711/2 :w 3253/20 :h 19])))\n      ([BLOCK :x 965 :y 1393 :w 229 :h 48 :elt 66]\n       ([BLOCK :x 965 :y 1393 :w 229 :h 24 :elt 67]\n        ([LINE]\n         ([TEXT :x 965 :y 2791/2 :w 1441/30 :h 19])))\n       ([BLOCK :x 965 :y 1417 :w 229 :h 24 :elt 68]\n        ([LINE]\n         ([TEXT :x 965 :y 2839/2 :w 448/3 :h 19]))))))))))\n[   0.000s] Read 1 documents with 69 elements, 195 boxes, 145 rules, and 8 fonts\n[   1.796s] Produced 8056 constraints of 71231 terms\n[  14.921s] Prepared 29784 constraints of 609877 terms\n[   8.819s] Found core with 7 constraints\nRejected."
+  ]
+ },
+ {
+  "page": "p10942_v2",
+  "attempt": 3,
+  "tokens": {
+   "input_tokens": 12407,
+   "output_tokens": 4162,
+   "seconds": 29.93
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 48.3
+ }
+]

@@ -1,0 +1,28 @@
+diff --git a/src/dom.rkt b/src/dom.rkt
+index 9305dec..992126e 100644
+--- a/src/dom.rkt
++++ b/src/dom.rkt
+@@ -75,12 +75,20 @@
+        (map loop children))))
+   (struct-copy dom d [boxes boxes*]))
+ 
++;; [compat/config] The verification range was hard-coded; allow overriding it via
++;; environment variables CASSIUS_RANGE_W / _H / _FS ("MIN MAX"). Defaults are unchanged.
++(define (env-range var lo hi)
++  (match (getenv var)
++    [#f `((between ,lo ,hi))]
++    [s (match-define (list a b) (map string->number (string-split s)))
++       `((between ,a ,b))]))
++
+ (define (dom-set-range d)
+   (define ctx*
+     (for/fold ([ctx (dom-properties d)])
+         ([(field value)
+-          #hash([:w . ((between 1024 1920))]
+-                [:h . ((between 800 1080))]
+-                [:fs . ((between 16 32))])])
++          (hash ':w (env-range "CASSIUS_RANGE_W" 1024 1920)
++                ':h (env-range "CASSIUS_RANGE_H" 800 1080)
++                ':fs (env-range "CASSIUS_RANGE_FS" 16 32))])
+       (dict-set ctx field value)))
+   (struct-copy dom d [properties ctx*]))

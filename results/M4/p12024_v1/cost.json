@@ -1,0 +1,25 @@
+{
+ "method": "M4",
+ "page_id": "p12024_v1",
+ "wall_seconds": 1185.3,
+ "measured_wall_seconds": 1027.6,
+ "solver_calls": 40,
+ "solver_seconds": 1156.8,
+ "llm_calls": 5,
+ "llm_seconds": 28.5,
+ "input_tokens": 30633,
+ "output_tokens": 2891,
+ "extra": {
+  "assertions_initial": 40,
+  "revised": 0,
+  "dropped": 0,
+  "spurious": 0,
+  "confirmed_bugs": 4,
+  "rounds_used": 1,
+  "verdicts": {
+   "round1": {
+    "real_bug": 4
+   }
+  }
+ }
+}

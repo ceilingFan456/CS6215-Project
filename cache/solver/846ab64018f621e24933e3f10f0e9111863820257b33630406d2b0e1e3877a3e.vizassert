@@ -1,0 +1,3 @@
+(define-test (t b1 b2)
+  (=> (matches b1 (id field-name)) (matches b2 (id field-email))
+      (and (<= (- (width b1) (width b2)) 1) (<= (- (width b2) (width b1)) 1))))

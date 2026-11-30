@@ -1,0 +1,92 @@
+{
+ "page_id": "p10582_v1",
+ "method": "M4",
+ "synthesis": [
+  {
+   "attempt": 0,
+   "cache_key": "b86e2e80190bd57316737c8a97bb3863079464ceba120db1b2d32ae7949d21ff",
+   "n_valid": 40,
+   "problems": []
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "verified": 40,
+   "cex": 2,
+   "judgments": [
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "page"
+      ],
+      "rationale": "Centered page box must not overflow the window",
+      "id": "p10582_v1:M4:003",
+      "page_id": "p10582_v1",
+      "source": "M4"
+     },
+     "cex_width": 1066.0,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       25.0,
+       1080.0,
+       1312.0
+      ]
+     },
+     "browser_vw": 1066,
+     "browser_boxes": {
+      "page": [
+       0,
+       25,
+       1080,
+       1312
+      ]
+     },
+     "holds_in_browser": false,
+     "verdict": "real_bug",
+     "explanation": "The page box keeps a fixed 1080 px width at a 1066 px window, so it sticks out by 14 px and the search button is clipped at the right edge. The reference's centered page box should shrink to fit the window, for example with max-width, rather than overflow it.",
+     "revised": null,
+     "cache_key": "f3fb681e0a0f8a7a5af67d46f110af83ad14bdb092af873bb28c3be4007103bd"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "nav"
+      ],
+      "rationale": "Full-width nav bar stays within window",
+      "id": "p10582_v1:M4:004",
+      "page_id": "p10582_v1",
+      "source": "M4"
+     },
+     "cex_width": 1077.9242,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       163.0,
+       1080.0,
+       213.0
+      ]
+     },
+     "browser_vw": 1078,
+     "browser_boxes": {
+      "nav": [
+       0,
+       163,
+       1080,
+       213
+      ]
+     },
+     "holds_in_browser": false,
+     "verdict": "real_bug",
+     "explanation": "In the reference, the nav is a full-width bar inside a centered page container, which implies a max-width layout that shrinks with the window. In the re-implementation at 1078 px, the nav keeps a fixed 1080 px width and pokes 2 px past the window edge, causing horizontal overflow and a scrollbar; it should shrink to the viewport instead.",
+     "revised": null,
+     "cache_key": "c5e6712f2e1670af22a1aacee8f1fe0ba42ebc6187dde632748a4603f9a58fed"
+    }
+   ]
+  }
+ ],
+ "dropped": []
+}

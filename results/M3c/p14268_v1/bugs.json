@@ -1,0 +1,102 @@
+[
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "widths": [
+   320.0,
+   519.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed 420px logo at left 88px runs past the right edge of narrow windows (visible at 320px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "visit-btn"
+  ],
+  "widths": [
+   320.0,
+   841.0
+  ],
+  "method": "M3c",
+  "evidence": "The 830px-wide CTA row does not shrink, so the VISIT button is cut off at the right (768px) or entirely off-screen (320px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "cta-title"
+  ],
+  "widths": [
+   320.0,
+   671.0
+  ],
+  "method": "M3c",
+  "evidence": "The 660px-wide CTA title overflows the window at small widths.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "non_overlap",
+  "elements": [
+   "link-2",
+   "feature-image"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3c",
+  "evidence": "The links panel is 40% wide while the links grid stays 384px, so the right-hand link column slides under the feature image.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "contained",
+  "elements": [
+   "links-grid",
+   "links-panel"
+  ],
+  "widths": [
+   320.0,
+   1131.0
+  ],
+  "method": "M3c",
+  "evidence": "The fixed-width links grid escapes the narrower green links panel.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gathering-3"
+  ],
+  "widths": [
+   320.0,
+   1005.0
+  ],
+  "method": "M3c",
+  "evidence": "The 994px-wide gatherings row does not wrap, pushing the third gathering off-screen.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p14268_v1",
+  "type": "in_viewport",
+  "elements": [
+   "gathering-2"
+  ],
+  "widths": [
+   320.0,
+   774.0
+  ],
+  "method": "M3c",
+  "evidence": "At narrow widths the second gathering card also extends past the window edge.",
+  "assertion_id": null
+ }
+]

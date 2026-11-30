@@ -1,0 +1,25 @@
+{
+ "status": "counterexample",
+ "seconds": 7.85,
+ "cex_boxes": {
+  "b1": [
+   266.0,
+   0.0,
+   1035.8,
+   64.0
+  ],
+  "b2": [
+   60.0,
+   36.0,
+   1068.8,
+   116.0
+  ]
+ },
+ "view_width": 320.0,
+ "layout_width": 320.0,
+ "output": "([VIEW :x 0 :y 0 :w 320 :h 800]\n ([BLOCK :elt 0 :x 0 :y 0 :w 320 :h 720]\n  ([BLOCK :elt 3 :x 0 :y 0 :w 320 :h 720]\n   ([BLOCK :elt 4 :x 0 :y 0 :w 1280 :h 720]\n    ([BLOCK :elt 5 :x 0 :y 0 :w 1280 :h 130]\n     ([BLOCK :elt 6 :x 41 :y 4 :w 200 :h 116])\n     ([BLOCK :elt 7 :x 266 :y 0 :w 769.7666666666667 :h 64 \u001b[1;31m:cex b1\u001b[0m]\n      ([LINE :x 266 :y 0 :w 769.7666666666667 :h 64]\n       ([TEXT :w 769.7666666666667 :x 266 :y -7.5 :h 79])))\n     ([BLOCK :elt 8 :x 60 :y 36 :w 1008.75 :h 80 \u001b[1;31m:cex b2\u001b[0m]\n      ([LINE :x 60 :y 36 :w 1008.75 :h 80]\n       ([TEXT :w 1008.75 :x 60 :y 23.5 :h 105]))))\n    ([BLOCK :elt 9 :x 41 :y 140 :w 580 :h 65]\n     ([BLOCK :elt 10 :x 76 :y 140 :w 54 :h 65]\n      ([LINE :x 76 :y 140 :w 54 :h 65]\n       ([TEXT :w 54 :x 76 :y 162 :h 21])))\n     ([BLOCK :elt 11 :x 202 :y 140 :w 62 :h 65]\n      ([LINE :x 202 :y 140 :w 62 :h 65]\n       ([TEXT :w 62 :x 202 :y 162 :h 21])))\n     ([BLOCK :elt 12 :x 333 :y 140 :w 90.66666666666667 :h 65]\n      ([LINE :x 333 :y 140 :w 90.66666666666667 :h 65]\n       ([TEXT :w 90.66666666666667 :x 333 :y 162 :h 21])))\n     ([BLOCK :elt 13 :x 483 :y 140 :w 114 :h 65]\n      ([LINE :x 483 :y 140 :w 114 :h 65]\n       ([TEXT :w 114 :x 483 :y 162 :h 21]))))\n    ([BLOCK :elt 14 :x 90 :y 270 :w 512 :h 343.5]\n     ([BLOCK :elt 15 :x 90 :y 270 :w 512 :h 30]\n      ([LINE :x 90 :y 270 :w 512 :h 30]\n       ([TEXT :w 157.5 :x 90 :y 272.5 :h 25])))\n     ([BLOCK :elt 16 :x 90 :y 322 :w 512 :h 90]\n      ([LINE :x 90 :y 322 :w 512 :h 22.5]\n       ([TEXT :w 453.51666666666665 :x 90 :y 323.75 :h 19]))\n      ([LINE :x 90 :y 344.5 :w 512 :h 22.5]\n       ([TEXT :w 502.1333333333333 :x 90 :y 346.25 :h 19]))\n      ([LINE :x 90 :y 367 :w 512 :h 22.5]\n       ([TEXT :w 484.5833333333333 :x 90 :y 368.75 :h 19]))\n      ([LINE :x 90 :y 389.5 :w 512 :h 22.5]\n       ([TEXT :w 490.55 :x 90 :y 391.25 :h 19])))\n     ([BLOCK :elt 17 :x 90 :y 434 :w 512 :h 45]\n      ([LINE :x 90 :y 434 :w 512 :h 22.5]\n       ([TEXT :w 451.7 :x 90 :y 435.75 :h 19]))\n      ([LINE :x 90 :y 456.5 :w 512 :h 22.5]\n       ([TEXT :w 429.45 :x 90 :y 458.25 :h 19])))\n     ([BLOCK :elt 18 :x 90 :y 524 :w 512 :h 67.5]\n      ([LINE :x 90 :y 524 :w 512 :h 22.5]\n       ([TEXT :w 507.6166666666667 :x 90 :y 525.75 :h 19]))\n      ([LINE :x 90 :y 546.5 :w 512 :h 22.5]\n       ([TEXT :w 471.45 :x 90 :y 548.25 :h 19]))\n      ([LINE :x 90 :y 569 :w 512 :h 22.5]\n       ([TEXT :w 45.93333333333333 :x 90 :y 570.75 :h 19]))))\n    ([BLOCK :elt 19 :x 720 :y 305 :w 450 :h 300])))))\n\n\nConfiguration:\n\t:matched:\ttrue\n\t:w:\t320\n\t:h:\t800\n\t:fs:\t16\n\t:fsm:\t12\n\t:scrollw:\t12\n[   0.000s] Read 1 documents with 20 elements, 51 boxes, 126 rules, and 7 fonts\n[   0.535s] Produced 3099 constraints of 32833 terms\n[   2.842s] Prepared 8951 constraints of 172266 terms\n[   3.391s] Found model with 82 variables\nCounterexample found to (forall (b1 b2) (=> (matches b1 (id title-small)) (matches b2 (id title-large)) (or (<= (right b1) (+ (left b2) 1)) (<= (right b2) (+ (left b1) 1)) (<= (bottom b1) (+ (top b2) 1)) (<= (bottom b2) (+ (top b1) 1)))))!\n",
+ "range": [
+  320,
+  1920
+ ]
+}

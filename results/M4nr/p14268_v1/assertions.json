@@ -1,0 +1,434 @@
+[
+ {
+  "type": "above",
+  "elements": [
+   "topbar",
+   "header"
+  ],
+  "rationale": "Top navigation bar sits above the dark header band",
+  "id": "p14268_v1:M4nr:000",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "header",
+   "cta"
+  ],
+  "rationale": "Header with logo precedes the 'Come worship' strip",
+  "id": "p14268_v1:M4nr:001",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "cta",
+   "feature"
+  ],
+  "rationale": "CTA strip precedes the green links / image feature section",
+  "id": "p14268_v1:M4nr:002",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "feature",
+   "gatherings"
+  ],
+  "rationale": "Feature section precedes 'Our Gatherings'",
+  "id": "p14268_v1:M4nr:003",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "gatherings",
+   "resources"
+  ],
+  "rationale": "'Our Gatherings' precedes 'Recommended Resources'",
+  "id": "p14268_v1:M4nr:004",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "topbar"
+  ],
+  "rationale": "Full-width top bar must not cause horizontal scrolling",
+  "id": "p14268_v1:M4nr:005",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Full-width header band",
+  "id": "p14268_v1:M4nr:006",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "rationale": "Fixed-size logo block must fit within the window",
+  "id": "p14268_v1:M4nr:007",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "cta"
+  ],
+  "rationale": "Full-width CTA strip",
+  "id": "p14268_v1:M4nr:008",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "feature"
+  ],
+  "rationale": "Full-width feature section",
+  "id": "p14268_v1:M4nr:009",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "gatherings"
+  ],
+  "rationale": "Full-width gatherings section",
+  "id": "p14268_v1:M4nr:010",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "gatherings-row"
+  ],
+  "rationale": "Row of three gathering columns must fit the window",
+  "id": "p14268_v1:M4nr:011",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "resources"
+  ],
+  "rationale": "Full-width resources section",
+  "id": "p14268_v1:M4nr:012",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Nav items are separate horizontal entries",
+  "id": "p14268_v1:M4nr:013",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Nav items are separate horizontal entries",
+  "id": "p14268_v1:M4nr:014",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Nav items are separate horizontal entries",
+  "id": "p14268_v1:M4nr:015",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Nav items in one centered row on desktop",
+  "id": "p14268_v1:M4nr:016",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Nav items in one centered row on desktop",
+  "id": "p14268_v1:M4nr:017",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Nav items in one centered row on desktop",
+  "id": "p14268_v1:M4nr:018",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "nav-item-1",
+   "topbar"
+  ],
+  "rationale": "Nav item drawn inside the top bar",
+  "id": "p14268_v1:M4nr:019",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "topbar"
+  ],
+  "rationale": "Nav item drawn inside the top bar",
+  "id": "p14268_v1:M4nr:020",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "social"
+  ],
+  "rationale": "Logo at left and social icons at right of header do not collide",
+  "id": "p14268_v1:M4nr:021",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "social",
+   "header"
+  ],
+  "rationale": "Social icons drawn inside the header band",
+  "id": "p14268_v1:M4nr:022",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "social-1",
+   "social-2"
+  ],
+  "rationale": "Social icons are separate circles in a row",
+  "id": "p14268_v1:M4nr:023",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "social-2",
+   "social-3"
+  ],
+  "rationale": "Social icons are separate circles in a row",
+  "id": "p14268_v1:M4nr:024",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "cta-title",
+   "visit-btn"
+  ],
+  "rationale": "CTA title and VISIT button are distinct",
+  "id": "p14268_v1:M4nr:025",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "cta-title",
+   "visit-btn"
+  ],
+  "rationale": "VISIT button sits right of the title on desktop",
+  "id": "p14268_v1:M4nr:026",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "visit-btn",
+   "cta"
+  ],
+  "rationale": "VISIT button drawn inside the light CTA strip",
+  "id": "p14268_v1:M4nr:027",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "links-panel",
+   "feature-image"
+  ],
+  "rationale": "Green links panel and image are separate halves",
+  "id": "p14268_v1:M4nr:028",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "links-panel",
+   "feature-image"
+  ],
+  "rationale": "Green panel left, image right on desktop",
+  "id": "p14268_v1:M4nr:029",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "links-grid",
+   "links-panel"
+  ],
+  "rationale": "Link icons grid drawn inside the green panel",
+  "id": "p14268_v1:M4nr:030",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "link-1",
+   "link-2"
+  ],
+  "rationale": "Grid link items do not collide",
+  "id": "p14268_v1:M4nr:031",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "link-1",
+   "link-3"
+  ],
+  "rationale": "Second row of links below the first",
+  "id": "p14268_v1:M4nr:032",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "gatherings-title",
+   "gatherings-bar"
+  ],
+  "rationale": "Title above the small accent bar",
+  "id": "p14268_v1:M4nr:033",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "gatherings-bar",
+   "gatherings-row"
+  ],
+  "rationale": "Accent bar above the three gathering columns",
+  "id": "p14268_v1:M4nr:034",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "gathering-1",
+   "gathering-2"
+  ],
+  "rationale": "Gathering columns do not collide",
+  "id": "p14268_v1:M4nr:035",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "gathering-2",
+   "gathering-3"
+  ],
+  "rationale": "Gathering columns do not collide",
+  "id": "p14268_v1:M4nr:036",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "gathering-1",
+   "gathering-2"
+  ],
+  "rationale": "Three gathering columns side by side on desktop",
+  "id": "p14268_v1:M4nr:037",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "gathering-2",
+   "gathering-3"
+  ],
+  "rationale": "Three gathering columns side by side on desktop",
+  "id": "p14268_v1:M4nr:038",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "equal_width",
+  "elements": [
+   "gathering-btn-1",
+   "gathering-btn-2"
+  ],
+  "rationale": "Gathering buttons are equally wide outlined boxes",
+  "id": "p14268_v1:M4nr:039",
+  "page_id": "p14268_v1",
+  "source": "M4nr"
+ }
+]

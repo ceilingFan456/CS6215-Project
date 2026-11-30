@@ -1,0 +1,86 @@
+[
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "widths": [
+   320.0,
+   1205.0
+  ],
+  "method": "M3",
+  "evidence": "Fixed-width layout puts the sidebar's right edge at x=1194, so it sticks out of narrower windows and forces horizontal scrolling.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   320.0,
+   1205.0
+  ],
+  "method": "M3",
+  "evidence": "The page container is a fixed 1108px wide starting at x=86 and does not shrink with the window.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header-inner"
+  ],
+  "widths": [
+   320.0,
+   1205.0
+  ],
+  "method": "M3",
+  "evidence": "The header inner container is fixed width (86 to 1194) and overflows narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   320.0,
+   825.0
+  ],
+  "method": "M3",
+  "evidence": "The main column is a fixed 728px wide (86 to 814); its text and hero image are cut off at 320 and 768 px.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "widths": [
+   320.0,
+   825.0
+  ],
+  "method": "M3",
+  "evidence": "The hero image is a fixed 728px wide and overflows the window on small screens.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   320.0,
+   718.0
+  ],
+  "method": "M3",
+  "evidence": "The nav does not wrap; its right edge at x=707 is clipped at small widths (only 'Ho' is visible at 320 px).",
+  "assertion_id": null
+ }
+]

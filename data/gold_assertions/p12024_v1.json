@@ -1,0 +1,518 @@
+[
+ {
+  "id": "p12024_v1:gold:000",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "header",
+   "wrapper"
+  ],
+  "rationale": "Reference: the logo header band, ending at the thin rule at y~354, sits above the whole sidebar+content area.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:001",
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Reference: the header band and its divider rule span the full 1280 px page width.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:002",
+  "page_id": "p12024_v1",
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Reference: the centered blue logo block is drawn inside the header band, above the separator rule.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p12024_v1:gold:003",
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "wrapper"
+  ],
+  "rationale": "Reference: the outermost content container (40 px margins, x 40-1240) below the header must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p12024_v1:gold:004",
+  "page_id": "p12024_v1",
+  "type": "left_of",
+  "elements": [
+   "sidebar",
+   "main"
+  ],
+  "rationale": "Reference: two-column layout with the narrow sidebar on the left (x 40-244) and the main column on the right (x 340-1240).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:005",
+  "page_id": "p12024_v1",
+  "type": "same_row",
+  "elements": [
+   "sidebar",
+   "main"
+  ],
+  "rationale": "Reference: sidebar and main column both start at y~394, side by side.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:006",
+  "page_id": "p12024_v1",
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Reference: sidebar and main column are separate columns with a gutter between them.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:007",
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "rationale": "Reference: the wide main column extends to the right margin (x 1240) and must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p12024_v1:gold:008",
+  "page_id": "p12024_v1",
+  "type": "contained",
+  "elements": [
+   "cart-items",
+   "cart"
+  ],
+  "rationale": "Reference: '0 items' text is drawn inside the bordered cart box.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:009",
+  "page_id": "p12024_v1",
+  "type": "contained",
+  "elements": [
+   "cart-total",
+   "cart"
+  ],
+  "rationale": "Reference: '$ 0.00' text is drawn inside the bordered cart box.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:010",
+  "page_id": "p12024_v1",
+  "type": "left_of",
+  "elements": [
+   "cart-items",
+   "cart-total"
+  ],
+  "rationale": "Reference: '0 items' on the left and '$ 0.00' on the right inside the cart box.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:011",
+  "page_id": "p12024_v1",
+  "type": "same_row",
+  "elements": [
+   "cart-items",
+   "cart-total"
+  ],
+  "rationale": "Reference: item count and total are on one line in the cart box.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:012",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "cart",
+   "shop-title"
+  ],
+  "rationale": "Reference: the bordered cart box sits above the 'Shop' heading in the sidebar.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:013",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "shop-title",
+   "nav-item-1"
+  ],
+  "rationale": "Reference: the 'Shop' heading with its underline comes before 'All Products'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:014",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Reference: vertical menu, 'All Products' above 'Enamel Pins'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:015",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Reference: 'Enamel Pins' above 'Apparel'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:016",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Reference: 'Apparel' above 'Acrylic Charms'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:017",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "nav-item-4",
+   "pages-title"
+  ],
+  "rationale": "Reference: the Shop menu ends with 'Acrylic Charms' before the 'Pages' heading.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:018",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "pages-title",
+   "nav-item-5"
+  ],
+  "rationale": "Reference: the 'Pages' heading with its underline comes before 'About'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:019",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "nav-item-5",
+   "nav-item-6"
+  ],
+  "rationale": "Reference: 'About' above 'Etsy'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:020",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "nav-item-6",
+   "nav-item-7"
+  ],
+  "rationale": "Reference: 'Etsy' above 'Contact'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:021",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "nav-item-7",
+   "nav-item-8"
+  ],
+  "rationale": "Reference: 'Contact' above 'Back to Site'.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:022",
+  "page_id": "p12024_v1",
+  "type": "in_viewport",
+  "elements": [
+   "slider"
+  ],
+  "rationale": "Reference: the wide 900 px hero slider must stay inside the page horizontally.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": true
+ },
+ {
+  "id": "p12024_v1:gold:023",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "slider",
+   "dots"
+  ],
+  "rationale": "Reference: the four pagination dots sit centered just below the slider.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:024",
+  "page_id": "p12024_v1",
+  "type": "left_of",
+  "elements": [
+   "dot-1",
+   "dot-2"
+  ],
+  "rationale": "Reference: the slider dots form one horizontal row, dot 1 leftmost.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:025",
+  "page_id": "p12024_v1",
+  "type": "left_of",
+  "elements": [
+   "dot-2",
+   "dot-3"
+  ],
+  "rationale": "Reference: dot 2 is left of dot 3 in the horizontal dot row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:026",
+  "page_id": "p12024_v1",
+  "type": "left_of",
+  "elements": [
+   "dot-3",
+   "dot-4"
+  ],
+  "rationale": "Reference: dot 3 is left of dot 4 in the horizontal dot row.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:027",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "dots",
+   "featured-title"
+  ],
+  "rationale": "Reference: the 'Featured Products' heading is below the slider dots.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:028",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "featured-title",
+   "card-1"
+  ],
+  "rationale": "Reference: the product card grid starts below the 'Featured Products' heading.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:029",
+  "page_id": "p12024_v1",
+  "type": "left_of",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Reference: in the first product row, card 1 (Spoopy pin) is left of card 2 (Nook Phone keychain).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:030",
+  "page_id": "p12024_v1",
+  "type": "left_of",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Reference: in the first product row, card 2 is left of card 3 (Nook Phone pins).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:031",
+  "page_id": "p12024_v1",
+  "type": "same_row",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Reference: cards 1 and 2 are top-aligned in the first row at y~1042.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:032",
+  "page_id": "p12024_v1",
+  "type": "same_row",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Reference: cards 2 and 3 are top-aligned in the first row at y~1042.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:033",
+  "page_id": "p12024_v1",
+  "type": "non_overlap",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Reference: adjacent product cards are separated by a ~20 px gutter.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:034",
+  "page_id": "p12024_v1",
+  "type": "non_overlap",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Reference: adjacent product cards are separated by a ~20 px gutter.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:035",
+  "page_id": "p12024_v1",
+  "type": "equal_width",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Reference: the 3-column product grid has equally wide cards (~287 px).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:036",
+  "page_id": "p12024_v1",
+  "type": "equal_width",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Reference: the 3-column product grid has equally wide cards (~287 px).",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:037",
+  "page_id": "p12024_v1",
+  "type": "above",
+  "elements": [
+   "card-1",
+   "card-4"
+  ],
+  "rationale": "Reference: card 4 (K.K. Slider pins) wraps to a second row directly below card 1.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:038",
+  "page_id": "p12024_v1",
+  "type": "equal_width",
+  "elements": [
+   "card-1",
+   "card-4"
+  ],
+  "rationale": "Reference: the second-row card has the same column width as card 1 above it.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ },
+ {
+  "id": "p12024_v1:gold:039",
+  "page_id": "p12024_v1",
+  "type": "contained",
+  "elements": [
+   "sold-out",
+   "card-4-img"
+  ],
+  "rationale": "Reference: the 'SOLD OUT' badge is drawn inside the top-right corner of card 4's image.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false
+ }
+]

@@ -1,0 +1,435 @@
+[
+ {
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Centered page wrapper must not cause horizontal scrolling",
+  "id": "p10582_v1:M4:000",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Header band spans the page width",
+  "id": "p10582_v1:M4:001",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "rationale": "Dark nav bar spans the page width",
+  "id": "p10582_v1:M4:002",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "rationale": "Main content area within page",
+  "id": "p10582_v1:M4:003",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "footer"
+  ],
+  "rationale": "Dark footer bar spans the page width",
+  "id": "p10582_v1:M4:004",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "search"
+  ],
+  "rationale": "Fixed-width search box must stay on screen",
+  "id": "p10582_v1:M4:005",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "rationale": "Sidebar column must stay on screen",
+  "id": "p10582_v1:M4:006",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "header",
+   "nav"
+  ],
+  "rationale": "Header with logo/title sits above nav bar",
+  "id": "p10582_v1:M4:007",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav",
+   "content"
+  ],
+  "rationale": "Nav bar sits above content",
+  "id": "p10582_v1:M4:008",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "content",
+   "footer"
+  ],
+  "rationale": "Footer at bottom of page",
+  "id": "p10582_v1:M4:009",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "site-title"
+  ],
+  "rationale": "Logo beside site title",
+  "id": "p10582_v1:M4:010",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "logo",
+   "site-title"
+  ],
+  "rationale": "Logo to the left of the title",
+  "id": "p10582_v1:M4:011",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "search",
+   "nav"
+  ],
+  "rationale": "Search field is drawn inside the dark nav bar",
+  "id": "p10582_v1:M4:012",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "search-btn",
+   "nav"
+  ],
+  "rationale": "Orange search button inside nav bar",
+  "id": "p10582_v1:M4:013",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "search",
+   "search-btn"
+  ],
+  "rationale": "Search input and button adjacent, not overlapping",
+  "id": "p10582_v1:M4:014",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Consecutive nav items",
+  "id": "p10582_v1:M4:015",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Consecutive nav items",
+  "id": "p10582_v1:M4:016",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Consecutive nav items",
+  "id": "p10582_v1:M4:017",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-4",
+   "search"
+  ],
+  "rationale": "Menu items must not collide with search box",
+  "id": "p10582_v1:M4:018",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "nav-item-1",
+   "nav-item-4"
+  ],
+  "rationale": "Menu items in one row on desktop",
+  "id": "p10582_v1:M4:019",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Menu order left to right",
+  "id": "p10582_v1:M4:020",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Menu order left to right",
+  "id": "p10582_v1:M4:021",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-4",
+   "search"
+  ],
+  "rationale": "Search box at right end of nav",
+  "id": "p10582_v1:M4:022",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Main column and sidebar are separate regions",
+  "id": "p10582_v1:M4:023",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Two-column desktop layout with sidebar on right",
+  "id": "p10582_v1:M4:024",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Columns start at same height",
+  "id": "p10582_v1:M4:025",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "archive-title",
+   "post-1"
+  ],
+  "rationale": "Archive title above post",
+  "id": "p10582_v1:M4:026",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "read-more",
+   "post-1"
+  ],
+  "rationale": "Read more button inside post box",
+  "id": "p10582_v1:M4:027",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "widget-upcoming",
+   "widget-congress"
+  ],
+  "rationale": "Sidebar widgets stacked",
+  "id": "p10582_v1:M4:028",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "widget-congress",
+   "widget-camp"
+  ],
+  "rationale": "Sidebar widgets stacked",
+  "id": "p10582_v1:M4:029",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "widget-camp",
+   "widget-remote"
+  ],
+  "rationale": "Sidebar widgets stacked",
+  "id": "p10582_v1:M4:030",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "widget-remote",
+   "widget-other"
+  ],
+  "rationale": "Sidebar widgets stacked",
+  "id": "p10582_v1:M4:031",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "widget-other",
+   "widget-subscribe"
+  ],
+  "rationale": "Sidebar widgets stacked",
+  "id": "p10582_v1:M4:032",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "events-img",
+   "cap-1"
+  ],
+  "rationale": "Captions under the events image",
+  "id": "p10582_v1:M4:033",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "cap-1",
+   "cap-2"
+  ],
+  "rationale": "Two captions side by side",
+  "id": "p10582_v1:M4:034",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "cap-1",
+   "cap-2"
+  ],
+  "rationale": "Captions in two columns",
+  "id": "p10582_v1:M4:035",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "equal_width",
+  "elements": [
+   "cap-1",
+   "cap-2"
+  ],
+  "rationale": "Captions split width equally",
+  "id": "p10582_v1:M4:036",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "congress-1",
+   "congress-2"
+  ],
+  "rationale": "List items stacked",
+  "id": "p10582_v1:M4:037",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "camp-1",
+   "camp-2"
+  ],
+  "rationale": "List items stacked",
+  "id": "p10582_v1:M4:038",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "widget-subscribe",
+   "sidebar"
+  ],
+  "rationale": "Subscribe widget in sidebar",
+  "id": "p10582_v1:M4:039",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ }
+]

@@ -1,0 +1,61 @@
+[
+ {
+  "page_id": "p1_v1",
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "widths": [
+   500,
+   500
+  ],
+  "method": "M1",
+  "evidence": "fake cex at 500px",
+  "assertion_id": "p1_v1:M1:001"
+ },
+ {
+  "page_id": "p1_v1",
+  "type": "non_overlap",
+  "elements": [
+   "sidebar",
+   "main"
+  ],
+  "widths": [
+   600,
+   600
+  ],
+  "method": "M1",
+  "evidence": "fake cex at 600px",
+  "assertion_id": "p1_v1:M1:002"
+ },
+ {
+  "page_id": "p1_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   800,
+   800
+  ],
+  "method": "M1",
+  "evidence": "fake cex at 800px",
+  "assertion_id": "p1_v1:M1:003"
+ },
+ {
+  "page_id": "p1_v1",
+  "type": "above",
+  "elements": [
+   "main",
+   "footer"
+  ],
+  "widths": [
+   500,
+   500
+  ],
+  "method": "M1",
+  "evidence": "fake cex at 500px",
+  "assertion_id": "p1_v1:M1:004"
+ }
+]

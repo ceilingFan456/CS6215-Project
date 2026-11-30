@@ -1,0 +1,14 @@
+diff --git a/src/z3.rkt b/src/z3.rkt
+index 7f219f1..b771bd7 100644
+--- a/src/z3.rkt
++++ b/src/z3.rkt
+@@ -75,7 +75,9 @@
+     [_
+      (match input
+        ['(get-model)
++        ;; [compat] Z3 >= 4.8 prints "(model (define-fun ...) ...)"; skip the leading 'model symbol
+         (for/hash ([entry msg]
++                #:when (pair? entry)
+                 #:when (equal? (first entry) 'define-fun)
+                 #:when (null? (third entry)))
+           (match-define `(define-fun ,const ,_ ,_ ,val) entry)

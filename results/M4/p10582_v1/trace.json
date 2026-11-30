@@ -1,0 +1,274 @@
+{
+ "page_id": "p10582_v1",
+ "method": "M4",
+ "synthesis": [
+  {
+   "attempt": 0,
+   "cache_key": "aef548479bc3c7b95eeb1472dbaa78eb1cbeda1ed4214354b5c90ed15915865e",
+   "n_valid": 40,
+   "problems": []
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "verified": 40,
+   "cex": 7,
+   "judgments": [
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "page"
+      ],
+      "rationale": "Centered page wrapper must not cause horizontal scrolling",
+      "id": "p10582_v1:M4:000",
+      "page_id": "p10582_v1",
+      "source": "M4"
+     },
+     "cex_width": 1066.0,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       25.0,
+       1080.0,
+       1312.0
+      ]
+     },
+     "browser_vw": 1066,
+     "browser_boxes": {
+      "page": [
+       0,
+       25,
+       1080,
+       1312
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1066,
+     "verdict": "real_bug",
+     "explanation": "The page wrapper has a fixed width of 1080 px, so at a 1066 px window it overflows to the right by 14 px and forces horizontal scrolling; the search button is clipped at the window edge. The reference intends a centered wrapper that fits the window, and the defect policy counts horizontal overflow at any width from 320 px up as a defect, so the relation is correct and the re-implementation is at fault.",
+     "revised": null,
+     "cache_key": "5798b538276d596c6e175bddc6d0a03bbc1a46beda5c5fd44006a7318dc445da"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "header"
+      ],
+      "rationale": "Header band spans the page width",
+      "id": "p10582_v1:M4:001",
+      "page_id": "p10582_v1",
+      "source": "M4"
+     },
+     "cex_width": 1067.6004,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       25.0,
+       1080.0,
+       163.0
+      ]
+     },
+     "browser_vw": 1067,
+     "browser_boxes": {
+      "header": [
+       0,
+       25,
+       1080,
+       163
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1067,
+     "verdict": "real_bug",
+     "explanation": "The header keeps a fixed 1080 px width, so at a 1067 px window its right edge sits at 1080 px and sticks out of the viewport, forcing horizontal scrolling (the search button is visibly clipped). Under the study's policy, horizontal overflow at any width from 320 px up is a genuine defect, and in_viewport(header) correctly captures the intended layout.",
+     "revised": null,
+     "cache_key": "133a199f01c8e6aec6e28e66131e8e1c1c2a1c8b210bf963393575b42d6447ce"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "nav"
+      ],
+      "rationale": "Dark nav bar spans the page width",
+      "id": "p10582_v1:M4:002",
+      "page_id": "p10582_v1",
+      "source": "M4"
+     },
+     "cex_width": 1077.9242,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       163.0,
+       1080.0,
+       213.0
+      ]
+     },
+     "browser_vw": 1077,
+     "browser_boxes": {
+      "nav": [
+       0,
+       163,
+       1080,
+       213
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1077,
+     "verdict": "real_bug",
+     "explanation": "The nav keeps a fixed 1080 px width, so at a 1077 px window it extends to x=1080 and sticks out 3 px past the viewport, forcing horizontal scrolling. The defect policy counts any horizontal overflow from 320 px up as a defect, even when it comes from a fixed width, and the relation correctly captures the intent that the nav bar stays within the window.",
+     "revised": null,
+     "cache_key": "a4dde9ce862c39b85d4a81288b26a62151fe4ee43a484147233ad538d94d1a6e"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "content"
+      ],
+      "rationale": "Main content area within page",
+      "id": "p10582_v1:M4:003",
+      "page_id": "p10582_v1",
+      "source": "M4"
+     },
+     "cex_width": 1066.0,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       213.0,
+       1080.0,
+       1226.0
+      ]
+     },
+     "browser_vw": 1066,
+     "browser_boxes": {
+      "content": [
+       0,
+       213,
+       1080,
+       1226
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1066,
+     "verdict": "real_bug",
+     "explanation": "The reference intends the main content area to sit fully inside the window. At 1066 px the re-implementation keeps a fixed 1080 px width, so content spans 0\u20131080 and sticks out 14 px past the viewport, forcing horizontal scrolling; the defect policy counts this as a defect even when a fixed width makes it unavoidable.",
+     "revised": null,
+     "cache_key": "6150ccdcaffe18db0e45f9f08e6ee0c82a01607c047d3f549986c0bf858476ca"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "footer"
+      ],
+      "rationale": "Dark footer bar spans the page width",
+      "id": "p10582_v1:M4:004",
+      "page_id": "p10582_v1",
+      "source": "M4"
+     },
+     "cex_width": 1066.5,
+     "cex_boxes": {
+      "b1": [
+       0.0,
+       1271.0,
+       1080.0,
+       1312.0
+      ]
+     },
+     "browser_vw": 1066,
+     "browser_boxes": {
+      "footer": [
+       0,
+       1271,
+       1080,
+       1312
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1066,
+     "verdict": "real_bug",
+     "explanation": "The reference shows the footer as a full-width bar inside the page container, so it should never stick out of the window. At 1066 px the footer keeps a fixed 1080 px width, overflows the viewport to x=1080, and forces horizontal scrolling, which the defect policy counts as a defect.",
+     "revised": null,
+     "cache_key": "a2ec90136293786da6dfe522fb8ae7857ddcd696354843d51fae12da97caa810"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "search"
+      ],
+      "rationale": "Fixed-width search box must stay on screen",
+      "id": "p10582_v1:M4:005",
+      "page_id": "p10582_v1",
+      "source": "M4"
+     },
+     "cex_width": 1040.9279,
+     "cex_boxes": {
+      "b1": [
+       802.0,
+       171.0,
+       1043.0,
+       199.0
+      ]
+     },
+     "browser_vw": 1040,
+     "browser_boxes": {
+      "search": [
+       802,
+       171,
+       1043,
+       199
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 1040,
+     "verdict": "real_bug",
+     "explanation": "At 1040 px the search box spans to x=1043, past the 1040 px window edge, so it forces horizontal scrolling; the page container also appears not to shrink (sidebar and footer text are cut off on the right). The reference keeps search fully on screen, and the defect policy treats horizontal overflow as a defect even when a fixed width causes it.",
+     "revised": null,
+     "cache_key": "7c01fd19f8fea4f60d8f8ef7859be7dfa8448eb66ba46e0dfba88cdd7201155d"
+    },
+    {
+     "assertion": {
+      "type": "in_viewport",
+      "elements": [
+       "sidebar"
+      ],
+      "rationale": "Sidebar column must stay on screen",
+      "id": "p10582_v1:M4:006",
+      "page_id": "p10582_v1",
+      "source": "M4"
+     },
+     "cex_width": 380.4725,
+     "cex_boxes": {
+      "b1": [
+       729.0,
+       213.0,
+       1055.0,
+       1226.0
+      ]
+     },
+     "browser_vw": 380,
+     "browser_boxes": {
+      "sidebar": [
+       729,
+       213,
+       1055,
+       1226
+      ]
+     },
+     "holds_in_browser": false,
+     "witness_width": 380,
+     "verdict": "real_bug",
+     "explanation": "The reference intends the sidebar to be visible inside the page. At 380 px the re-implementation keeps a fixed-width two-column layout, which places the sidebar at x=729\u20131055, entirely off-screen, and forces horizontal scrolling. Under policy (1), horizontal overflow at any width from 320 px up is a defect.",
+     "revised": null,
+     "cache_key": "765d217a297a702ce077864b8f66a3ef0e3e09845bb635d0875bfddaab066efb"
+    }
+   ]
+  }
+ ],
+ "dropped": []
+}

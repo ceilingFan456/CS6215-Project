@@ -1,0 +1,17 @@
+{
+ "method": "M4nr",
+ "page_id": "p1_v1",
+ "wall_seconds": 300.0,
+ "solver_calls": 10,
+ "solver_seconds": 200.0,
+ "llm_calls": 1,
+ "input_tokens": 12000,
+ "output_tokens": 2000,
+ "extra": {
+  "assertions_initial": 8,
+  "refine_rounds": 0,
+  "revised": 0,
+  "dropped": 0,
+  "confirmed_bugs": 4
+ }
+}

@@ -1,0 +1,440 @@
+[
+ {
+  "type": "above",
+  "elements": [
+   "header",
+   "nav"
+  ],
+  "rationale": "Header with logo and title sits above the dark nav bar",
+  "id": "p10582_v1:M4:000",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav",
+   "content"
+  ],
+  "rationale": "Nav bar precedes the content area",
+  "id": "p10582_v1:M4:001",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "content",
+   "footer"
+  ],
+  "rationale": "Footer bar is at the bottom below content",
+  "id": "p10582_v1:M4:002",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Centered page box must not overflow the window",
+  "id": "p10582_v1:M4:003",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "rationale": "Full-width nav bar stays within window",
+  "id": "p10582_v1:M4:004",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "site-title"
+  ],
+  "rationale": "Blue logo is left of the blog title",
+  "id": "p10582_v1:M4:005",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Logo drawn inside header",
+  "id": "p10582_v1:M4:006",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "site-title",
+   "header"
+  ],
+  "rationale": "Title drawn inside header",
+  "id": "p10582_v1:M4:007",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Consecutive nav items ABOUT/CCC",
+  "id": "p10582_v1:M4:008",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Consecutive nav items CCC/ORGA-TEAMS",
+  "id": "p10582_v1:M4:009",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Consecutive nav items ORGA-TEAMS/RECORDINGS",
+  "id": "p10582_v1:M4:010",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-4",
+   "search"
+  ],
+  "rationale": "Search box does not collide with nav items",
+  "id": "p10582_v1:M4:011",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "search",
+   "search-btn"
+  ],
+  "rationale": "Orange button beside the search field",
+  "id": "p10582_v1:M4:012",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "search-btn",
+   "nav"
+  ],
+  "rationale": "Search button sits inside the dark nav bar",
+  "id": "p10582_v1:M4:013",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "search",
+   "nav"
+  ],
+  "rationale": "Search field sits inside the dark nav bar",
+  "id": "p10582_v1:M4:014",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "nav-item-1",
+   "nav-item-4"
+  ],
+  "rationale": "Nav items form a single row on desktop",
+  "id": "p10582_v1:M4:015",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-4",
+   "search"
+  ],
+  "rationale": "Search is right-aligned after menu items",
+  "id": "p10582_v1:M4:016",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "search",
+   "search-btn"
+  ],
+  "rationale": "Search field and button share a row",
+  "id": "p10582_v1:M4:017",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "search",
+   "search-btn"
+  ],
+  "rationale": "Button to the right of field",
+  "id": "p10582_v1:M4:018",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Main column and sidebar are separate regions",
+  "id": "p10582_v1:M4:019",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Two-column desktop layout with sidebar on right",
+  "id": "p10582_v1:M4:020",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Main and sidebar start at same height",
+  "id": "p10582_v1:M4:021",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "archive-title",
+   "post-1"
+  ],
+  "rationale": "Archive heading above the post",
+  "id": "p10582_v1:M4:022",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "read-more",
+   "post-1"
+  ],
+  "rationale": "Read more button inside the gray post box",
+  "id": "p10582_v1:M4:023",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "cap-1",
+   "cap-2"
+  ],
+  "rationale": "Two captions under the events image side by side",
+  "id": "p10582_v1:M4:024",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "events-img",
+   "cap-1"
+  ],
+  "rationale": "Captions below the image",
+  "id": "p10582_v1:M4:025",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "cap-1",
+   "cap-2"
+  ],
+  "rationale": "Captions on one row",
+  "id": "p10582_v1:M4:026",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "widget-upcoming",
+   "widget-congress"
+  ],
+  "rationale": "Sidebar widget order",
+  "id": "p10582_v1:M4:027",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "widget-congress",
+   "widget-camp"
+  ],
+  "rationale": "Sidebar widget order",
+  "id": "p10582_v1:M4:028",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "widget-camp",
+   "widget-remote"
+  ],
+  "rationale": "Sidebar widget order",
+  "id": "p10582_v1:M4:029",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "widget-remote",
+   "widget-other"
+  ],
+  "rationale": "Sidebar widget order",
+  "id": "p10582_v1:M4:030",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "widget-other",
+   "widget-subscribe"
+  ],
+  "rationale": "Subscribe is the last widget",
+  "id": "p10582_v1:M4:031",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "congress-1",
+   "congress-2"
+  ],
+  "rationale": "Stacked list items",
+  "id": "p10582_v1:M4:032",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "congress-3",
+   "congress-4"
+  ],
+  "rationale": "Stacked list items",
+  "id": "p10582_v1:M4:033",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "camp-1",
+   "camp-2"
+  ],
+  "rationale": "Stacked list items",
+  "id": "p10582_v1:M4:034",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "other-2",
+   "other-3"
+  ],
+  "rationale": "Stacked list items",
+  "id": "p10582_v1:M4:035",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "widget-subscribe",
+   "sidebar"
+  ],
+  "rationale": "Widgets inside sidebar column",
+  "id": "p10582_v1:M4:036",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "sidebar",
+   "content"
+  ],
+  "rationale": "Sidebar inside content area",
+  "id": "p10582_v1:M4:037",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "main",
+   "content"
+  ],
+  "rationale": "Main column inside content area",
+  "id": "p10582_v1:M4:038",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "events-img",
+   "widget-upcoming"
+  ],
+  "rationale": "Image inside upcoming widget",
+  "id": "p10582_v1:M4:039",
+  "page_id": "p10582_v1",
+  "source": "M4"
+ }
+]

@@ -1,0 +1,3 @@
+(define-test (t b1 b2)
+  (=> (matches b1 (id header)) (matches b2 (id cta))
+      (<= (bottom b1) (+ (top b2) 1))))

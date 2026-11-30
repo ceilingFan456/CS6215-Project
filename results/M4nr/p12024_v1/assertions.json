@@ -1,0 +1,437 @@
+[
+ {
+  "type": "above",
+  "elements": [
+   "header",
+   "wrapper"
+  ],
+  "rationale": "Header with the logo sits above the sidebar and main content area",
+  "id": "p12024_v1:M4nr:000",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Full-width header must not overflow the window",
+  "id": "p12024_v1:M4nr:001",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "wrapper"
+  ],
+  "rationale": "Page wrapper holding the sidebar and main must fit in the window",
+  "id": "p12024_v1:M4nr:002",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "rationale": "Main content column must fit in the window",
+  "id": "p12024_v1:M4nr:003",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "rationale": "Sidebar must fit in the window",
+  "id": "p12024_v1:M4nr:004",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "rationale": "Large fixed-size logo block must not force horizontal scrolling",
+  "id": "p12024_v1:M4nr:005",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Logo is drawn inside the header band",
+  "id": "p12024_v1:M4nr:006",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "sidebar",
+   "main"
+  ],
+  "rationale": "Sidebar column is to the left of the main content on desktop",
+  "id": "p12024_v1:M4nr:007",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "sidebar",
+   "main"
+  ],
+  "rationale": "Sidebar and main start at the same height as two columns",
+  "id": "p12024_v1:M4nr:008",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "sidebar",
+   "main"
+  ],
+  "rationale": "Sidebar and main content must not collide",
+  "id": "p12024_v1:M4nr:009",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "cart-items",
+   "cart"
+  ],
+  "rationale": "Item count is drawn inside the bordered cart box",
+  "id": "p12024_v1:M4nr:010",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "cart-total",
+   "cart"
+  ],
+  "rationale": "Cart total is drawn inside the bordered cart box",
+  "id": "p12024_v1:M4nr:011",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "cart-items",
+   "cart-total"
+  ],
+  "rationale": "Item count and total are side by side in the cart box",
+  "id": "p12024_v1:M4nr:012",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "cart-items",
+   "cart-total"
+  ],
+  "rationale": "Item count appears left of the total",
+  "id": "p12024_v1:M4nr:013",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "cart",
+   "shop-title"
+  ],
+  "rationale": "Cart box is above the Shop heading",
+  "id": "p12024_v1:M4nr:014",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "shop-title",
+   "nav-item-1"
+  ],
+  "rationale": "Shop heading is above its links",
+  "id": "p12024_v1:M4nr:015",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Shop links are stacked vertically",
+  "id": "p12024_v1:M4nr:016",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Shop links are stacked vertically",
+  "id": "p12024_v1:M4nr:017",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Shop links are stacked vertically",
+  "id": "p12024_v1:M4nr:018",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav-item-4",
+   "pages-title"
+  ],
+  "rationale": "Pages heading follows the Shop links",
+  "id": "p12024_v1:M4nr:019",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "pages-title",
+   "nav-item-5"
+  ],
+  "rationale": "Pages heading is above its links",
+  "id": "p12024_v1:M4nr:020",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav-item-5",
+   "nav-item-6"
+  ],
+  "rationale": "Pages links are stacked vertically",
+  "id": "p12024_v1:M4nr:021",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav-item-6",
+   "nav-item-7"
+  ],
+  "rationale": "Pages links are stacked vertically",
+  "id": "p12024_v1:M4nr:022",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav-item-7",
+   "nav-item-8"
+  ],
+  "rationale": "Pages links are stacked vertically",
+  "id": "p12024_v1:M4nr:023",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "slider",
+   "dots"
+  ],
+  "rationale": "Slider dots sit below the slider",
+  "id": "p12024_v1:M4nr:024",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "dots",
+   "featured-title"
+  ],
+  "rationale": "Featured Products heading is below the dots",
+  "id": "p12024_v1:M4nr:025",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "featured-title",
+   "card-1"
+  ],
+  "rationale": "Product grid follows the heading",
+  "id": "p12024_v1:M4nr:026",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "dot-1",
+   "dot-2"
+  ],
+  "rationale": "Slider dots are in a horizontal row",
+  "id": "p12024_v1:M4nr:027",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "dot-2",
+   "dot-3"
+  ],
+  "rationale": "Slider dots are in a horizontal row",
+  "id": "p12024_v1:M4nr:028",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "dot-3",
+   "dot-4"
+  ],
+  "rationale": "Slider dots are in a horizontal row",
+  "id": "p12024_v1:M4nr:029",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Product cards must not collide",
+  "id": "p12024_v1:M4nr:030",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Product cards must not collide",
+  "id": "p12024_v1:M4nr:031",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Three product cards in a row on desktop",
+  "id": "p12024_v1:M4nr:032",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Three product cards in a row on desktop",
+  "id": "p12024_v1:M4nr:033",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "card-1",
+   "card-3"
+  ],
+  "rationale": "First three cards share a row",
+  "id": "p12024_v1:M4nr:034",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "equal_width",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Product cards are equally wide",
+  "id": "p12024_v1:M4nr:035",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "equal_width",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Product cards are equally wide",
+  "id": "p12024_v1:M4nr:036",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "card-1",
+   "card-4"
+  ],
+  "rationale": "Fourth card wraps to a second row below the first",
+  "id": "p12024_v1:M4nr:037",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "sold-out",
+   "card-4-img"
+  ],
+  "rationale": "SOLD OUT badge is drawn inside the product image",
+  "id": "p12024_v1:M4nr:038",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "card-3",
+   "main"
+  ],
+  "rationale": "Last card in the row stays inside the main column",
+  "id": "p12024_v1:M4nr:039",
+  "page_id": "p12024_v1",
+  "source": "M4nr"
+ }
+]

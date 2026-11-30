@@ -1,0 +1,29 @@
+[
+ {
+  "page": "p11791_v1",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 3518,
+   "output_tokens": 2661,
+   "seconds": 21.11
+  },
+  "stage": "accept",
+  "ok": false,
+  "accept_seconds": 17.1,
+  "errors": [
+   "         ([TEXT :x 948 :y 915/2 :w 6601/30 :h 20]))\n        ([LINE]\n         ([TEXT :x 948 :y 957/2 :w 323/6 :h 20]))))\n      ([BLOCK :x 847 :y 522 :w 347 :h 106 :elt 53]\n       ([BLOCK :x 847 :y 522 :w 85 :h 85 :elt 54])\n       ([BLOCK :x 948 :y 522 :w 246 :h 85 :elt 55]\n        ([LINE]\n         ([TEXT :x 948 :y 1047/2 :w 730/3 :h 20]))\n        ([LINE]\n         ([TEXT :x 948 :y 1089/2 :w 3173/15 :h 20]))\n        ([LINE]\n         ([TEXT :x 948 :y 1131/2 :w 4539/20 :h 20]))\n        ([LINE]\n         ([TEXT :x 948 :y 1173/2 :w 646/3 :h 20])))))\n     ([BLOCK :x 847 :y 658 :w 347 :h 122 :elt 56]\n      ([BLOCK :x 847 :y 658 :w 347 :h 28 :elt 57]\n       ([LINE]\n        ([TEXT :x 847 :y 1321/2 :w 621/5 :h 23])))\n      ([ANON]\n       ([LINE]\n        ([INLINE :x 847 :y 702 :w 173 :h 29 :elt 58]\n         ([LINE]\n          ([TEXT :x 847 :y 705 :w 8873/60 :h 23])))\n        ([INLINE :x 1020 :y 702 :w 173 :h 29 :elt 59]\n         ([LINE]\n          ([TEXT :x 1020 :y 705 :w 152/3 :h 23])))\n        ([TEXT :x 1193 :y 702 :w 0 :h 19]))\n       ([LINE]\n        ([INLINE :x 847 :y 741 :w 173 :h 29 :elt 60]\n         ([LINE]\n          ([TEXT :x 847 :y 744 :w 586/15 :h 23])))\n        ([INLINE :x 1020 :y 741 :w 173 :h 29 :elt 61]\n         ([LINE]\n          ([TEXT :x 1020 :y 744 :w 5893/60 :h 23])))))))\n    ([BLOCK :x 86 :y 3119/2 :w 1108 :h 0 :elt 62])))))\n[   0.000s] Read 1 documents with 63 elements, 184 boxes, 146 rules, and 8 fonts\n[   0.745s] Produced 7464 constraints of 66702 terms\n[   9.009s] Prepared 27159 constraints of 500092 terms\n[   6.346s] Found core with 5 constraints\nRejected."
+  ]
+ },
+ {
+  "page": "p11791_v1",
+  "attempt": 2,
+  "tokens": {
+   "input_tokens": 7281,
+   "output_tokens": 3544,
+   "seconds": 47.94
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 32.4
+ }
+]

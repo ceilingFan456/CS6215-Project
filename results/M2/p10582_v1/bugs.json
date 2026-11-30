@@ -1,0 +1,44 @@
+[
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   1066.0,
+   1066.0
+  ],
+  "method": "M2",
+  "evidence": "VizAssert counterexample at layout width 1066.0px",
+  "assertion_id": "p10582_v1:M2:046"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   1077.9242,
+   1077.9242
+  ],
+  "method": "M2",
+  "evidence": "VizAssert counterexample at layout width 1077.9px",
+  "assertion_id": "p10582_v1:M2:047"
+ },
+ {
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer"
+  ],
+  "widths": [
+   1066.5,
+   1066.5
+  ],
+  "method": "M2",
+  "evidence": "VizAssert counterexample at layout width 1066.5px",
+  "assertion_id": "p10582_v1:M2:048"
+ }
+]

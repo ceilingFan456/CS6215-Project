@@ -1,0 +1,102 @@
+[
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-1",
+    "nav-item-2"
+   ]
+  },
+  "probe": [
+   "nav-item-2",
+   "nav-item-1"
+  ],
+  "solver": "cex",
+  "cex_width": 1024.0,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-1",
+    "nav-item-2"
+   ],
+   "rationale": "In the horizontal nav bar, HOME comes before ABOUT from left to right."
+  },
+  "explanation": "In the reference design, nav-item-1 (HOME, x 76\u2013130) sits to the left of nav-item-2 (ABOUT, x 202\u2013264), so the relation has the element order reversed. The geometry is the same at 1024 and 1280 px, so the implementation matches the reference here and there is no defect."
+ },
+ {
+  "original": {
+   "type": "above",
+   "elements": [
+    "header",
+    "nav"
+   ]
+  },
+  "probe": [
+   "nav",
+   "header"
+  ],
+  "solver": "cex",
+  "cex_width": 1280.0,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "above",
+   "elements": [
+    "header",
+    "nav"
+   ],
+   "rationale": "The header band with the logo and titles is stacked above the navigation bar in the reference design."
+  },
+  "explanation": "In the reference design the header (logo and titles, roughly y 0\u2013130) sits above the nav bar (y 140\u2013205), so the relation has its elements in the wrong order. The re-implementation matches the reference here."
+ },
+ {
+  "original": {
+   "type": "contained",
+   "elements": [
+    "logo",
+    "header"
+   ]
+  },
+  "probe": [
+   "header",
+   "logo"
+  ],
+  "solver": "cex",
+  "cex_width": 320.0,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "contained",
+   "elements": [
+    "logo",
+    "header"
+   ],
+   "rationale": "The reference design places the logo box within the header area (logo [41,4,241,120] lies inside header [0,0,1280,130])."
+  },
+  "explanation": "The relation has its elements in the wrong order. The header (0\u20131280 px wide) can never lie inside the 200 px logo, and the relation already fails at 1280 px. The reference shows the logo sitting inside the header band."
+ },
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-2",
+    "nav-item-3"
+   ]
+  },
+  "probe": [
+   "nav-item-3",
+   "nav-item-2"
+  ],
+  "solver": "cex",
+  "cex_width": 1280.0,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-2",
+    "nav-item-3"
+   ],
+   "rationale": "The desktop nav bar lists items in a single row in order; ABOUT (nav-item-2) ends before SERVICES (nav-item-3) starts."
+  },
+  "explanation": "In the reference, the nav items run in order HOME, ABOUT, SERVICES, RESOURCES, so nav-item-2 (ABOUT, x 202\u2013264) sits left of nav-item-3 (SERVICES, x 333\u2013424). The assertion has the element order reversed, and the implementation actually matches the reference."
+ }
+]

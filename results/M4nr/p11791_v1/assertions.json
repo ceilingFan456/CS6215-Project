@@ -1,0 +1,436 @@
+[
+ {
+  "type": "above",
+  "elements": [
+   "header",
+   "page"
+  ],
+  "rationale": "Header bar sits above the page content",
+  "id": "p11791_v1:M4nr:000",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Full-width header must not overflow the window",
+  "id": "p11791_v1:M4nr:001",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "header-inner"
+  ],
+  "rationale": "Centered header container must fit the window",
+  "id": "p11791_v1:M4nr:002",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Page wrapper must fit the window",
+  "id": "p11791_v1:M4nr:003",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "rationale": "Main article column must fit the window",
+  "id": "p11791_v1:M4nr:004",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "rationale": "Sidebar must fit the window",
+  "id": "p11791_v1:M4nr:005",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "rationale": "Large hero image must not force horizontal scrolling",
+  "id": "p11791_v1:M4nr:006",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "logo",
+   "nav"
+  ],
+  "rationale": "Logo block and nav links sit apart in the header",
+  "id": "p11791_v1:M4nr:007",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "logo",
+   "nav"
+  ],
+  "rationale": "Logo is left of navigation on desktop",
+  "id": "p11791_v1:M4nr:008",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Nav items are separate",
+  "id": "p11791_v1:M4nr:009",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Nav items are separate",
+  "id": "p11791_v1:M4nr:010",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Nav items are separate",
+  "id": "p11791_v1:M4nr:011",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "nav-item-1",
+   "nav-item-4"
+  ],
+  "rationale": "Nav items form one row on desktop",
+  "id": "p11791_v1:M4nr:012",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "nav",
+   "header"
+  ],
+  "rationale": "Navigation is drawn inside the header bar",
+  "id": "p11791_v1:M4nr:013",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Logo is drawn inside the header bar",
+  "id": "p11791_v1:M4nr:014",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Article column left of sidebar on desktop",
+  "id": "p11791_v1:M4nr:015",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Article and sidebar are side-by-side columns",
+  "id": "p11791_v1:M4nr:016",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "sidebar"
+  ],
+  "rationale": "Article and sidebar must not collide",
+  "id": "p11791_v1:M4nr:017",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "main",
+   "divider"
+  ],
+  "rationale": "Vertical divider separates main from sidebar",
+  "id": "p11791_v1:M4nr:018",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "divider",
+   "sidebar"
+  ],
+  "rationale": "Divider lies left of sidebar",
+  "id": "p11791_v1:M4nr:019",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "breadcrumb",
+   "title"
+  ],
+  "rationale": "Breadcrumb above title",
+  "id": "p11791_v1:M4nr:020",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "title",
+   "meta"
+  ],
+  "rationale": "Title above author/date",
+  "id": "p11791_v1:M4nr:021",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "meta",
+   "share"
+  ],
+  "rationale": "Meta above share buttons",
+  "id": "p11791_v1:M4nr:022",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "share",
+   "intro"
+  ],
+  "rationale": "Share buttons above intro",
+  "id": "p11791_v1:M4nr:023",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "intro",
+   "hero-image"
+  ],
+  "rationale": "Intro above hero image",
+  "id": "p11791_v1:M4nr:024",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "hero-image",
+   "content"
+  ],
+  "rationale": "Hero image above body text",
+  "id": "p11791_v1:M4nr:025",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "crumb-1",
+   "crumb-2"
+  ],
+  "rationale": "Breadcrumb items are separate",
+  "id": "p11791_v1:M4nr:026",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "crumb-3",
+   "crumb-4"
+  ],
+  "rationale": "Breadcrumb items are separate",
+  "id": "p11791_v1:M4nr:027",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "meta-author",
+   "meta-date"
+  ],
+  "rationale": "Author and date are separate",
+  "id": "p11791_v1:M4nr:028",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "share-1",
+   "share-2"
+  ],
+  "rationale": "Share icons are separate",
+  "id": "p11791_v1:M4nr:029",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "share-6",
+   "share-7"
+  ],
+  "rationale": "Share icons are separate",
+  "id": "p11791_v1:M4nr:030",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "share-1",
+   "share-7"
+  ],
+  "rationale": "Share icons form one row",
+  "id": "p11791_v1:M4nr:031",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "popular-title",
+   "post-1"
+  ],
+  "rationale": "Section title above first post",
+  "id": "p11791_v1:M4nr:032",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "post-1",
+   "post-2"
+  ],
+  "rationale": "Popular posts stacked vertically",
+  "id": "p11791_v1:M4nr:033",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "post-2",
+   "post-3"
+  ],
+  "rationale": "Popular posts stacked vertically",
+  "id": "p11791_v1:M4nr:034",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "post-3",
+   "post-4"
+  ],
+  "rationale": "Popular posts stacked vertically",
+  "id": "p11791_v1:M4nr:035",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "post-thumb-1",
+   "post-title-1"
+  ],
+  "rationale": "Thumbnail and title side by side without overlap",
+  "id": "p11791_v1:M4nr:036",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "popular-posts",
+   "categories"
+  ],
+  "rationale": "Popular posts above categories",
+  "id": "p11791_v1:M4nr:037",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "cat-1",
+   "cat-2"
+  ],
+  "rationale": "Category items in grid are separate",
+  "id": "p11791_v1:M4nr:038",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "cat-1",
+   "cat-3"
+  ],
+  "rationale": "Category grid rows stacked",
+  "id": "p11791_v1:M4nr:039",
+  "page_id": "p11791_v1",
+  "source": "M4nr"
+ }
+]

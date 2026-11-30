@@ -1,0 +1,102 @@
+[
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "logo",
+    "nav"
+   ]
+  },
+  "probe": [
+   "nav",
+   "logo"
+  ],
+  "solver": "cex",
+  "cex_width": 1438.14429,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "logo",
+    "nav"
+   ],
+   "rationale": "In the header the logo sits at the left and the navigation menu to its right."
+  },
+  "explanation": "The reference shows the logo at the left and the nav to its right, so the element order is reversed. At 1280 px the nav starts at 264 and the logo ends at 174, and at 1438 px the arrangement is the same, so nothing is defective."
+ },
+ {
+  "original": {
+   "type": "above",
+   "elements": [
+    "header",
+    "content"
+   ]
+  },
+  "probe": [
+   "content",
+   "header"
+  ],
+  "solver": "cex",
+  "cex_width": 1815.29043,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "above",
+   "elements": [
+    "header",
+    "content"
+   ],
+   "rationale": "The header bar is at the top of the page and the main content section begins below it."
+  },
+  "explanation": "The relation reverses the element order: in the reference the header sits at the top and the content starts directly below it (content top = header bottom = 89). The page at 1815 px shows this correct order, so there is no layout defect."
+ },
+ {
+  "original": {
+   "type": "contained",
+   "elements": [
+    "logo",
+    "header"
+   ]
+  },
+  "probe": [
+   "header",
+   "logo"
+  ],
+  "solver": "cex",
+  "cex_width": 1187.75184,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "contained",
+   "elements": [
+    "logo",
+    "header"
+   ],
+   "rationale": "The logo is drawn inside the header bar at the top-left of the page."
+  },
+  "explanation": "The relation has the element order reversed: the header is a full-width bar and cannot lie inside the 100x56 logo. It can never hold, at 1280 px or any other width. What the reference intends is that the logo lies inside the header, and the 1187 px render shows exactly that, with no defect."
+ },
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-1",
+    "nav-item-2"
+   ]
+  },
+  "probe": [
+   "nav-item-2",
+   "nav-item-1"
+  ],
+  "solver": "cex",
+  "cex_width": 1235.99332,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-1",
+    "nav-item-2"
+   ],
+   "rationale": "In the header nav row, Home (nav-item-1) comes before Sell Excess IT Equipment (nav-item-2), left to right."
+  },
+  "explanation": "The reference shows nav-item-1 (Home) to the left of nav-item-2 (Sell Excess IT Equipment), and the 1280 px geometry confirms it (353\u2013463 vs 507\u2013757). The relation has the element order reversed, so it fails even on the reference width, and the 1235 px rendering is a correct nav row."
+ }
+]

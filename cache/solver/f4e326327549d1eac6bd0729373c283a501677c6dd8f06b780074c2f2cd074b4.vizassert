@@ -1,0 +1,3 @@
+(define-test (t b1 b2)
+  (=> (matches b1 (id contact-title)) (matches b2 (id field-phone))
+      (or (<= (right b1) (+ (left b2) 1)) (<= (right b2) (+ (left b1) 1)) (<= (bottom b1) (+ (top b2) 1)) (<= (bottom b2) (+ (top b1) 1)))))

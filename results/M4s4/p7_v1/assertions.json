@@ -1,0 +1,436 @@
+[
+ {
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Page wrapper spans the full window width.",
+  "id": "p7_v1:M4:000",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Header bar spans the window width.",
+  "id": "p7_v1:M4:001",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "rationale": "Blue logo block sits at the top-right edge and must stay on screen.",
+  "id": "p7_v1:M4:002",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "rationale": "Main text column must not force horizontal scrolling.",
+  "id": "p7_v1:M4:003",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "related-card"
+  ],
+  "rationale": "Related card in the right column must stay within the window.",
+  "id": "p7_v1:M4:004",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "cards"
+  ],
+  "rationale": "Explore card row must not overflow the window.",
+  "id": "p7_v1:M4:005",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "header",
+   "title"
+  ],
+  "rationale": "Header sits above the large 'Bisagra' title.",
+  "id": "p7_v1:M4:006",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "title",
+   "main"
+  ],
+  "rationale": "Title is above the body text.",
+  "id": "p7_v1:M4:007",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "title",
+   "related"
+  ],
+  "rationale": "Title is above the RELATED column.",
+  "id": "p7_v1:M4:008",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "related-card",
+   "explore"
+  ],
+  "rationale": "Related card with its rule comes before the EXPLORE heading.",
+  "id": "p7_v1:M4:009",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "explore",
+   "cards"
+  ],
+  "rationale": "EXPLORE heading precedes the card row.",
+  "id": "p7_v1:M4:010",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "main",
+   "cards"
+  ],
+  "rationale": "Body text ends before the explore cards begin.",
+  "id": "p7_v1:M4:011",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-primary",
+   "nav-secondary"
+  ],
+  "rationale": "Primary and secondary nav lists sit apart in the header.",
+  "id": "p7_v1:M4:012",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-secondary",
+   "actions"
+  ],
+  "rationale": "Secondary nav is separate from the Donate/Newsletter buttons.",
+  "id": "p7_v1:M4:013",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "actions",
+   "about-text"
+  ],
+  "rationale": "Buttons and search line do not collide with the about text.",
+  "id": "p7_v1:M4:014",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "about-text",
+   "logo"
+  ],
+  "rationale": "About text and logo are separate header regions.",
+  "id": "p7_v1:M4:015",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "btn-donate",
+   "btn-newsletter"
+  ],
+  "rationale": "Two pill buttons sit side by side.",
+  "id": "p7_v1:M4:016",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "related-card"
+  ],
+  "rationale": "Body text column and related card occupy different columns.",
+  "id": "p7_v1:M4:017",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "related-text",
+   "related-image"
+  ],
+  "rationale": "Related card text and image are side by side without overlap.",
+  "id": "p7_v1:M4:018",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Consecutive explore cards do not collide.",
+  "id": "p7_v1:M4:019",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Consecutive explore cards do not collide.",
+  "id": "p7_v1:M4:020",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "btn-donate",
+   "actions"
+  ],
+  "rationale": "Donate button belongs to the actions group.",
+  "id": "p7_v1:M4:021",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "btn-newsletter",
+   "actions"
+  ],
+  "rationale": "Newsletter button belongs to the actions group.",
+  "id": "p7_v1:M4:022",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "card-1-image",
+   "card-1"
+  ],
+  "rationale": "Image is drawn inside the first card.",
+  "id": "p7_v1:M4:023",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "card-2-image",
+   "card-2"
+  ],
+  "rationale": "Image is drawn inside the second card.",
+  "id": "p7_v1:M4:024",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "card-3-image",
+   "card-3"
+  ],
+  "rationale": "Image is drawn inside the third card.",
+  "id": "p7_v1:M4:025",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "card-3-tag",
+   "card-3"
+  ],
+  "rationale": "Location/time pill belongs to the third card.",
+  "id": "p7_v1:M4:026",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "related-image",
+   "related-card"
+  ],
+  "rationale": "Related image is inside the related card.",
+  "id": "p7_v1:M4:027",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-primary",
+   "nav-secondary"
+  ],
+  "rationale": "Header columns run left to right on desktop.",
+  "id": "p7_v1:M4:028",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-secondary",
+   "actions"
+  ],
+  "rationale": "Secondary nav precedes the action buttons horizontally.",
+  "id": "p7_v1:M4:029",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "actions",
+   "about-text"
+  ],
+  "rationale": "Action buttons are left of the about text.",
+  "id": "p7_v1:M4:030",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "about-text",
+   "logo"
+  ],
+  "rationale": "Logo is at the far right of the header.",
+  "id": "p7_v1:M4:031",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "nav-primary",
+   "logo"
+  ],
+  "rationale": "All header pieces share one row on desktop.",
+  "id": "p7_v1:M4:032",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "main",
+   "related"
+  ],
+  "rationale": "Body text column is left of the RELATED column.",
+  "id": "p7_v1:M4:033",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "main",
+   "related-card"
+  ],
+  "rationale": "Body text and related card sit in the same row band.",
+  "id": "p7_v1:M4:034",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "related-text",
+   "related-image"
+  ],
+  "rationale": "Related text sits left of its image.",
+  "id": "p7_v1:M4:035",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Explore cards form a three-column row.",
+  "id": "p7_v1:M4:036",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "rationale": "Explore cards form a three-column row.",
+  "id": "p7_v1:M4:037",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "card-1",
+   "card-3"
+  ],
+  "rationale": "All three cards are in one row on desktop.",
+  "id": "p7_v1:M4:038",
+  "page_id": "p7_v1",
+  "source": "M4"
+ },
+ {
+  "type": "equal_width",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "rationale": "Explore cards are equal-width grid columns.",
+  "id": "p7_v1:M4:039",
+  "page_id": "p7_v1",
+  "source": "M4"
+ }
+]

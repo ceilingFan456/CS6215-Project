@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>CCC Event Blog</title>
+<style>
+body { margin: 0; padding: 0; background-color: #f6f6f6; font-family: Arial, sans-serif; color: #111; }
+#page { width: 1080px; margin: 25px auto 25px auto; background-color: #ffffff; }
+#header { height: 138px; position: relative; }
+#logo { position: absolute; left: 25px; top: 33px; width: 128px; height: 72px; background-color: #0000ff; }
+#site-title { position: absolute; left: 174px; top: 49px; margin: 0; font-size: 32px; line-height: 40px; font-weight: bold; letter-spacing: 1px; }
+#nav { height: 45px; background-color: #2a2a2a; border-bottom: 5px solid #ff8c00; position: relative; }
+.nav-item { float: left; height: 45px; line-height: 45px; padding: 0 15px; color: #ffffff; font-size: 14px; font-weight: bold; border-right: 1px solid #3c3c3c; }
+#nav-item-4 { border-right: 0; }
+#search { position: absolute; left: 802px; top: 8px; width: 270px; height: 28px; }
+#search-field { float: left; width: 237px; height: 28px; line-height: 28px; padding-left: 4px; background-color: #f4f4f4; color: #777; font-size: 14px; }
+#search-button { float: left; width: 29px; height: 28px; background-color: #ff8c00; }
+#content { padding: 0 25px; }
+#main { float: left; width: 678px; padding-top: 25px; }
+#archive-title { margin: 0; font-size: 28px; line-height: 34px; font-weight: bold; padding-bottom: 22px; border-bottom: 5px solid #2a2a2a; }
+#post-1 { margin-top: 30px; background-color: #f4f4f4; padding: 0 8px 20px 8px; border-bottom: 5px solid #2a2a2a; }
+#post-title { margin: 0; font-size: 34px; line-height: 40px; font-weight: bold; }
+#post-date { margin: 8px 0 0 0; font-size: 13px; line-height: 16px; color: #666; }
+#post-text { margin: 13px 0 0 0; font-size: 14px; line-height: 22px; }
+#post-more { margin-top: 12px; height: 55px; }
+#read-more { float: right; margin-right: -8px; width: 124px; height: 55px; background-color: #2a2a2a; color: #ffffff; font-size: 14px; font-weight: bold; text-align: center; }
+#read-more span { display: block; padding-top: 28px; line-height: 20px; }
+#sidebar { float: right; width: 326px; padding-top: 25px; padding-bottom: 45px; }
+.widget-title { margin: 0; font-size: 16px; line-height: 18px; font-weight: bold; padding-bottom: 8px; border-bottom: 3px solid #ff8c00; }
+.widget { margin-top: 26px; }
+#widget-upcoming { margin-top: 0; }
+#upcoming-image { margin-top: 20px; width: 326px; height: 91px; background-color: #0000ff; }
+#upcoming-captions { height: 22px; }
+.caption { float: left; width: 50%; text-align: center; font-size: 14px; line-height: 22px; }
+.list { margin-top: 14px; }
+.list-item { height: 32px; line-height: 32px; border-bottom: 1px solid #eeeeee; font-size: 14px; }
+#footer { clear: both; border-top: 3px solid #888888; background-color: #2a2a2a; height: 39px; line-height: 39px; text-align: right; padding-right: 25px; color: #ffffff; font-size: 12px; }
+#clear { clear: both; height: 0; }
+</style>
+</head>
+<body>
+<div id="page">
+  <div id="header">
+    <div id="logo"></div>
+    <h1 id="site-title">CCC EVENT BLOG</h1>
+  </div>
+  <div id="nav">
+    <div id="nav-item-1" class="nav-item">ABOUT</div>
+    <div id="nav-item-2" class="nav-item">CCC</div>
+    <div id="nav-item-3" class="nav-item">ORGA-TEAMS</div>
+    <div id="nav-item-4" class="nav-item">RECORDINGS</div>
+    <div id="search">
+      <div id="search-field">Search Blog...</div>
+      <div id="search-button"></div>
+    </div>
+  </div>
+  <div id="content">
+    <div id="main">
+      <h2 id="archive-title">interpretation English</h2>
+      <div id="post-1">
+        <h3 id="post-title">Lost in Interpretation …</h3>
+        <p id="post-date">December 27, 2008</p>
+        <p id="post-text">This year, we will continue a tradition started last year with the “spontaneous simultaneous” interpretation of the Hacker Jeopardy. As of tomorrow, we will interpret one event in Saal 1 each day.</p>
+        <div id="post-more">
+          <div id="read-more"><span>Read more …</span></div>
+        </div>
+      </div>
+    </div>
+    <div id="sidebar">
+      <div id="widget-upcoming" class="widget">
+        <h4 class="widget-title">UPCOMING EVENTS</h4>
+        <div id="upcoming-image"></div>
+        <div id="upcoming-captions">
+          <div id="caption-1" class="caption">37C3: Unlocked</div>
+          <div id="caption-2" class="caption">Fireshonks</div>
+        </div>
+      </div>
+      <div id="widget-congress" class="widget">
+        <h4 class="widget-title">CONGRESS</h4>
+        <div id="congress-list" class="list">
+          <div id="congress-1" class="list-item">37C3: Unlocked (2023)</div>
+          <div id="congress-2" class="list-item">36C3: Resource Exhaustion (2019)</div>
+          <div id="congress-3" class="list-item">35C3: Refreshing Memories (2018)</div>
+          <div id="congress-4" class="list-item">34C3: tuwat (2017)</div>
+        </div>
+      </div>
+      <div id="widget-camp" class="widget">
+        <h4 class="widget-title">CAMP</h4>
+        <div id="camp-list" class="list">
+          <div id="camp-1" class="list-item">Chaos Communication Camp 2023</div>
+          <div id="camp-2" class="list-item">Chaos Communication Camp 2019</div>
+          <div id="camp-3" class="list-item">Chaos Communication Camp 2015</div>
+          <div id="camp-4" class="list-item">Chaos Communication Camp 2011</div>
+        </div>
+      </div>
+      <div id="widget-remote" class="widget">
+        <h4 class="widget-title">REMOTE CHAOS EXPERIENCE</h4>
+        <div id="remote-list" class="list">
+          <div id="remote-1" class="list-item">rC3: NOWHERE (2021)</div>
+          <div id="remote-2" class="list-item">rC3 (2020)</div>
+        </div>
+      </div>
+      <div id="widget-other" class="widget">
+        <h4 class="widget-title">OTHER EVENTS</h4>
+        <div id="other-list" class="list">
+          <div id="other-1" class="list-item">Datenspuren</div>
+          <div id="other-2" class="list-item">DiVOC</div>
+          <div id="other-3" class="list-item">Easterhegg</div>
+          <div id="other-4" class="list-item">GPN</div>
+        </div>
+      </div>
+      <div id="widget-subscribe" class="widget">
+        <h4 class="widget-title">SUBSCRIBE</h4>
+      </div>
+    </div>
+    <div id="clear"></div>
+  </div>
+  <div id="footer">Impressum und Datenschutzerklärung</div>
+</div>
+</body>
+</html>

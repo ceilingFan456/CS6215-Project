@@ -1,0 +1,87 @@
+[
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header-inner"
+  ],
+  "widths": [
+   320.0,
+   320.0
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 320.0px; In the reference design the header container is centered and meant to fit inside the window. At 320 px the re-implementation keeps it at a fixed 1108 px width starting at x=86, so it extends to x=1194 and forces horizontal scrolling, which the defect policy counts as a defect.",
+  "assertion_id": "p11791_v1:M4:002"
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "widths": [
+   718.319075,
+   718.319075
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 718.3px; At 718 px the page wrapper keeps its fixed 1108 px width (86\u20131194), so it extends far past the window's right edge. The title, intro, hero image and body text are visibly clipped and force horizontal scrolling, which the policy counts as a defect at any width from 320 px.",
+  "assertion_id": "p11791_v1:M4:003"
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "widths": [
+   324.974755,
+   324.974755
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 325.0px; At 324 px the main column keeps its fixed 728 px width (86\u2013814), so it extends far past the 324 px window and forces horizontal scrolling. The policy treats horizontal overflow as a defect at any width from 320 px up, and the assertion that main stays in the viewport correctly captures that intent.",
+  "assertion_id": "p11791_v1:M4:004"
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "sidebar"
+  ],
+  "widths": [
+   743.099495,
+   743.099495
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 743.1px; At 743 px the re-implementation keeps its fixed desktop layout, so the sidebar sits at x=847\u20131194, entirely outside the window, and the main content is also clipped. Under the policy, horizontal overflow at any width from 320 px up is a defect, and the relation correctly captures that the sidebar must fit the window.",
+  "assertion_id": "p11791_v1:M4:005"
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "widths": [
+   566.915315,
+   566.915315
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 566.9px; The hero image keeps a fixed 728px width at x=86\u2013814, so it extends well past the 566px viewport and forces horizontal scrolling. Under the defect policy, horizontal overflow is a defect at any width from 320px up, so the relation correctly captures the intent.",
+  "assertion_id": "p11791_v1:M4:006"
+ },
+ {
+  "page_id": "p11791_v1",
+  "type": "contained",
+  "elements": [
+   "nav",
+   "header"
+  ],
+  "widths": [
+   705.4833333333333,
+   705.4833333333333
+  ],
+  "method": "M4",
+  "evidence": "VizAssert cex at 705.5px; The reference draws the nav inside the header bar. At 705 px the nav's right edge (706.9) extends past both the header (705) and the window. It escapes its container and sticks out of the viewport, which the policy counts as a defect even though the overflow comes from fixed widths.",
+  "assertion_id": "p11791_v1:M4:013"
+ }
+]

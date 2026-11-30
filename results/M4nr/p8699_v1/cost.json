@@ -1,0 +1,21 @@
+{
+ "method": "M4nr",
+ "page_id": "p8699_v1",
+ "wall_seconds": 340.4,
+ "measured_wall_seconds": 0.1,
+ "solver_calls": 32,
+ "solver_seconds": 322.1,
+ "llm_calls": 1,
+ "llm_seconds": 18.3,
+ "input_tokens": 4280,
+ "output_tokens": 1810,
+ "extra": {
+  "assertions_initial": 32,
+  "revised": 0,
+  "dropped": 0,
+  "spurious": 0,
+  "confirmed_bugs": 7,
+  "rounds_used": 1,
+  "verdicts": {}
+ }
+}

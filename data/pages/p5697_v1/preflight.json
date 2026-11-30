@@ -1,0 +1,28 @@
+[
+ {
+  "page": "p5697_v1",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 3518,
+   "output_tokens": 2318,
+   "seconds": 41.48
+  },
+  "stage": "capture",
+  "ok": false,
+  "errors": [
+   "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/poolmanager.py\", line 459, in urlopen\n    response = conn.urlopen(method, u.request_uri, **kw)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n              ^^^^^^^^^^^^^^^^^^\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n               ^^^^^^^^^^^^^^^^^^^\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 542, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)\n  File \"<REPO>/env/venv/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\nurllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=34413): Read timed out. (read timeout=120)\n"
+  ]
+ },
+ {
+  "page": "p5697_v1",
+  "attempt": 2,
+  "tokens": {
+   "input_tokens": 6647,
+   "output_tokens": 2630,
+   "seconds": 20.0
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 22.2
+ }
+]

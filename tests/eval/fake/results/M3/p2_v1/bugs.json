@@ -1,0 +1,17 @@
+[
+ {
+  "page_id": "p2_v1",
+  "type": "same_row",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "widths": [
+   1024,
+   1024
+  ],
+  "method": "M3",
+  "evidence": "fake cex at 1024px",
+  "assertion_id": "p2_v1:M3:001"
+ }
+]

@@ -1,0 +1,25 @@
+You are reviewing a re-implemented web page for responsive layout bugs.
+
+The FIRST image is the reference design (a screenshot of the original page in a 1280 px wide window); it is the specification of the intended layout.
+A front-end developer re-implemented that design in HTML/CSS. The next FOUR images show the re-implementation rendered in a browser at window widths of 320, 768, 1280 and 1920 px (in that order).
+
+Find the layout bugs of the re-implementation: places where, at some window width between 320 and 1920 px, the page violates the layout that the reference design intends. Report each bug as a violated relation over the element ids listed below, using these relation kinds (border boxes; tolerance 1 px):
+| kind | elements | the INTENDED relation (a bug = it is violated) | relevant widths |
+|---|---|---|---|
+| non_overlap | [A, B] | A and B do not overlap | 320–1920 px |
+| contained | [A, P] | A lies inside container P | 320–1920 px |
+| in_viewport | [A] | A does not stick out of the window horizontally | 320–1920 px |
+| above | [A, B] | A ends above where B starts | 320–1920 px |
+| left_of | [A, B] | A ends left of where B starts | 1024–1920 px |
+| same_row | [A, B] | A and B share a row (vertical extents overlap) | 1024–1920 px |
+| equal_width | [A, B] | A and B are equally wide | 1024–1920 px |
+
+Violations of the last three kinds only count between 1024 and 1920 px (on narrower windows columns may legitimately reflow). The first four count at every width.
+
+Elements of the re-implementation (id, tag, parent id, box [left, top, right, bottom] at 1280 px, text):
+{dom}
+
+Ordered kinds: contained [child, container]; above [upper, lower]; left_of [left, right]. Use only ids from the list.
+For each bug give your best estimate of the window-width interval [lo, hi] (within 320–1920) where the relation is violated.
+Report only bugs you are reasonably confident about. Answer with a ```json block containing a list of objects
+{"type": ..., "elements": [...], "widths": [lo, hi], "explanation": "one line"} (an empty list if there are no bugs).

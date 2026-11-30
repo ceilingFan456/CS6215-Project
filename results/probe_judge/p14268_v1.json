@@ -1,0 +1,102 @@
+[
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-1",
+    "nav-item-2"
+   ]
+  },
+  "probe": [
+   "nav-item-2",
+   "nav-item-1"
+  ],
+  "solver": "cex",
+  "cex_width": 1890.22851,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-1",
+    "nav-item-2"
+   ],
+   "rationale": "The top navigation reads left to right: I'M NEW, then ABOUT US. The first nav item must end before the second begins."
+  },
+  "explanation": "In the reference, nav-item-1 (\"I'M NEW\") sits left of nav-item-2 (\"ABOUT US\"), and the 1280 px geometry confirms it (414\u2013469 vs 509\u2013581). The assertion has the element order reversed, so it fails at every width even though the nav row is laid out correctly."
+ },
+ {
+  "original": {
+   "type": "above",
+   "elements": [
+    "topbar",
+    "header"
+   ]
+  },
+  "probe": [
+   "header",
+   "topbar"
+  ],
+  "solver": "cex",
+  "cex_width": 311.30872,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "above",
+   "elements": [
+    "topbar",
+    "header"
+   ],
+   "rationale": "The reference shows the navigation topbar strip at the very top of the page, directly followed by the header with the logo and social icons."
+  },
+  "explanation": "In the reference, the topbar (0\u201348 px) sits above the header (48\u2013389 px), so the relation has its element order reversed and fails at every width, including 1280 px. The 311 px render keeps the correct order, so this violation is not a defect."
+ },
+ {
+  "original": {
+   "type": "contained",
+   "elements": [
+    "social",
+    "header"
+   ]
+  },
+  "probe": [
+   "header",
+   "social"
+  ],
+  "solver": "cex",
+  "cex_width": 310.32401,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "contained",
+   "elements": [
+    "social",
+    "header"
+   ],
+   "rationale": "In the reference design the social icons sit inside the header band and should stay within it at all widths."
+  },
+  "explanation": "The element order is reversed. The large header band cannot lie inside the small social-icon group. The reference shows the social icons drawn inside the header, and at 310 px social [118,343,230,371] is still within header [0,48,310,389]."
+ },
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-2",
+    "nav-item-3"
+   ]
+  },
+  "probe": [
+   "nav-item-3",
+   "nav-item-2"
+  ],
+  "solver": "cex",
+  "cex_width": 1903.64843,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "nav-item-2",
+    "nav-item-3"
+   ],
+   "rationale": "The top navigation items run left to right in order (I'M NEW, ABOUT US, MEMBERS, GET CONNECTED), so nav-item-2 should end before nav-item-3 starts."
+  },
+  "explanation": "In the reference at 1280 px, nav-item-2 (509\u2013581) sits left of nav-item-3 (621\u2013692), so the relation has the element order reversed. It is already false at 1280 px, and the 1903 px render keeps the correct nav order with no collision or overflow."
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed 960px header box overflows the window horizontally on narrow widths (header links cut off at 768px).",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed 960px navigation bar sticks out of the viewport on narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "hero"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed-width hero section (with the right screenshot) extends beyond the window width.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "content"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed 960px content area pushes the Supported programs column outside the viewport.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer-bar"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed-width footer bar overflows horizontally on narrow windows.",
+  "assertion_id": null
+ },
+ {
+  "page_id": "p9656_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer-bottom"
+  ],
+  "widths": [
+   320.0,
+   971.0
+  ],
+  "method": "M3c",
+  "evidence": "Fixed-width footer bottom row (copyright and credit) sticks out of the window.",
+  "assertion_id": null
+ }
+]

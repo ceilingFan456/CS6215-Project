@@ -1,0 +1,3 @@
+(define-test (t b1 b2)
+  (=> (matches b1 (id cat-3)) (matches b2 (id cat-4))
+      (<= (right b1) (+ (left b2) 1))))

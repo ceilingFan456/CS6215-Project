@@ -1,0 +1,52 @@
+[
+ {
+  "id": "p2_v1:M4nr:001",
+  "page_id": "p2_v1",
+  "type": "equal_width",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "source": "M4nr"
+ },
+ {
+  "id": "p2_v1:M4nr:002",
+  "page_id": "p2_v1",
+  "type": "same_row",
+  "elements": [
+   "card-2",
+   "card-3"
+  ],
+  "source": "M4nr"
+ },
+ {
+  "id": "p2_v1:M4nr:003",
+  "page_id": "p2_v1",
+  "type": "left_of",
+  "elements": [
+   "card-1",
+   "card-2"
+  ],
+  "source": "M4nr"
+ },
+ {
+  "id": "p2_v1:M4nr:h0",
+  "page_id": "p2_v1",
+  "type": "above",
+  "elements": [
+   "x0",
+   "y0"
+  ],
+  "source": "M4nr"
+ },
+ {
+  "id": "p2_v1:M4nr:h1",
+  "page_id": "p2_v1",
+  "type": "above",
+  "elements": [
+   "x1",
+   "y1"
+  ],
+  "source": "M4nr"
+ }
+]

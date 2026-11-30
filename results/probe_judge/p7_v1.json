@@ -1,0 +1,102 @@
+[
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "nav-primary",
+    "nav-secondary"
+   ]
+  },
+  "probe": [
+   "nav-secondary",
+   "nav-primary"
+  ],
+  "solver": "cex",
+  "cex_width": 1279.7333333333333,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "nav-primary",
+    "nav-secondary"
+   ],
+   "rationale": "In the header, the primary nav column (Initiatives/Exhibitions/Learning) appears to the left of the secondary nav column (About/Shop/Support) on desktop widths."
+  },
+  "explanation": "In the reference, nav-primary (INITIATIVES/EXHIBITIONS/LEARNING, x 30\u2013210) sits to the left of nav-secondary (About/Shop/Support, x 242\u2013362), so the element order in the relation is reversed. The 1279 px geometry matches the 1280 px reference exactly, so there is no defect."
+ },
+ {
+  "original": {
+   "type": "above",
+   "elements": [
+    "header",
+    "title"
+   ]
+  },
+  "probe": [
+   "title",
+   "header"
+  ],
+  "solver": "cex",
+  "cex_width": 1279.7333333333333,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "above",
+   "elements": [
+    "header",
+    "title"
+   ],
+   "rationale": "In the reference design the header sits at the top of the page and the page title follows below it."
+  },
+  "explanation": "The reference shows the header band (0\u2013130 px) at the top of the page with the title 'Bisagra' (165\u2013229 px) below it. The relation has the element order reversed, so it fails at 1280 px too, even though the layout is correct at both widths."
+ },
+ {
+  "original": {
+   "type": "contained",
+   "elements": [
+    "btn-donate",
+    "actions"
+   ]
+  },
+  "probe": [
+   "actions",
+   "btn-donate"
+  ],
+  "solver": "cex",
+  "cex_width": 714.7675733333333,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "contained",
+   "elements": [
+    "btn-donate",
+    "actions"
+   ],
+   "rationale": "The DONATE button is drawn inside the header actions group (with the newsletter button and search line) and should stay within it."
+  },
+  "explanation": "The element order is reversed: actions (240\u00d770 px) is the container holding the DONATE button (89\u00d730 px), so it cannot lie inside btn-donate. The relation fails at every width, including 1280 px in the reference, so this is not a defect of the re-implementation."
+ },
+ {
+  "original": {
+   "type": "left_of",
+   "elements": [
+    "nav-secondary",
+    "actions"
+   ]
+  },
+  "probe": [
+   "actions",
+   "nav-secondary"
+  ],
+  "solver": "cex",
+  "cex_width": 1279.7333333333333,
+  "verdict": "wrong_assertion",
+  "revised": {
+   "type": "left_of",
+   "elements": [
+    "nav-secondary",
+    "actions"
+   ],
+   "rationale": "In the header row, the secondary nav links come before the Donate/Newsletter action buttons, reading left to right."
+  },
+  "explanation": "In the reference, nav-secondary (About/Shop/Support, x 242\u2013362) sits to the left of actions (Donate/Newsletter, x 404\u2013644), and the geometry is identical at 1280 px. The relation states the element order backwards, so it is false even on the reference design."
+ }
+]

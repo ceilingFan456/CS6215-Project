@@ -1,0 +1,14 @@
+[
+ {
+  "page": "p584_v2",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 2796,
+   "output_tokens": 3389,
+   "seconds": 37.33
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 22.3
+ }
+]

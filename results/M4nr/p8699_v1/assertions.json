@@ -1,0 +1,346 @@
+[
+ {
+  "type": "above",
+  "elements": [
+   "header",
+   "nav"
+  ],
+  "rationale": "Header with logo and titles sits above the black nav bar",
+  "id": "p8699_v1:M4nr:000",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav",
+   "main"
+  ],
+  "rationale": "Nav bar is above the BOOKKEEPING text content",
+  "id": "p8699_v1:M4nr:001",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "above",
+  "elements": [
+   "nav",
+   "hero-image"
+  ],
+  "rationale": "Nav bar is above the blue hero image",
+  "id": "p8699_v1:M4nr:002",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Page wrapper must not force horizontal scrolling",
+  "id": "p8699_v1:M4nr:003",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "header"
+  ],
+  "rationale": "Header spans the page width",
+  "id": "p8699_v1:M4nr:004",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "rationale": "Nav bar has a fixed-looking width and must fit the window",
+  "id": "p8699_v1:M4nr:005",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "main"
+  ],
+  "rationale": "Main text column must fit the window",
+  "id": "p8699_v1:M4nr:006",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "hero-image"
+  ],
+  "rationale": "Fixed-size hero image must not overflow the window",
+  "id": "p8699_v1:M4nr:007",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "logo"
+  ],
+  "rationale": "Logo box must fit the window",
+  "id": "p8699_v1:M4nr:008",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "title-large"
+  ],
+  "rationale": "Large title text must not stick out of the window",
+  "id": "p8699_v1:M4nr:009",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "in_viewport",
+  "elements": [
+   "title-small"
+  ],
+  "rationale": "Small title text must not stick out of the window",
+  "id": "p8699_v1:M4nr:010",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "logo",
+   "header"
+  ],
+  "rationale": "Logo is drawn inside the header area",
+  "id": "p8699_v1:M4nr:011",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "nav-item-1",
+   "nav"
+  ],
+  "rationale": "HOME is inside the black nav bar",
+  "id": "p8699_v1:M4nr:012",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "nav-item-2",
+   "nav"
+  ],
+  "rationale": "ABOUT is inside the black nav bar",
+  "id": "p8699_v1:M4nr:013",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "nav-item-3",
+   "nav"
+  ],
+  "rationale": "SERVICES is inside the black nav bar",
+  "id": "p8699_v1:M4nr:014",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "nav-item-4",
+   "nav"
+  ],
+  "rationale": "RESOURCES is inside the black nav bar",
+  "id": "p8699_v1:M4nr:015",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Nav items are separate",
+  "id": "p8699_v1:M4nr:016",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Nav items are separate",
+  "id": "p8699_v1:M4nr:017",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Nav items are separate",
+  "id": "p8699_v1:M4nr:018",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Nav items in a horizontal row",
+  "id": "p8699_v1:M4nr:019",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Nav items in a horizontal row",
+  "id": "p8699_v1:M4nr:020",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Nav items in a horizontal row",
+  "id": "p8699_v1:M4nr:021",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "nav-item-1",
+   "nav-item-2"
+  ],
+  "rationale": "Nav items share one row",
+  "id": "p8699_v1:M4nr:022",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "nav-item-2",
+   "nav-item-3"
+  ],
+  "rationale": "Nav items share one row",
+  "id": "p8699_v1:M4nr:023",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "nav-item-3",
+   "nav-item-4"
+  ],
+  "rationale": "Nav items share one row",
+  "id": "p8699_v1:M4nr:024",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "main",
+   "hero-image"
+  ],
+  "rationale": "Text column and image are distinct regions",
+  "id": "p8699_v1:M4nr:025",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "main",
+   "hero-image"
+  ],
+  "rationale": "Text column is left of the blue image on desktop",
+  "id": "p8699_v1:M4nr:026",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "same_row",
+  "elements": [
+   "main",
+   "hero-image"
+  ],
+  "rationale": "Text and image are side by side",
+  "id": "p8699_v1:M4nr:027",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "left_of",
+  "elements": [
+   "logo",
+   "title-small"
+  ],
+  "rationale": "Small title starts right of the logo box",
+  "id": "p8699_v1:M4nr:028",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "main",
+   "page"
+  ],
+  "rationale": "Main content lies inside the page",
+  "id": "p8699_v1:M4nr:029",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "contained",
+  "elements": [
+   "hero-image",
+   "page"
+  ],
+  "rationale": "Hero image lies inside the page",
+  "id": "p8699_v1:M4nr:030",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ },
+ {
+  "type": "non_overlap",
+  "elements": [
+   "header",
+   "nav"
+  ],
+  "rationale": "Header and nav bar are separate stacked regions",
+  "id": "p8699_v1:M4nr:031",
+  "page_id": "p8699_v1",
+  "source": "M4nr"
+ }
+]

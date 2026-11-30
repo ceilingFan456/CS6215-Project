@@ -1,0 +1,29 @@
+[
+ {
+  "page": "p10942_v1",
+  "attempt": 1,
+  "tokens": {
+   "input_tokens": 3518,
+   "output_tokens": 2920,
+   "seconds": 21.49
+  },
+  "stage": "accept",
+  "ok": false,
+  "accept_seconds": 24.6,
+  "errors": [
+   "      ([BLOCK :x 623 :y 1303 :w 250 :h 24 :elt 57]\n       ([LINE]\n        ([TEXT :x 623 :y 2611/2 :w 2561/60 :h 19])))\n      ([BLOCK :x 623 :y 1343 :w 250 :h 24 :elt 58]\n       ([LINE]\n        ([TEXT :x 623 :y 2691/2 :w 1823/10 :h 19])))\n      ([BLOCK :x 623 :y 1383 :w 250 :h 24 :elt 59]\n       ([LINE]\n        ([TEXT :x 623 :y 2771/2 :w 10139/60 :h 19])))\n      ([BLOCK :x 623 :y 1423 :w 250 :h 24 :elt 60]\n       ([LINE]\n        ([TEXT :x 623 :y 2851/2 :w 8483/60 :h 19]))))\n     ([BLOCK :x 965 :y 1231 :w 240 :h 240 :elt 61]\n      ([BLOCK :x 965 :y 1231 :w 240 :h 32 :elt 62]\n       ([LINE]\n        ([TEXT :x 965 :y 1233 :w 2311/20 :h 28])))\n      ([BLOCK :x 965 :y 1303 :w 240 :h 48 :elt 63]\n       ([LINE]\n        ([INLINE :x 965 :y 2611/2 :w 1387/20 :h 19 :elt 64]\n         ([TEXT :x 965 :y 2611/2 :w 1387/20 :h 19]))\n        ([INLINE :x 20687/20 :y 1303 :w 1/60 :h 24 :elt 65]))\n       ([LINE]\n        ([TEXT :x 965 :y 2659/2 :w 2419/30 :h 19])))\n      ([BLOCK :x 965 :y 1367 :w 240 :h 24 :elt 66]\n       ([LINE]\n        ([INLINE :x 965 :y 2739/2 :w 271/5 :h 19 :elt 67]\n         ([TEXT :x 965 :y 2739/2 :w 271/5 :h 19]))\n        ([TEXT :x 5096/5 :y 2739/2 :w 3253/20 :h 19])))\n      ([BLOCK :x 965 :y 1407 :w 240 :h 48 :elt 68]\n       ([LINE]\n        ([INLINE :x 965 :y 2819/2 :w 1441/30 :h 19 :elt 69]\n         ([TEXT :x 965 :y 2819/2 :w 1441/30 :h 19]))\n        ([INLINE :x 30391/30 :y 1407 :w 1/60 :h 24 :elt 70]))\n       ([LINE]\n        ([TEXT :x 965 :y 2867/2 :w 448/3 :h 19])))))))))\n[   0.000s] Read 1 documents with 71 elements, 207 boxes, 140 rules, and 8 fonts\n[   0.832s] Produced 8310 constraints of 73377 terms\n[  11.939s] Prepared 30835 constraints of 608577 terms\n[  10.844s] Found core with 8 constraints\nRejected."
+  ]
+ },
+ {
+  "page": "p10942_v1",
+  "attempt": 2,
+  "tokens": {
+   "input_tokens": 7674,
+   "output_tokens": 3953,
+   "seconds": 29.78
+  },
+  "stage": "accept",
+  "ok": true,
+  "accept_seconds": 102.2
+ }
+]

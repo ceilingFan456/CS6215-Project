@@ -1,0 +1,11 @@
+{
+ "method": "M1",
+ "page_id": "p2_v1",
+ "wall_seconds": 120.0,
+ "solver_calls": 6,
+ "solver_seconds": 90.0,
+ "llm_calls": 0,
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "extra": {}
+}

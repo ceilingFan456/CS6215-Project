@@ -1,0 +1,156 @@
+{
+ "probes": 32,
+ "cex": 32,
+ "spurious": 0,
+ "wrong_assertion": 32,
+ "real_bug": 0,
+ "pages": {
+  "p10582_v1": [
+   [
+    "left_of",
+    "wrong_assertion"
+   ],
+   [
+    "above",
+    "wrong_assertion"
+   ],
+   [
+    "contained",
+    "wrong_assertion"
+   ],
+   [
+    "left_of",
+    "wrong_assertion"
+   ]
+  ],
+  "p9656_v1": [
+   [
+    "left_of",
+    "wrong_assertion"
+   ],
+   [
+    "above",
+    "wrong_assertion"
+   ],
+   [
+    "contained",
+    "wrong_assertion"
+   ],
+   [
+    "left_of",
+    "wrong_assertion"
+   ]
+  ],
+  "p12024_v1": [
+   [
+    "left_of",
+    "wrong_assertion"
+   ],
+   [
+    "above",
+    "wrong_assertion"
+   ],
+   [
+    "contained",
+    "wrong_assertion"
+   ],
+   [
+    "left_of",
+    "wrong_assertion"
+   ]
+  ],
+  "p11791_v1": [
+   [
+    "left_of",
+    "wrong_assertion"
+   ],
+   [
+    "above",
+    "wrong_assertion"
+   ],
+   [
+    "contained",
+    "wrong_assertion"
+   ],
+   [
+    "left_of",
+    "wrong_assertion"
+   ]
+  ],
+  "p14268_v1": [
+   [
+    "left_of",
+    "wrong_assertion"
+   ],
+   [
+    "above",
+    "wrong_assertion"
+   ],
+   [
+    "contained",
+    "wrong_assertion"
+   ],
+   [
+    "left_of",
+    "wrong_assertion"
+   ]
+  ],
+  "p7_v1": [
+   [
+    "left_of",
+    "wrong_assertion"
+   ],
+   [
+    "above",
+    "wrong_assertion"
+   ],
+   [
+    "contained",
+    "wrong_assertion"
+   ],
+   [
+    "left_of",
+    "wrong_assertion"
+   ]
+  ],
+  "p10942_v1": [
+   [
+    "left_of",
+    "wrong_assertion"
+   ],
+   [
+    "above",
+    "wrong_assertion"
+   ],
+   [
+    "contained",
+    "wrong_assertion"
+   ],
+   [
+    "left_of",
+    "wrong_assertion"
+   ]
+  ],
+  "p8699_v1": [
+   [
+    "left_of",
+    "wrong_assertion"
+   ],
+   [
+    "above",
+    "wrong_assertion"
+   ],
+   [
+    "contained",
+    "wrong_assertion"
+   ],
+   [
+    "left_of",
+    "wrong_assertion"
+   ]
+  ]
+ },
+ "revisions_proposed": 32,
+ "revisions_restore_original": 32,
+ "rejection_rate": 1.0
+}

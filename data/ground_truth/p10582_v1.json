@@ -1,0 +1,56 @@
+[
+ {
+  "id": "p10582_v1:gold:046",
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "page"
+  ],
+  "rationale": "Reference: the centred white page card (about 1080 px wide) is fully visible with no horizontal overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false,
+  "widths": [
+   [
+    320,
+    1072
+   ]
+  ]
+ },
+ {
+  "id": "p10582_v1:gold:047",
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "nav"
+  ],
+  "rationale": "Reference: the full-width dark nav bar with right-aligned search spans the page card and must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false,
+  "widths": [
+   [
+    320,
+    1072
+   ]
+  ]
+ },
+ {
+  "id": "p10582_v1:gold:048",
+  "page_id": "p10582_v1",
+  "type": "in_viewport",
+  "elements": [
+   "footer"
+  ],
+  "rationale": "Reference: the full-width dark footer bar with right-aligned text spans the page card and must not overflow.",
+  "source": "gold",
+  "drafted_by": "agent",
+  "reviewed_by_human": false,
+  "widths": [
+   [
+    320,
+    1072
+   ]
+  ]
+ }
+]
